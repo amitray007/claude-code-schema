@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "artifactKind": "cli-surface-catalog",
-  "claudeCodeVersion": "2.1.311",
+  "claudeCodeVersion": "2.1.332",
   "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-  "binarySha256": "86dc1fcc69498159eaf15f446613e847010f9036bfbbdffd4c49350be8489ada",
+  "binarySha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026",
   "probePolicy": {
     "allowedOperations": [
       "--version",
@@ -19,7 +19,7 @@
     "maximumCommands": 80,
     "rawHelpRedistributed": false
   },
-  "versionOutput": "2.1.311 (Claude Code)",
+  "versionOutput": "2.1.332 (Claude Code)",
   "commands": [
     {
       "commandPath": [
@@ -33,8 +33,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "684cd8c87607463f8b02de09f5b3457b10c20c3271923ce8040ef443aa495bc6",
-      "helpBytes": 22394,
+      "helpSha256": "e8ff5fd4f4a523bf34f63e2fc8541a38ff290f47caa1729e623b5af7e6b0b197",
+      "helpBytes": 22344,
       "usage": "claude [options] [command] [prompt]",
       "arguments": [
         {
@@ -925,8 +925,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "3e00994f5e4fa279b639bab3fc07fb81012032bd336594f2ed1c2c71da67c0b5",
-      "helpBytes": 2814,
+      "helpSha256": "e5e8d97679b30aaeb9d95001174672d2566af977958a375c0948c389323025d9",
+      "helpBytes": 2760,
       "usage": "claude agents [options]",
       "arguments": [],
       "options": [
@@ -1146,7 +1146,7 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "32051607e9c2576fc0aad9953c07a6be4f01c0040902850dbba3c84c35ae10c2",
+      "helpSha256": "4c1f5406bf3f753415ea142e4fc9ba655bd17b08fbb0d813c7d3eaae39f09050",
       "helpBytes": 329,
       "usage": "claude auth [options] [command]",
       "arguments": [],
@@ -1180,7 +1180,7 @@
             "auth",
             "logout"
           ],
-          "argumentNotation": null
+          "argumentNotation": "[options]"
         },
         {
           "name": "status",
@@ -1207,8 +1207,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "8246593fe2e894a3777d503fc870eb17111bf993e1a7622e4f236015b790afed",
-      "helpBytes": 705,
+      "helpSha256": "b783d96051a6dac347135f3c97d8cda0ccb956717c0e8652052ba561c3644a7a",
+      "helpBytes": 669,
       "usage": "claude auto-mode [options] [command]",
       "arguments": [],
       "options": [
@@ -1353,8 +1353,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "8a029f0cfb4fc1773d25233732c41c52d2a20e19f6f12c8eb9535bf9e81751c8",
-      "helpBytes": 420,
+      "helpSha256": "4558463090b73e2decf2456e8e666d843b3bc585f82bacc0b4906625ce5b9be0",
+      "helpBytes": 423,
       "usage": "claude import [options] [source]",
       "arguments": [
         {
@@ -1413,8 +1413,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "0e12be320f8bd20289256d3bd884139fe7261907f7d854d0edcee0b57b5363c2",
-      "helpBytes": 253,
+      "helpSha256": "c41141b281c5c34df858829300d7fe082dd46b3c145f1b99a2223801455622af",
+      "helpBytes": 245,
       "usage": "claude install [options] [target]",
       "arguments": [
         {
@@ -1491,8 +1491,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "101af6472ee6945e5b03fef76ee8edffe6bd8573e73f6742a95eab58d83af59f",
-      "helpBytes": 2473,
+      "helpSha256": "30d1ccb0ef0b4062cf6425fe23ce6ed84beb1922754264ca2aeb7da29011469b",
+      "helpBytes": 2040,
       "usage": "claude mcp [options] [command]",
       "arguments": [],
       "options": [
@@ -1615,8 +1615,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "76f99e64a762ed79ea0a814a0a5a3a5bb1aa0e9a313878db409cf081229ae33b",
-      "helpBytes": 3702,
+      "helpSha256": "4551a624a08119e7741702c863ed5265f57bc506b6ecfcd4eb44d05867471d46",
+      "helpBytes": 4038,
       "usage": "claude plugin|plugins [options] [command]",
       "arguments": [],
       "options": [
@@ -1730,6 +1730,15 @@
           "argumentNotation": "[options]"
         },
         {
+          "name": "restore-set-aside",
+          "aliases": [],
+          "commandPath": [
+            "plugin",
+            "restore-set-aside"
+          ],
+          "argumentNotation": "[options] <plugin>"
+        },
+        {
           "name": "tag",
           "aliases": [],
           "commandPath": [
@@ -1792,8 +1801,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "807f890e7960063448392d46ecd12c6447454067e47d668e9fa014df7ca240fe",
-      "helpBytes": 504,
+      "helpSha256": "d2efe1ea374e4a8b05ec2cc3bc5085b2e9939d3c22a09c9bd83d06462d90d0b3",
+      "helpBytes": 471,
       "usage": "claude purge [options] [path]",
       "arguments": [
         {
@@ -1902,8 +1911,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "b794595e013fb98dc410ccf3682efb567989f7694ff0634b3d134a85ceac45a2",
-      "helpBytes": 806,
+      "helpSha256": "23216266813b10d63109e05a8fff72e5de1ad9f893e37c183f39c40396f42b2a",
+      "helpBytes": 895,
       "usage": "claude rm <id> [--discard-unpushed <commit>@<worktree-id>] [--force-remove-worktree <worktree-id>]",
       "arguments": [
         {
@@ -2003,8 +2012,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "405decb86c3f7bbbdc772c32b57e69528ae7b6adcd37f8286b1eeb5e715c0635",
-      "helpBytes": 1148,
+      "helpSha256": "62ff5eb59bdd4cd35a7ba086dc798d71560634d162bc0ef41c9b42feccd86962",
+      "helpBytes": 1029,
       "usage": "claude ultrareview [target] [options]",
       "arguments": [
         {
@@ -2129,8 +2138,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "a1d52a190a99d4bd87b0a99dad40970c559fe5d3196543ed6a5d0efa14f902da",
-      "helpBytes": 391,
+      "helpSha256": "c8afe3c55a3b8b48d65c43bedbcc3330a9f1a2b5842ac30c24fb14f9206fb618",
+      "helpBytes": 385,
       "usage": "claude auth login [options]",
       "arguments": [],
       "options": [
@@ -2239,8 +2248,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "8801f3d5063354b38267aa92b800c16c62696981c9cee92eb16de539fa9232d4",
-      "helpBytes": 195,
+      "helpSha256": "35b407d2982ead76570a57a1a49b9c976ba0a1c28342cd758a21dc2a25ec4fd1",
+      "helpBytes": 186,
       "usage": "claude auth status [options]",
       "arguments": [],
       "options": [
@@ -2294,8 +2303,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "60553b2be6e21a4ea865b4772140ca09a43ac00e62e36cd02ddbd2529703058d",
-      "helpBytes": 180,
+      "helpSha256": "f13204d43eec2f86df730edf5c83c05dfd5f3bc152d4cd25d79e9bbb7d7eafe3",
+      "helpBytes": 177,
       "usage": "claude auto-mode config [options]",
       "arguments": [],
       "options": [
@@ -2329,8 +2338,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "9f6af5809627c3484339e60f3ac6287998319fe2e03b15c93e7d686875c22b6f",
-      "helpBytes": 192,
+      "helpSha256": "96831ff161d8ca08dc1616b342b362d114482eeb8e8bf77462a7223172029c38",
+      "helpBytes": 176,
       "usage": "claude auto-mode critique [options]",
       "arguments": [],
       "options": [
@@ -2419,8 +2428,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "4b6327c2f29118d6fe62c32804957b38c8e61994024d3e7172beee59f1d25db8",
-      "helpBytes": 248,
+      "helpSha256": "aad255cd679c07bb5079d7f5497ab73b4852d2af430b1075d391a376ab22f382",
+      "helpBytes": 226,
       "usage": "claude auto-mode reset [options]",
       "arguments": [],
       "options": [
@@ -2465,8 +2474,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "ef3e2d6516caf9dc87261c39f63ca26fc0ef43315177f445d833fcc926b64e92",
-      "helpBytes": 1452,
+      "helpSha256": "a0304bc09cce23e101ddc30ab1e41ca733263f8352cc837d897ec4671ccd4a9f",
+      "helpBytes": 1433,
       "usage": "claude mcp add [options] <name> <commandOrUrl> [args...]",
       "arguments": [
         {
@@ -2641,8 +2650,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "acb80f8d7b136140dfdeab4b897a8fb343a40bb198a39e1d69a2299539a138a7",
-      "helpBytes": 402,
+      "helpSha256": "77d4913d9b7870f082f736448a3b5538bc30919ce6eec464b13c5d76eeb6b754",
+      "helpBytes": 430,
       "usage": "claude mcp add-json [options] <name> <json>",
       "arguments": [
         {
@@ -2788,8 +2797,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "229e94dd35446edbfa203b7ff73199b71a1184d9f8de12cd5f4be502948ab05e",
-      "helpBytes": 339,
+      "helpSha256": "c3d3c6500370fc73e59dfa2a38fe4abcca6fc2436db3aad8a6088856d3af1df0",
+      "helpBytes": 344,
       "usage": "claude mcp login [options] <name>",
       "arguments": [
         {
@@ -2882,8 +2891,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "c23de3c8b982c05030a0f7374c712b773a1fb2c600d0a88dc6a68356fdad0739",
-      "helpBytes": 275,
+      "helpSha256": "b163207d91a4299427e7e0285ce3e7331841b8ad789eed32152ea9a3af4c48bb",
+      "helpBytes": 265,
       "usage": "claude mcp remove [options] <name>",
       "arguments": [
         {
@@ -2970,8 +2979,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "1061841856dadd25964b853425c825aa37b1889a88bec09352fb1dc6a6175ec9",
-      "helpBytes": 207,
+      "helpSha256": "c516785d204b3d45a4c009ff3ebc6d1f46ca2390b93d330055cbbedfe9536c05",
+      "helpBytes": 194,
       "usage": "claude mcp serve [options]",
       "arguments": [],
       "options": [
@@ -3269,8 +3278,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "977039b69c29455afd5cafe0dc42257c08cb7d90ae7ac611b3874692b7104e90",
-      "helpBytes": 6701,
+      "helpSha256": "c728526f549edc4f52878d152b5cf7eeb319019c0d4c43920bfddbc588c0f4f9",
+      "helpBytes": 6704,
       "usage": "claude plugin eval [options] [command] [target]",
       "arguments": [
         {
@@ -3662,8 +3671,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "e35181bc571f6708fc20b19ee810d3a909341bd73c80154c487abe87be20e64c",
-      "helpBytes": 2806,
+      "helpSha256": "963de5011482f06ff63c7c6fd967faa814dbf65f695033443c1b0532784133c3",
+      "helpBytes": 2596,
       "usage": "claude plugin install|i [options] <plugin>",
       "arguments": [
         {
@@ -3720,16 +3729,6 @@
             "--marketplace"
           ],
           "valueNotation": "<source>",
-          "valueArity": "required",
-          "variadic": false,
-          "negated": false,
-          "repeatable": false
-        },
-        {
-          "names": [
-            "--registry"
-          ],
-          "valueNotation": "<url>",
           "valueArity": "required",
           "variadic": false,
           "negated": false,
@@ -3920,8 +3919,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "ce5097e389d37e3b95ad02f6423d69cb969f5185d367e2a18dd32eb79320c9ce",
-      "helpBytes": 435,
+      "helpSha256": "8c611971a4f095898525a6773b41524229ace15784f6edbd26da6a89d2eac37b",
+      "helpBytes": 445,
       "usage": "claude plugin prune|autoremove [options]",
       "arguments": [],
       "options": [
@@ -3962,6 +3961,58 @@
           "names": [
             "-y",
             "--yes"
+          ],
+          "valueNotation": null,
+          "valueArity": "none",
+          "variadic": false,
+          "negated": false,
+          "repeatable": false
+        }
+      ],
+      "childCommands": []
+    },
+    {
+      "commandPath": [
+        "claude",
+        "plugin",
+        "restore-set-aside"
+      ],
+      "invocation": [
+        "claude",
+        "plugin",
+        "restore-set-aside",
+        "--help"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "outputExceeded": false,
+      "helpSha256": "f212ad651e248f39041fcf4f9a46b5199f479775fd85f44c0daba10c00ba9345",
+      "helpBytes": 296,
+      "usage": "claude plugin restore-set-aside [options] <plugin>",
+      "arguments": [
+        {
+          "name": "plugin",
+          "notation": "<plugin>",
+          "valueArity": "required",
+          "variadic": false
+        }
+      ],
+      "options": [
+        {
+          "names": [
+            "--discard"
+          ],
+          "valueNotation": null,
+          "valueArity": "none",
+          "variadic": false,
+          "negated": false,
+          "repeatable": false
+        },
+        {
+          "names": [
+            "-h",
+            "--help"
           ],
           "valueNotation": null,
           "valueArity": "none",
@@ -4125,8 +4176,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "74cc800772d88ac7d14fc78c7890f255f82be033bb5d6c23013ff5f39b4fbe0c",
-      "helpBytes": 822,
+      "helpSha256": "8fc31c288cc95bd7ccd7629e23e7f094967cd83c039f376a695b288b52ae3af7",
+      "helpBytes": 832,
       "usage": "claude plugin uninstall|remove [options] <plugin>",
       "arguments": [
         {
@@ -4718,7 +4769,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4756,7 +4807,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4776,7 +4827,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4814,7 +4865,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4843,7 +4894,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4883,7 +4934,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4913,7 +4964,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4933,7 +4984,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4953,7 +5004,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -4982,7 +5033,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5002,7 +5053,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5031,7 +5082,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5060,7 +5111,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5100,7 +5151,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5131,7 +5182,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5161,7 +5212,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5181,7 +5232,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5210,7 +5261,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5241,7 +5292,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5259,6 +5310,26 @@
     },
     {
       "names": [
+        "--correlation-id"
+      ],
+      "documentedSpellings": [
+        "--correlation-id <id>"
+      ],
+      "valueArity": "not-specified-by-doc-table",
+      "documentationUrl": "https://code.claude.com/docs/en/cli-reference#cli-flags",
+      "versionMarkers": [],
+      "provenance": {
+        "evidence": [
+          {
+            "source": "cliDocs",
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
+          }
+        ]
+      },
+      "probeMatches": []
+    },
+    {
+      "names": [
         "--dangerously-load-development-channels"
       ],
       "documentedSpellings": [
@@ -5271,7 +5342,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5291,7 +5362,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5329,7 +5400,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5368,7 +5439,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5397,7 +5468,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5426,7 +5497,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5457,7 +5528,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5487,7 +5558,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5525,7 +5596,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5546,7 +5617,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5575,7 +5646,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5604,7 +5675,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5624,7 +5695,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5653,7 +5724,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5682,7 +5753,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5711,7 +5782,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5740,7 +5811,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5769,7 +5840,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5789,7 +5860,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5809,7 +5880,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5838,7 +5909,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5867,7 +5938,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5896,7 +5967,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5925,7 +5996,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5945,7 +6016,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5974,7 +6045,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -5994,7 +6065,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6020,6 +6091,26 @@
     },
     {
       "names": [
+        "--metadata"
+      ],
+      "documentedSpellings": [
+        "--metadata <key=value>"
+      ],
+      "valueArity": "not-specified-by-doc-table",
+      "documentationUrl": "https://code.claude.com/docs/en/cli-reference#cli-flags",
+      "versionMarkers": [],
+      "provenance": {
+        "evidence": [
+          {
+            "source": "cliDocs",
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
+          }
+        ]
+      },
+      "probeMatches": []
+    },
+    {
+      "names": [
         "--model"
       ],
       "documentedSpellings": [
@@ -6032,7 +6123,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6092,7 +6183,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6122,7 +6213,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6151,7 +6242,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6180,7 +6271,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6209,7 +6300,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6247,7 +6338,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6267,7 +6358,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6296,7 +6387,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6334,7 +6425,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6365,7 +6456,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6395,7 +6486,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6424,7 +6515,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6444,7 +6535,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6477,7 +6568,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6506,7 +6597,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6535,7 +6626,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6564,7 +6655,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6604,7 +6695,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6634,7 +6725,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6663,7 +6754,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6692,7 +6783,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6730,7 +6821,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6768,7 +6859,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6806,7 +6897,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6835,7 +6926,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6855,7 +6946,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6884,7 +6975,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6913,7 +7004,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6933,7 +7024,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6962,7 +7053,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -6991,7 +7082,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -7042,7 +7133,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -7074,7 +7165,7 @@
         "evidence": [
           {
             "source": "cliDocs",
-            "sourceSha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07"
+            "sourceSha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a"
           }
         ]
       },
@@ -7279,6 +7370,11 @@
       "exposedByHelpProbe": true
     },
     {
+      "name": "--correlation-id",
+      "documentedTopLevel": true,
+      "exposedByHelpProbe": false
+    },
+    {
       "name": "--cwd",
       "documentedTopLevel": false,
       "exposedByHelpProbe": true
@@ -7331,6 +7427,11 @@
     {
       "name": "--disallowed-tools",
       "documentedTopLevel": true,
+      "exposedByHelpProbe": true
+    },
+    {
+      "name": "--discard",
+      "documentedTopLevel": false,
       "exposedByHelpProbe": true
     },
     {
@@ -7519,6 +7620,11 @@
       "exposedByHelpProbe": true
     },
     {
+      "name": "--metadata",
+      "documentedTopLevel": true,
+      "exposedByHelpProbe": false
+    },
+    {
       "name": "--mocks",
       "documentedTopLevel": false,
       "exposedByHelpProbe": true
@@ -7642,11 +7748,6 @@
       "name": "--ref",
       "documentedTopLevel": true,
       "exposedByHelpProbe": false
-    },
-    {
-      "name": "--registry",
-      "documentedTopLevel": false,
-      "exposedByHelpProbe": true
     },
     {
       "name": "--remote",
@@ -7874,6 +7975,11 @@
       "exposedByHelpProbe": true
     },
     {
+      "name": "-id",
+      "documentedTopLevel": true,
+      "exposedByHelpProbe": false
+    },
+    {
       "name": "-j",
       "documentedTopLevel": false,
       "exposedByHelpProbe": true
@@ -7924,5 +8030,5 @@
       "exposedByHelpProbe": true
     }
   ],
-  "unclassifiedStaticCandidateCount": 3199
+  "unclassifiedStaticCandidateCount": 3740
 }

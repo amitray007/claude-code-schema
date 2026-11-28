@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.311",
+  "claudeCodeVersion": "2.1.332",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -50,6 +50,10 @@
     "ANTHROPIC_FOUNDRY_AUTH_TOKEN",
     "ANTHROPIC_FOUNDRY_BASE_URL",
     "ANTHROPIC_FOUNDRY_RESOURCE",
+    "ANTHROPIC_GOOGLE_CLOUD_BASE_URL",
+    "ANTHROPIC_GOOGLE_CLOUD_LOCATION",
+    "ANTHROPIC_GOOGLE_CLOUD_PROJECT",
+    "ANTHROPIC_GOOGLE_CLOUD_WORKSPACE_ID",
     "ANTHROPIC_MODEL",
     "ANTHROPIC_ORGANIZATION_ID",
     "ANTHROPIC_PROFILE",
@@ -89,6 +93,7 @@
     "CLAUDE_CODE_ARTIFACT_COMMENTS_AUTOREACT",
     "CLAUDE_CODE_ARTIFACT_PUBLISH_EDITS",
     "CLAUDE_CODE_ATTRIBUTION_HEADER",
+    "CLAUDE_CODE_AUTOMOUNT_ROOTS",
     "CLAUDE_CODE_AUTO_BACKGROUND_WORKER_CHECKIN_SECONDS",
     "CLAUDE_CODE_AUTO_COMPACT_WINDOW",
     "CLAUDE_CODE_AUTO_CONNECT_IDE",
@@ -104,6 +109,7 @@
     "CLAUDE_CODE_CLIENT_CERT",
     "CLAUDE_CODE_CLIENT_KEY",
     "CLAUDE_CODE_CLIENT_KEY_PASSPHRASE",
+    "CLAUDE_CODE_CONFIG_LOCK_WAIT_MS",
     "CLAUDE_CODE_CONNECT_TIMEOUT_MS",
     "CLAUDE_CODE_DEBUG_LOGS_DIR",
     "CLAUDE_CODE_DEBUG_LOG_LEVEL",
@@ -121,14 +127,17 @@
     "CLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_GUARD",
     "CLAUDE_CODE_DISABLE_BG_EXIT_HANDOFF",
     "CLAUDE_CODE_DISABLE_BG_SHELL_PRESSURE_REAP",
+    "CLAUDE_CODE_DISABLE_BG_STABLE_PATH",
     "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS",
     "CLAUDE_CODE_DISABLE_CFC_PROMPT",
     "CLAUDE_CODE_DISABLE_CLAUDE_MDS",
     "CLAUDE_CODE_DISABLE_CRON",
     "CLAUDE_CODE_DISABLE_DANGEROUS_RM_TIMEOUT",
+    "CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME",
     "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS",
     "CLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTS",
     "CLAUDE_CODE_DISABLE_FAST_MODE",
+    "CLAUDE_CODE_DISABLE_FEATURE_FLAGS",
     "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY",
     "CLAUDE_CODE_DISABLE_FILE_CHECKPOINTING",
     "CLAUDE_CODE_DISABLE_FILE_MENTIONS",
@@ -148,17 +157,23 @@
     "CLAUDE_CODE_DISABLE_PERMISSION_PROMPT_NOTIFY_HOOKS",
     "CLAUDE_CODE_DISABLE_POLICY_SKILLS",
     "CLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENY",
+    "CLAUDE_CODE_DISABLE_PROXY_SCHEME_REPAIR",
     "CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK",
+    "CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION",
+    "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
+    "CLAUDE_CODE_DISABLE_SHIP",
     "CLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTS",
     "CLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPT",
     "CLAUDE_CODE_DISABLE_TERMINAL_TITLE",
     "CLAUDE_CODE_DISABLE_THINKING",
     "CLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECK",
+    "CLAUDE_CODE_DISABLE_ULTRATHINK",
     "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT",
     "CLAUDE_CODE_DISABLE_VIRTUAL_SCROLL",
     "CLAUDE_CODE_DISABLE_WEB_FETCH",
     "CLAUDE_CODE_DISABLE_WINDOWS_SHELL_LAUNCHER",
     "CLAUDE_CODE_DISABLE_WORKFLOWS",
+    "CLAUDE_CODE_DROP_UNAVAILABLE_DEFERRED_TOOL",
     "CLAUDE_CODE_EFFORT_LEVEL",
     "CLAUDE_CODE_EMIT_SESSION_STATE_EVENTS",
     "CLAUDE_CODE_ENABLE_AUTO_MODE",
@@ -175,8 +190,10 @@
     "CLAUDE_CODE_ENABLE_TELEMETRY",
     "CLAUDE_CODE_ENABLE_TODO_TOOLS",
     "CLAUDE_CODE_ENHANCED_TELEMETRY_BETA",
+    "CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS",
     "CLAUDE_CODE_EXIT_AFTER_STOP_DELAY",
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS",
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE",
     "CLAUDE_CODE_EXTRA_BODY",
     "CLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENS",
     "CLAUDE_CODE_FORCE_SESSION_PERSISTENCE",
@@ -185,6 +202,7 @@
     "CLAUDE_CODE_FORCE_TERMINAL_IMAGES",
     "CLAUDE_CODE_FORK_SUBAGENT",
     "CLAUDE_CODE_FORWARD_SUBAGENT_TEXT",
+    "CLAUDE_CODE_FULL_SIGN_IN_LINK",
     "CLAUDE_CODE_GATEWAY_HINT_HEADERS",
     "CLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MS",
     "CLAUDE_CODE_GIT_BASH_PATH",
@@ -198,6 +216,7 @@
     "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL",
     "CLAUDE_CODE_IDE_SKIP_VALID_CHECK",
     "CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS",
+    "CLAUDE_CODE_LOOP_KEEPALIVE",
     "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS",
     "CLAUDE_CODE_MAX_CONTEXT_TOKENS",
     "CLAUDE_CODE_MAX_MCP_DESCRIPTION_LENGTH",
@@ -249,9 +268,11 @@
     "CLAUDE_CODE_REMOTE",
     "CLAUDE_CODE_REMOTE_SESSION_ID",
     "CLAUDE_CODE_RESTRICTED",
+    "CLAUDE_CODE_RESUME_HINT_COMMAND",
     "CLAUDE_CODE_RESUME_INTERRUPTED_TURN",
     "CLAUDE_CODE_RESUME_INTERRUPTED_TURN_MAX_AGE_MS",
     "CLAUDE_CODE_RESUME_PROMPT",
+    "CLAUDE_CODE_RESUME_SHOWS_CUT_OFF_CALLS",
     "CLAUDE_CODE_RETRY_WATCHDOG",
     "CLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MS",
     "CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS",
@@ -266,6 +287,7 @@
     "CLAUDE_CODE_SIMPLE",
     "CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT",
     "CLAUDE_CODE_SKIP_ANTHROPIC_AWS_AUTH",
+    "CLAUDE_CODE_SKIP_ANTHROPIC_GOOGLE_CLOUD_AUTH",
     "CLAUDE_CODE_SKIP_AWS_CRED_CACHE",
     "CLAUDE_CODE_SKIP_BEDROCK_AUTH",
     "CLAUDE_CODE_SKIP_FAST_MODE_NETWORK_ERRORS",
@@ -277,6 +299,9 @@
     "CLAUDE_CODE_SKIP_VERTEX_AUTH",
     "CLAUDE_CODE_STARTUP_FAILURE_RESULTS",
     "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP",
+    "CLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPT",
+    "CLAUDE_CODE_SUBAGENT_EFFORT",
+    "CLAUDE_CODE_SUBAGENT_HISTORY",
     "CLAUDE_CODE_SUBAGENT_MODEL",
     "CLAUDE_CODE_SUBAGENT_MODEL_FORCE",
     "CLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTL",
@@ -295,6 +320,7 @@
     "CLAUDE_CODE_TRANSCRIPT_LOCAL_GC",
     "CLAUDE_CODE_USER_DIALOG_TIMEOUT_MS",
     "CLAUDE_CODE_USE_ANTHROPIC_AWS",
+    "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD",
     "CLAUDE_CODE_USE_BEDROCK",
     "CLAUDE_CODE_USE_FOUNDRY",
     "CLAUDE_CODE_USE_MANTLE",
@@ -410,6 +436,7 @@
     "OTEL_METRICS_INCLUDE_VERSION",
     "OTEL_METRIC_EXPORT_INTERVAL",
     "OTEL_RESOURCE_ATTRIBUTES",
+    "OTEL_RESOURCE_INCLUDE_HOST",
     "OTEL_TRACES_EXPORTER",
     "OTEL_TRACES_EXPORT_INTERVAL",
     "SLASH_COMMAND_TOOL_CHAR_BUDGET",
@@ -433,6 +460,7 @@
     "VERTEX_REGION_CLAUDE_5_SONNET",
     "VERTEX_REGION_CLAUDE_FABLE_5",
     "VERTEX_REGION_CLAUDE_FABLE_5_1",
+    "VERTEX_REGION_CLAUDE_FABLE_5_2",
     "VERTEX_REGION_CLAUDE_HAIKU_4_5",
     "VERTEX_REGION_CLAUDE_HAIKU_5_5"
   ],
@@ -505,7 +533,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "86dc1fcc69498159eaf15f446613e847010f9036bfbbdffd4c49350be8489ada",
+    "binarySha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -678,6 +706,10 @@
       "documented": true
     },
     {
+      "name": "ANTHROPIC_FOUNDRY_",
+      "documented": false
+    },
+    {
       "name": "ANTHROPIC_FOUNDRY_API_KEY",
       "documented": true
     },
@@ -695,19 +727,19 @@
     },
     {
       "name": "ANTHROPIC_GOOGLE_CLOUD_BASE_URL",
-      "documented": false
+      "documented": true
     },
     {
       "name": "ANTHROPIC_GOOGLE_CLOUD_LOCATION",
-      "documented": false
+      "documented": true
     },
     {
       "name": "ANTHROPIC_GOOGLE_CLOUD_PROJECT",
-      "documented": false
+      "documented": true
     },
     {
       "name": "ANTHROPIC_GOOGLE_CLOUD_WORKSPACE_ID",
-      "documented": false
+      "documented": true
     },
     {
       "name": "ANTHROPIC_IDENTITY_TOKEN",
@@ -974,6 +1006,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_ARTIFACT_LIVE_WATCH",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_ARTIFACT_MCP",
       "documented": false
     },
@@ -1098,6 +1134,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_AUTOMOUNT_ROOTS",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_AUTOUPDATER_DISABLED_BY_HOST",
       "documented": false
     },
@@ -1154,6 +1194,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_AUTO_MODE_FULL_CONTEXT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS",
       "documented": false
     },
@@ -1186,10 +1230,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_AUTO_MODE_REMOTE_BROWSERO",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_AUTO_MODE_REPO_VISIBILITY",
       "documented": false
     },
@@ -1207,6 +1247,10 @@
     },
     {
       "name": "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_HELD",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_OWN_WORK",
       "documented": false
     },
     {
@@ -1274,11 +1318,23 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_BRIDGE_CHILD_CLI_ENTRYPOINT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_BRIDGE_CHILD_HELD_TO_AUTO",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_BRIDGE_CHILD_MACHINE_SETTINGS",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_BRIDGE_CHILD_PROJECTS_ENTRYPOINT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_BRIDGE_CHILD_START_DIR",
       "documented": false
     },
     {
@@ -1300,6 +1356,10 @@
     {
       "name": "CLAUDE_CODE_BRIDGE_SESSION_ID",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_BRIDGE_SETTINGS_BINDING",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_BRIDGE_SOURCE_DIR",
@@ -1327,6 +1387,10 @@
     },
     {
       "name": "CLAUDE_CODE_CALM_MOCHI",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CCR_AFFINITY_KEY",
       "documented": false
     },
     {
@@ -1358,11 +1422,31 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_CCR_LONG_POLL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CCR_ONE_PLUGIN_LOAD_PER_RELOAD",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_CCR_OWN_CONNECTION_POOL",
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_CCR_REQUESTS_BY_FETCH",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CCR_SKIP_HYDRATE_ON_CURRENT_TIP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CCR_SLOW_SKILLS_WATCH",
       "documented": false
     },
     {
@@ -1378,6 +1462,14 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_CFC_REFUSED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CHILD_NOTES_DIR",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_CHILD_SESSION",
       "documented": true
     },
@@ -1390,7 +1482,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_CHROME_SIDE_PANEL",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_CLASSIFIER_SUMMARY",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CLIENT_",
       "documented": false
     },
     {
@@ -1418,8 +1518,16 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_COLD_COMPACT2",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_COMPILED_ACORN",
       "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CONFIG_LOCK_WAIT_MS",
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_CONFIG_PROBE",
@@ -1432,10 +1540,6 @@
     {
       "name": "CLAUDE_CODE_CONNECT_TIMEOUT_MS",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_CONSENT_POINTERLESS",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_CONTAINER_ID",
@@ -1470,7 +1574,19 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_COWORK_PLUGIN_SKILL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_COWORK_SHELL_CHECK",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_COZY_TEAPOT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CRYPTIC_HORIZON",
       "documented": false
     },
     {
@@ -1510,7 +1626,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_DECSTBM",
+      "name": "CLAUDE_CODE_DEEP_TWILIGHT",
       "documented": false
     },
     {
@@ -1526,11 +1642,31 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DESKTOP_MESSAGE_CARD",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DESKTOP_MODE_FROM_RECORD",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMES",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DESKTOP_RESULT_FIRST",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DESKTOP_SKILLS_PLUGIN_DIR",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_DESKTOP_SKILL_SWITCHES",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAIT",
       "documented": false
     },
     {
@@ -1560,6 +1696,10 @@
     {
       "name": "CLAUDE_CODE_DISABLE_ADVISOR_TOOL",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_AGENT_VIEW",
@@ -1623,7 +1763,7 @@
     },
     {
       "name": "CLAUDE_CODE_DISABLE_BG_STABLE_PATH",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS",
@@ -1654,7 +1794,19 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_DESKTOP_SHIP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_DIR_",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_EARLY_KEY_GUARD",
       "documented": false
     },
     {
@@ -1674,7 +1826,15 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_FAST_MODE",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_FEATURE_FLAGS",
       "documented": true
     },
     {
@@ -1694,11 +1854,19 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_HELD_MESSAGE_RECOGNITION",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_HOME_SETTINGS_SEED",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_HOOK_FORWARDING",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_HTTPS_AGENT_KEEPING",
       "documented": false
     },
     {
@@ -1714,11 +1882,27 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_LAYOUT_CHECK",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_LEGACY_MODEL_REMAP",
       "documented": true
     },
     {
       "name": "CLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_MCP_TASKS",
       "documented": false
     },
     {
@@ -1770,6 +1954,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_NESTED_SESSION_ID",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_NESTED_USER_REPAIR",
       "documented": false
     },
@@ -1810,8 +1998,20 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_POOLED_CONNECTION_IDLE_LIMIT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECK",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENY",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARD",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP",
@@ -1822,7 +2022,19 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_PROXY_SCHEME_REPAIR",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_QUIET_BACKGROUND_WAIT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_REDIRECT_CHECK",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECK",
       "documented": false
     },
     {
@@ -1834,12 +2046,44 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_RESPONSE_COMPARISON",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_SHIP",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_STARTUP_WORK_GATE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_STOP_OF_HELD_MESSAGES",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTS",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_SUBAGENT_HANDBACK",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPT",
@@ -1854,11 +2098,19 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEAD",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_TURN_HANDOFF",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECK",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_ULTRATHINK",
       "documented": true
     },
     {
@@ -1902,16 +2154,16 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_DISPATCH_V2SD",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DONT_INHERIT_ENV",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_DOWNLOAD_DEADLINE_MS_FOR_TESTING",
       "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DROP_UNAVAILABLE_DEFERRED_TOOL",
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_EAGER_FLUSH",
@@ -1927,6 +2179,10 @@
     },
     {
       "name": "CLAUDE_CODE_ELEGANT_MEADOW",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_ELEGANT_MIST",
       "documented": false
     },
     {
@@ -2042,7 +2298,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_ENABLE_WRAP_UP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_ENABLE_XAA",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_END_",
       "documented": false
     },
     {
@@ -2087,7 +2351,7 @@
     },
     {
       "name": "CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_EXECPATH",
@@ -2106,7 +2370,23 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE",
+      "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTART",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTARTED_FROM",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_EXTRA_",
       "documented": false
     },
     {
@@ -2118,7 +2398,23 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INIT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_FEDERATION_CACHE_DIR",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FETCH_PERSONAL_CLOUD_CONFIGURATION",
       "documented": false
     },
     {
@@ -2131,6 +2427,14 @@
     },
     {
       "name": "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_TURN",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FIRST_CALL_THINKING_TITLES",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FIZZY_GROVE",
       "documented": false
     },
     {
@@ -2230,6 +2534,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_FULL_SIGN_IN_LINK",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_GATEWAY_HINT_HEADERS",
       "documented": true
     },
@@ -2254,16 +2562,16 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_GB_REFRESH_INTERVAL_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_GENTLE_PARASOL",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_GIT_BASH_PATH",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_GIT_CHECK_ONLY_IN_REPOSITORY",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_GLOB_HIDDEN",
@@ -2366,11 +2674,27 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOOK_HEARTBEAT_INTERVAL_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOSTED_DESKTOP",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_HOST_",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_ALLOW_RESETS_DENIAL_STREAK",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_AUTH_ASK_AT_START",
       "documented": false
     },
     {
@@ -2382,6 +2706,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_CHECKED_FOLDER",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_CREDS_FILE",
       "documented": false
     },
@@ -2390,7 +2718,23 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_HTTP_PROXY_PORT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_HYBRID_ORGANIZATION_UUID",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_OWNED_SPAWN_ENV",
       "documented": false
     },
     {
@@ -2402,6 +2746,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFF",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_SCHEDULED_RUN",
       "documented": false
     },
@@ -2410,11 +2758,27 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_SHORT_SCRATCHPAD",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_SHORT_TEMP_DIRS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_SHOWS_CONNECTION_NOTICE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_SKILL_CATALOG",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_HOST_SOCKS_PROXY_PORT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_STARTED_AHEAD",
       "documented": false
     },
     {
@@ -2478,6 +2842,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_INDEXED_SALAMANDER",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_INLINE_TOOLS",
       "documented": false
     },
@@ -2491,6 +2859,10 @@
     },
     {
       "name": "CLAUDE_CODE_IS_COWORK",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_I_ACCEPT_CROSS_ORG_DATA_RISK",
       "documented": false
     },
     {
@@ -2514,7 +2886,15 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_LAZY_ENV_GETTERS",
+      "name": "CLAUDE_CODE_LAUNCHED_BY_SESSION_IDS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_LAUNCHER_RUNS_API_KEY_HELPER",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_LAZY_WORKTREE",
       "documented": false
     },
     {
@@ -2522,11 +2902,19 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_LOOP_KEEPALIVE",
+      "name": "CLAUDE_CODE_LINKED_SPINDLE",
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_LOOP_KEEPALIVE",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_LOOP_PERSISTENT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MAIN_REPLY_HOLD_MS",
       "documented": false
     },
     {
@@ -2602,6 +2990,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_MCP_APPS_NO_TOOL_ROUTE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_MCP_AUTO_BACKGROUND_MS",
       "documented": true
     },
@@ -2610,11 +3002,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MCP_HANDED_LISTINGS",
+      "name": "CLAUDE_CODE_MCP_MEMORY_CGROUP",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MCP_MEMORY_CGROUP",
+      "name": "CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL",
       "documented": false
     },
     {
@@ -2623,6 +3015,10 @@
     },
     {
       "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS_BY_NAME",
       "documented": false
     },
     {
@@ -2646,7 +3042,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_MCP_SERVE_GARBAGE_COLLECTIONS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_MCP_SERVE_INTERFACE_MIN_VERSION",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MCP_SERVE_MACHINE_PLUGINS",
       "documented": false
     },
     {
@@ -2658,7 +3062,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_MCP_SERVE_TUNNEL_BINARY_FRAMES",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_MCP_SERVE_WORKSPACE_ROOT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MCP_SKIP_UNCHANGED_RELIST",
       "documented": false
     },
     {
@@ -2678,7 +3090,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MEMORY_API_TOKEN4",
+      "name": "CLAUDE_CODE_MEMORY_CONTEXT_NO_WAIT",
       "documented": false
     },
     {
@@ -2706,10 +3118,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MOCK_TRIAL",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_MODEL_CAPABILITIES",
       "documented": false
     },
@@ -2722,7 +3130,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_MODEL_NOBODY_CHOSE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_NANKEEN_KESTREL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_NATIVE_APP_BUNDLE",
       "documented": false
     },
     {
@@ -2734,12 +3150,28 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_NEW_RENDERER",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_NONBLOCKING_STDOUT",
       "documented": true
     },
     {
       "name": "CLAUDE_CODE_NONSTREAMING_TIMEOUT_RETRIES",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFY",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_NOTIFICATIONS_HOST",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_NO_FLICKER",
@@ -2771,6 +3203,10 @@
     },
     {
       "name": "CLAUDE_CODE_OAUTH_TOKEN_FILE_DESCRIPTOR",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_OFF_PERSONS_MACHINE",
       "documented": false
     },
     {
@@ -2810,6 +3246,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_OVERLOADED_RETRY_MAX_WAIT_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_OVERRIDE_DATE",
       "documented": false
     },
@@ -2834,6 +3274,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_PEPPY_STARLIGHT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PERFETTO_TRACE",
       "documented": false
     },
@@ -2850,6 +3294,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_PERSONAL_HOOKS_OFF",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PER_TURN_TIMING",
       "documented": false
     },
@@ -2862,7 +3310,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_PLAIN_DELTA_DIRECT_WRITE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PLAIN_DELTA_FAST_PATH",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_PLAIN_DELTA_TAKE_AT_SOURCE",
       "documented": false
     },
     {
@@ -2910,12 +3366,20 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_PLUGIN_MCPB_DIR",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PLUGIN_NAME",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_PLUGIN_PREFER_HTTPS",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINT",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PLUGIN_SEED_DIR",
@@ -2986,12 +3450,28 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_PROGRAM_USE_CASE_ID",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_PROGRAM_USE_CASE_STAMPED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PROJECTS_SESSION",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_PROJECT_DIR_NAME",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_PROJECT_DOC_LOOK_TIMEOUT_MS",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PROMPT_CACHE_TTL",
@@ -3042,6 +3522,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLL",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_RATE_LIMIT_TIER",
       "documented": false
     },
@@ -3055,6 +3539,10 @@
     },
     {
       "name": "CLAUDE_CODE_RELAUNCH_",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RELAUNCH_BYPASS_SWITCH",
       "documented": false
     },
     {
@@ -3079,6 +3567,18 @@
     },
     {
       "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_LEVEL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RELAUNCH_RESUME_HINT_FLAGS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RELAUNCH_SANDBOX_HOLD",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RELAUNCH_SEAT_LAUNCH",
       "documented": false
     },
     {
@@ -3138,6 +3638,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REMOTE_STALL_CHECK_INTERVAL_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_ADOPT_MCP",
       "documented": false
     },
@@ -3150,11 +3654,19 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOST",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_FORWARD",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_REMOTE_TOOLS_HOST_IDLE_RELEASE_MINUTES",
       "documented": false
     },
     {
@@ -3190,11 +3702,23 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REPLY_GATE_POLICY",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REPORT_FINDINGS",
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REPORT_REPO_PROVENANCE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REPO_CHECKOUTS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_REQUIRED_PLUGINS_HOLD",
       "documented": false
     },
     {
@@ -3214,8 +3738,16 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_RESUME_CACHE_WARM",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_RESUME_FROM_SESSION",
       "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RESUME_HINT_COMMAND",
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_RESUME_INTERRUPTED_TURN",
@@ -3239,7 +3771,7 @@
     },
     {
       "name": "CLAUDE_CODE_RESUME_SHOWS_CUT_OFF_CALLS",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_RESUME_SOURCE_ALIVE",
@@ -3290,6 +3822,14 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_RUNNER_MODEL_SOCKET",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RUNNER_START_NOTES",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_RUSTLING_PIXEL",
       "documented": false
     },
@@ -3307,6 +3847,10 @@
     },
     {
       "name": "CLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SCRATCHPAD_DIR",
       "documented": false
     },
     {
@@ -3334,6 +3878,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SDK_MCP_TOOL_IDLE_TIMEOUT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SDK_READS_SESSION_STATE",
       "documented": false
     },
@@ -3346,8 +3894,20 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SENDS_VIA_SESSION_SERVICE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SEND_FEEDBACK",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_SERVED_PATHS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SERVED_SCHEMA_VERSION",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SESSIONEND_HOOKS_TIMEOUT_MS",
@@ -3367,6 +3927,14 @@
     },
     {
       "name": "CLAUDE_CODE_SESSION_ATTENDED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SESSION_BEGAN_AS_COPY",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SESSION_CREATED_AT_MS",
       "documented": false
     },
     {
@@ -3398,12 +3966,36 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_SHELL_HANDOVER_KEY",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SHELL_HANDOVER_PATH",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SHELL_LAUNCHER_SCRIPT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SHELL_MCP_SERVERS",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_SHELL_PREFIX",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_SHINY_FOUNTAIN",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SHOWN_PLUGINS_DIR",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SILENT_TURN_REMINDER",
@@ -3451,7 +4043,7 @@
     },
     {
       "name": "CLAUDE_CODE_SKIP_ANTHROPIC_GOOGLE_CLOUD_AUTH",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_SKIP_AWS_CRED_CACHE",
@@ -3546,6 +4138,14 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SORTED_OTTER",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SPARE_DEFER_ALL_MCP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SPAWNED_BY_SERVER",
       "documented": false
     },
@@ -3554,11 +4154,19 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SPEND_PROJECT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SSE_PORT",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_STALL_TIMEOUT_MS_FOR_TESTING",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILE",
       "documented": false
     },
     {
@@ -3574,6 +4182,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_STOP_ON_UNUSABLE_PROFILE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_STREAMED_BUMBLEBEE",
       "documented": false
     },
@@ -3582,8 +4194,24 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPT",
+      "name": "CLAUDE_CODE_STREAM_EVENT_HOLD_MS",
       "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STREAM_EVENT_MAX_LINE_BYTES",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STREAM_EVENT_NO_SUBSCRIBER_HOLD_MS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STREAM_TIMER_SLACK_MS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPT",
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_SUBAGENT_CACHE_EVICT",
@@ -3594,8 +4222,12 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SUBAGENT_EFFORT",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_SUBAGENT_HISTORY",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_SUBAGENT_MODEL",
@@ -3686,6 +4318,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_SYSTEM_PROMPT_FEATURE_FLAG",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SYSTEM_PROMPT_GB_FEATURE",
       "documented": false
     },
@@ -3714,31 +4350,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_TELEPORT_MOVE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_TERMINAL_MCP_TOOLS",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_TERMINAL_RECORDING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEST_ALLOW_REAL_NETWORK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEST_FIXTURES_ROOT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEST_FORCE_DENY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEST_NO_GIT_BASH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEST_NO_PWSH",
       "documented": false
     },
     {
@@ -3750,7 +4370,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_THINKING_RESUMPTION",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_THISTLE_GREBE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_THREAD_CPU_ONE_IN",
       "documented": false
     },
     {
@@ -3802,6 +4430,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_TOOL_PICTURE_SERVERS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_TOOL_USE_ID",
       "documented": false
     },
@@ -3826,7 +4458,15 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_TRANSCRIPT_TAIL_LOAD",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_TRIGGER_ID",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_TUI_ASKED",
       "documented": false
     },
     {
@@ -3846,15 +4486,51 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ULTRAREVIEW_PREFLIGHT_FIXTURE",
+      "name": "CLAUDE_CODE_ULTRAREVIEW_LAUNCH_RECORD",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ULTRAREVIEW_QUOTA_FIXTURE",
+      "name": "CLAUDE_CODE_ULTRAREVIEW_PR_AS_MERGED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_ULTRAREVIEW_REVIEW_MD_FILE",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_UNWATCHED_REPLY_HOLD_MS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_UPFRONT_TOOLS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_CHECK_MODELS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_PROVIDERS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ANY_CHECK_MODEL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_DIRECT_API",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ROUTINE_SERVER_CHECK_PROVIDERS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_SERVER_CHECK_PROVIDERS",
       "documented": false
     },
     {
@@ -3875,7 +4551,7 @@
     },
     {
       "name": "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_USE_BEDROCK",
@@ -3930,12 +4606,20 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_WATCHED_SLEEP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_WEBFETCH_CACHE_TTL_MS",
       "documented": true
     },
     {
       "name": "CLAUDE_CODE_WEBFETCH_DEADLINE_MS",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_WEBFETCH_MCP_TOOL",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
@@ -3975,6 +4659,10 @@
     },
     {
       "name": "CLAUDE_CODE_WISE_COMET",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_WITHHOLD_PRODUCT_EVENTS",
       "documented": false
     },
     {
@@ -4023,6 +4711,10 @@
     },
     {
       "name": "CLAUDE_CODE_WORKSPACE_HOST_PATHS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_YOU_SHOULD_KNOW_AUTO_SEND",
       "documented": false
     },
     {
