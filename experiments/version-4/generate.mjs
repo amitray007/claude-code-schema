@@ -216,6 +216,8 @@ if (v3Result.code !== 0) throw new Error(`Version 3 base generation failed:\n${v
 const v3Manifest = await readJson(version3Directory, "output", "manifest.json");
 const version = v3Manifest.claudeCodeVersion;
 const inheritedEnvSchema = await readJson(version3Directory, "output", "env.schema.json");
+// Plugins moved out of anthropics/claude-code after v2.1.311; claude-plugins-official has no release tags.
+const officialPluginsCommit = "0fbfda5a91f4adc311daca25acc99132f40f0b6e";
 const sourceDefinitions = {
   settingsDocsExpanded: ["https://code.claude.com/docs/en/settings-reference.md", "per-key settings entries: scope, type, default, and official example"],
   envDocsExpanded: ["https://code.claude.com/docs/en/env-vars.md", "primary configurable environment-variable reference and cross-references"],
@@ -234,7 +236,7 @@ const sourceDefinitions = {
   officialStrictSettingsExample: [`https://raw.githubusercontent.com/anthropics/claude-code/v${version}/examples/settings/settings-strict.json`, "tag-pinned strict settings example"],
   officialSandboxSettingsExample: [`https://raw.githubusercontent.com/anthropics/claude-code/v${version}/examples/settings/settings-bash-sandbox.json`, "tag-pinned sandbox settings example"],
   officialManagedSettingsExample: [`https://raw.githubusercontent.com/anthropics/claude-code/v${version}/examples/mdm/managed-settings.json`, "tag-pinned managed settings example"],
-  officialHookValidator: [`https://raw.githubusercontent.com/anthropics/claude-code/v${version}/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh`, "tag-pinned official hook validation logic"]
+  officialHookValidator: [`https://raw.githubusercontent.com/anthropics/claude-plugins-official/${officialPluginsCommit}/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh`, "commit-pinned official hook validation logic"]
 };
 const fetched = await Promise.all(Object.entries(sourceDefinitions).map(([id, [url, role]]) => fetchSource(id, url, role)));
 const sources = Object.fromEntries(fetched.map((source) => [source.id, source]));
