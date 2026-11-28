@@ -2,100 +2,100 @@
   "schemaVersion": 1,
   "sourcePolicy": "current official documentation, release-tagged first-party examples, integrity-verified platform package, bounded CLI probes, and isolated runtime validation; SchemaStore is not a generation source",
   "artifactKind": "claude-code-surface-manifest",
-  "claudeCodeVersion": "2.1.311",
+  "claudeCodeVersion": "2.1.332",
   "release": {
     "npmPackage": "@anthropic-ai/claude-code",
-    "npmIntegrity": "sha512-7SgBitii1ZscdbRJXLcub7Vv2pfvH3wo7RrCKg4vZpklIfz9HgigJFFJGIjCY6jzoPDvbQcwwugvm3A8PTejzw==",
-    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.311.tgz",
+    "npmIntegrity": "sha512-tvSh6bLvEbd97APD31AnojOrRC3AmcRj5R8sF8QIQitu3x2ucOb1kKmTkGDw41kjva+CGJfpkt+wYouk6yv56Q==",
+    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.332.tgz",
     "platformPackages": {
-      "@anthropic-ai/claude-code-linux-x64": "2.1.311",
-      "@anthropic-ai/claude-code-win32-x64": "2.1.311",
-      "@anthropic-ai/claude-code-darwin-x64": "2.1.311",
-      "@anthropic-ai/claude-code-linux-arm64": "2.1.311",
-      "@anthropic-ai/claude-code-win32-arm64": "2.1.311",
-      "@anthropic-ai/claude-code-darwin-arm64": "2.1.311",
-      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.311",
-      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.311"
+      "@anthropic-ai/claude-code-linux-x64": "2.1.332",
+      "@anthropic-ai/claude-code-win32-x64": "2.1.332",
+      "@anthropic-ai/claude-code-darwin-x64": "2.1.332",
+      "@anthropic-ai/claude-code-linux-arm64": "2.1.332",
+      "@anthropic-ai/claude-code-win32-arm64": "2.1.332",
+      "@anthropic-ai/claude-code-darwin-arm64": "2.1.332",
+      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.332",
+      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.332"
     },
-    "expectedGitTag": "v2.1.311",
+    "expectedGitTag": "v2.1.332",
     "selectedPlatformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "platformNpmIntegrity": "sha512-dk1lVMt7n+NlYucKM7dLp/PfrK32pa/4oKQkacfazlSj8rG+hkH67wnDnaFG9Gs2al3OjK8PTVHgZ2WGHXoWUg==",
+    "platformNpmIntegrity": "sha512-f4JWhzwYutJIHScC7/dYOPX6s28tt7ZADhsOi8zwOHq5fFPEuUeChh2NMfinSg0GrUckYxaeebC4h0DqiKzLcw==",
     "platformIntegrityVerified": true,
-    "binarySha256": "86dc1fcc69498159eaf15f446613e847010f9036bfbbdffd4c49350be8489ada"
+    "binarySha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026"
   },
   "sources": [
     {
       "id": "npmRelease",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.311",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.311",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.332",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.332",
       "role": "release identity and platform matrix",
-      "sha256": "3a353370bb4ba0c05fad15b1e337c34f2a3177d0e9bf44909e472b8423c1a303",
-      "bytes": 3531
+      "sha256": "6f2f4e6d6e452545b7818f576042509cd947ec242f3ea3494d39e733ee472ce7",
+      "bytes": 3502
     },
     {
       "id": "npmLatest",
       "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "role": "guard that mutable docs are paired with the current release",
-      "sha256": "3a353370bb4ba0c05fad15b1e337c34f2a3177d0e9bf44909e472b8423c1a303",
-      "bytes": 3531
+      "sha256": "6f2f4e6d6e452545b7818f576042509cd947ec242f3ea3494d39e733ee472ce7",
+      "bytes": 3502
     },
     {
       "id": "settingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "public per-key settings entries: scope, type, default, example",
-      "sha256": "11690fbd68f047e26f815ddecfca589e112c0618cc9d48db51f9e05d96d655fa",
-      "bytes": 442464
+      "sha256": "955ec60686c2bc0f4cc32590eac6a791f78794d824380a5c06c86a263eaee2f2",
+      "bytes": 463611
     },
     {
       "id": "envDocs",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "public environment-variable existence and prose",
-      "sha256": "09850337bb86c460436fcc00148f40134216bcf24fd0bf84ff400fc6a6c28abb",
-      "bytes": 185512
+      "sha256": "30cd22fe95a40ced8d175d368d5e915441014255f40965e681d2a3dcbdff317e",
+      "bytes": 194781
     },
     {
       "id": "cliDocs",
       "requestedUrl": "https://code.claude.com/docs/en/cli-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/cli-reference.md",
       "role": "public top-level flags and prose",
-      "sha256": "9a68c8f3c42d6b42031f6b3080f9a6c32e86aac6fb3f2ffb1aaae1abeb3d4f07",
-      "bytes": 51769
+      "sha256": "6f14dee1b0d15f83910653e82fe01c11cf688dc6d3c31790c3a4cd187bac367a",
+      "bytes": 52983
     },
     {
       "id": "keybindingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "public actions, contexts, and default shortcuts",
-      "sha256": "7619c12e48223c41e5a0175043dfda4c91669ed1e1251b0589f79217394c7a78",
-      "bytes": 40376
+      "sha256": "cd004eb4b6c602dc2074a7c89422d3d6bf012c7f637e1d38b888ac3a13d642b3",
+      "bytes": 40284
     },
     {
       "id": "docsIndex",
       "requestedUrl": "https://code.claude.com/docs/llms.txt",
       "resolvedUrl": "https://code.claude.com/docs/llms.txt",
       "role": "documentation route discovery",
-      "sha256": "f9a44a894b0cf6375d66ac968462fa475e9a77b769f9392b1dd8577354a1ad42",
-      "bytes": 63686
+      "sha256": "1c87ddefe48af186c0cdc53c00897e8a41a2f0a464762f40ecfc47a673c230d9",
+      "bytes": 53605
     },
     {
       "id": "platformPackageMetadata",
-      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.311",
-      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.311",
+      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.332",
+      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.332",
       "role": "exact platform tarball identity and integrity",
-      "sha256": "1762fdc3181bdbc74edfca15eaa3bbe8a907ab69e025c563081ebaa7fa58f525",
-      "bytes": 2560
+      "sha256": "fdfa8df10348d48e2a7510bad8753107f7134f849b0023b408f276391b76d5f5",
+      "bytes": 2531
     },
     {
       "id": "platformTarball",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.311.tgz",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.311.tgz",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.332.tgz",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.332.tgz",
       "role": "integrity-verified package used for static inspection and safe probing",
-      "sha256": "4353c611f9a33063c5525348a15f1212bdc0085e4a7a81b8370b790003df1b56",
-      "bytes": 132803556,
-      "npmIntegrity": "sha512-dk1lVMt7n+NlYucKM7dLp/PfrK32pa/4oKQkacfazlSj8rG+hkH67wnDnaFG9Gs2al3OjK8PTVHgZ2WGHXoWUg==",
+      "sha256": "1c89f2f1e0bee93742cff8de9181fc07c702ce0651f1492bb3b97487d3a84af1",
+      "bytes": 186117258,
+      "npmIntegrity": "sha512-f4JWhzwYutJIHScC7/dYOPX6s28tt7ZADhsOi8zwOHq5fFPEuUeChh2NMfinSg0GrUckYxaeebC4h0DqiKzLcw==",
       "integrityVerified": true
     },
     {
@@ -103,8 +103,8 @@
       "role": "extracted executable used only for static strings and bounded help/version probes",
       "extractedFrom": "platformTarball",
       "pathInPackage": "package/claude",
-      "sha256": "86dc1fcc69498159eaf15f446613e847010f9036bfbbdffd4c49350be8489ada",
-      "bytes": 293776752,
+      "sha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026",
+      "bytes": 402325736,
       "executedOperations": [
         "--version",
         "--help",
@@ -113,161 +113,161 @@
     },
     {
       "id": "matchingTagChangelog",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/CHANGELOG.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/CHANGELOG.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/CHANGELOG.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/CHANGELOG.md",
       "role": "release-scoped change hints",
-      "sha256": "4e24483ce08971519d7f62f658fdedf3c1fac95518e910d120ba5a852b2f9e4d",
-      "bytes": 1098877
+      "sha256": "4192cfdae7e1401a199984dcc4910cdb8491550eadb2150a541d55d4464aa5ad",
+      "bytes": 1423161
     },
     {
       "id": "githubReleaseNotes",
-      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.311",
-      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.311",
+      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.332",
+      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.332",
       "role": "matching GitHub release metadata and notes",
-      "sha256": "9736dc9da57d17a51d753fcc972e8fde5c6a39338c509ddc8a04c98cef727870",
-      "bytes": 30279
+      "sha256": "6b56f6f5029b6f3fcdec0ffc29d16ec6e0e40e424848cc96ad2d2f548ad8a63e",
+      "bytes": 41642
     },
     {
       "id": "settingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "per-key settings entries: scope, type, default, and official example",
-      "sha256": "11690fbd68f047e26f815ddecfca589e112c0618cc9d48db51f9e05d96d655fa",
-      "bytes": 442464
+      "sha256": "955ec60686c2bc0f4cc32590eac6a791f78794d824380a5c06c86a263eaee2f2",
+      "bytes": 463611
     },
     {
       "id": "envDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "primary configurable environment-variable reference and cross-references",
-      "sha256": "09850337bb86c460436fcc00148f40134216bcf24fd0bf84ff400fc6a6c28abb",
-      "bytes": 185512
+      "sha256": "30cd22fe95a40ced8d175d368d5e915441014255f40965e681d2a3dcbdff317e",
+      "bytes": 194781
     },
     {
       "id": "keybindingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "contexts, actions, version bounds, keystroke syntax, unbinding, validation behavior",
-      "sha256": "7619c12e48223c41e5a0175043dfda4c91669ed1e1251b0589f79217394c7a78",
-      "bytes": 40376
+      "sha256": "cd004eb4b6c602dc2074a7c89422d3d6bf012c7f637e1d38b888ac3a13d642b3",
+      "bytes": 40284
     },
     {
       "id": "pluginReferenceDocs",
       "requestedUrl": "https://code.claude.com/docs/en/plugins-reference.md",
-      "resolvedUrl": "https://code.claude.com/docs/en/plugins-reference.md",
+      "resolvedUrl": "https://code.claude.com/docs/en/plugins/manifest-reference.md",
       "role": "plugin configuration and plugin settings",
-      "sha256": "a10a371d18d571e769f99720d4402f3ec13ceb668561266f57145cfa940fa4ed",
-      "bytes": 43335
+      "sha256": "bcd6278cef41259de55b509ae9d9f91c9d2fba1c369798ec1a6667738ae32986",
+      "bytes": 43583
     },
     {
       "id": "statuslineDocs",
       "requestedUrl": "https://code.claude.com/docs/en/statusline.md",
       "resolvedUrl": "https://code.claude.com/docs/en/statusline.md",
       "role": "statusLine and subagentStatusLine structures",
-      "sha256": "a2391a0f4b8892bd32c0ea95d3d3d25f319c6891c963895ea0f2dd4c74150aa4",
-      "bytes": 66126
+      "sha256": "00d24928b7892fe44e18b7ec99b9c54af6623b07e070082c1408af03954cd3ad",
+      "bytes": 62653
     },
     {
       "id": "desktopDocs",
       "requestedUrl": "https://code.claude.com/docs/en/desktop.md",
       "resolvedUrl": "https://code.claude.com/docs/en/desktop.md",
       "role": "Desktop-only managed settings",
-      "sha256": "939b8a6fa08689089e928f29fc7c98f5af5e279eb39b0ce1f9a702463a819eb2",
-      "bytes": 203188
+      "sha256": "ee2bb007396744a721c4e0220f9841c76863aceaab525fe0da6e92a292fd1368",
+      "bytes": 238563
     },
     {
       "id": "hooksDocs",
       "requestedUrl": "https://code.claude.com/docs/en/hooks.md",
       "resolvedUrl": "https://code.claude.com/docs/en/hooks.md",
       "role": "hook configuration structure",
-      "sha256": "86de346e7bfcfac466578190c46e003b5f0b17796855166f23806c8da26b6a0d",
-      "bytes": 282618
+      "sha256": "d16003851f60562eaa793e6270316b17550f8e24691214d7d798e5a503537c79",
+      "bytes": 301732
     },
     {
       "id": "monitoringDocs",
       "requestedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "resolvedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "role": "standard OpenTelemetry environment configuration",
-      "sha256": "a2762ce43f1bbb8b58f19a445c82428ef32020c0aa100c487def756dc9a47dbd",
-      "bytes": 172415
+      "sha256": "3d2acf52a057c903a308047771f1bec4e10b3ff9340c46e8acb643c5dca61a4b",
+      "bytes": 183788
     },
     {
       "id": "autoModeConfigDocs",
       "requestedUrl": "https://code.claude.com/docs/en/auto-mode-config.md",
       "resolvedUrl": "https://code.claude.com/docs/en/auto-mode-config.md",
       "role": "autoMode nested rule structure",
-      "sha256": "8a540674a790152f0537ae66652b67677a1c83431da7baa3b9e24df3af0ebd28",
-      "bytes": 33094
+      "sha256": "4f8b0a2607c95dd52f27d4e9d808a7ef2f665c0a2db32ff23e6adfb650ce1589",
+      "bytes": 35055
     },
     {
       "id": "voiceDictationDocs",
       "requestedUrl": "https://code.claude.com/docs/en/voice-dictation.md",
       "resolvedUrl": "https://code.claude.com/docs/en/voice-dictation.md",
       "role": "voice nested settings",
-      "sha256": "dd7d3113d5f7c2c085f985c8ca94ead2f7606839fc724f4692c451e8fb36ed70",
-      "bytes": 19093
+      "sha256": "87a15cabf43071927fe9b3d6988ce695761b733a3e3799ecc1b3973eed11bbff",
+      "bytes": 22158
     },
     {
       "id": "sandboxingDocs",
       "requestedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "resolvedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "role": "sandbox behavior and nested configuration",
-      "sha256": "c81fee95ac9d9eec8571cfeecff26954d06e7c0f1a7de119b8efc5650e2cdf48",
-      "bytes": 107062
+      "sha256": "df134ef182b9dcd35f5f0bbaeed71fa119667a83fa732ec0ce3ee06887861b3e",
+      "bytes": 111994
     },
     {
       "id": "managedMcpDocs",
       "requestedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "resolvedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "role": "managed MCP policy structures",
-      "sha256": "fff3b7777287ea7a8ba4769f8f807e3da62b65a79d454cee7762204fabe29459",
-      "bytes": 46928
+      "sha256": "88887786f7ac91c9bc180a9ff5a1d5fec6c6a51223f003612b24b574ba4a9346",
+      "bytes": 47317
     },
     {
       "id": "serverManagedSettingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "role": "server-managed settings delivery and scope",
-      "sha256": "1eaf39eb0e023b5c430fada234da806071d335363d333bd2031a303a1eeb30ab",
-      "bytes": 48549
+      "sha256": "f3d794983224ecc5590e6160dfb3a09dabfb3b89d5a22e93e76e2c15dd130b19",
+      "bytes": 55360
     },
     {
       "id": "officialSettingsExamplesReadme",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/README.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/README.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/README.md",
       "role": "tag-pinned official settings examples",
       "sha256": "07ce243f3fb58b45b4505bd813624ac041a3d101c4de2777379aadce27b106d2",
       "bytes": 2468
     },
     {
       "id": "officialStrictSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/settings-strict.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/settings-strict.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/settings-strict.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/settings-strict.json",
       "role": "tag-pinned strict settings example",
       "sha256": "24434853701e419d030668ca1f045f115cb66cca6edc3748dc90c0d3fa558843",
       "bytes": 608
     },
     {
       "id": "officialSandboxSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/settings-bash-sandbox.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/settings/settings-bash-sandbox.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/settings-bash-sandbox.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/settings/settings-bash-sandbox.json",
       "role": "tag-pinned sandbox settings example",
       "sha256": "d3b8f709f9b783b38fac3c10f4c15fa28a8eedb44cd644f1140a788115de5d15",
       "bytes": 442
     },
     {
       "id": "officialManagedSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/mdm/managed-settings.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/examples/mdm/managed-settings.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/mdm/managed-settings.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.332/examples/mdm/managed-settings.json",
       "role": "tag-pinned managed settings example",
       "sha256": "61592cdc3d8983265ea33becbb59162c75b5cd9e26af7204b09b02c1488b6ad6",
       "bytes": 73
     },
     {
       "id": "officialHookValidator",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.311/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh",
-      "role": "tag-pinned official hook validation logic",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/plugin-dev/skills/hook-development/scripts/validate-hook-schema.sh",
+      "role": "commit-pinned official hook validation logic",
       "sha256": "e7785d6c61d368f5ea5270c979753aea02f776f5b6aa220137ec4585abd720c2",
       "bytes": 5081
     }
@@ -275,86 +275,86 @@
   "artifacts": {
     "settings.schema.json": {
       "artifactKind": "settings-json-schema",
-      "sha256": "ad7d68f072f9ae314465bcb0da3b11836e0e95b62db66b57e8196603d1ba3da2"
+      "sha256": "60386cfb9acf9ef279be28a546589b05740ff9bdf00ef2cde445ee7616eae41b"
     },
     "global-config.schema.json": {
       "artifactKind": "global-config-json-schema",
-      "sha256": "fa105ad7e63b42e8b677b34175a5bfec9148dc112b0e58b0c0f9918eb839e09b"
+      "sha256": "3b1ff6fe7a5e47a77d31e248f64f7e4a141615e51a238fa97aec67b6aa893b78"
     },
     "desktop-managed-settings.schema.json": {
       "artifactKind": "desktop-managed-settings-json-schema",
-      "sha256": "fed6011a64e13ac8b0dc244a3b1cdf71c774c9ac29849fd88732162d236f94cc"
+      "sha256": "a3146c8cfab9977fa9337e68b30de25df5152edcdf577561fcc52ca646163c84"
     },
     "environment.schema.json": {
       "artifactKind": "environment-object-json-schema",
-      "sha256": "1c4674aa6640690fda010348fd65b8a2ebd66f73cb36c305957e6b562291f3e7"
+      "sha256": "39e01d67d20838a856a5863c8279beaffd3bc33abc941ee7a25e68377cbb6a7d"
     },
     "keybindings.schema.json": {
       "artifactKind": "keybindings-json-schema",
-      "sha256": "c880ad30fa5ba4f82f79f5662072b64cde748c12ca3af328aff970953e9f1f48"
+      "sha256": "59345a1ba203e43b9ebce2f2da1cfb5ad09f137fdc4e8f6916b0e237dfa13a1d"
     },
     "keybindings.compat.schema.json": {
       "artifactKind": "keybindings-runtime-compat-json-schema",
-      "sha256": "002c78d5cfe445ee7dd43a9c627bf98ad763660bd532fdebdfec762696d4e75d"
+      "sha256": "1bd8b2c9ed6e93bf89fde04c8345d6c0c02f8df93d3d8b1d6014433dd27b16a5"
     },
     "settings.catalog.json": {
       "artifactKind": "settings-surface-catalog",
-      "sha256": "821cc0bed152cefc8b11c92a5414e82f55e038bd87f403caa20cd8516d6eb712"
+      "sha256": "a11220ef2b0ab09c09b4df1a169d5161123e440d128d8be9bdda7b26f7d5e38a"
     },
     "environment.catalog.json": {
       "artifactKind": "environment-surface-catalog",
-      "sha256": "89a31e6a5e031119c2553e502ffa8ea112169c7de622a6f76cb9a9887eaea171"
+      "sha256": "d7e4ee0952ec35c98d712901de1854e7ae88a91d2e399ff910be3195030781cd"
     },
     "cli.catalog.json": {
       "artifactKind": "cli-surface-catalog",
-      "sha256": "ae62feb0f7c0a9778f895aad576f9500d61b1dea8e2ddd6dc75259ed286310ad"
+      "sha256": "d0f21b1364fa14fa5a29152c7f6ae90fadd2735d7f520e33c0c322680af4f8db"
     },
     "keybindings.catalog.json": {
       "artifactKind": "keybindings-surface-catalog",
-      "sha256": "2d9bbee13cfc57658214fef34fd789e98a9e525604ecdf8920c2fd96c7811e6a"
+      "sha256": "d70e667b74c6c50457aa5f21675c7b5651bc3c65aa06b4def7a276326f111b46"
     },
     "review.catalog.json": {
       "artifactKind": "release-review-catalog",
-      "sha256": "64a0512aff7a6b86deafcaf3256c91345e2f7cd0677f8a1e3eb9b8c76a1d2242"
+      "sha256": "e66521ec50a80f5f682320d50c5290cae03a7ea5dd3de2fe941077b2cf87655a"
     },
     "claude-code.schema.json": {
       "artifactKind": "combined-configuration-envelope-json-schema",
-      "sha256": "c9d12f98da22697be547a9ffc28a1562e2c862a437409277fb1a6762b83716a8"
+      "sha256": "20de7c37ca9c24c34cd6f6c2463528434bea7e2b83f96da161383a95cc5800d2"
     },
     "catalog.json": {
       "artifactKind": "claude-code-release-catalog",
-      "sha256": "5bf7a060aad5c16f8ea56ca37560ce0b476686857a14dbf077581214f671f65c"
+      "sha256": "c60cb1400ec2f8fae3ee750d8d59edc70ef3bae9dcb970184ff7f498ac326f35"
     }
   },
   "counts": {
-    "documentedSettingsRows": 244,
-    "settingsSchemaProperties": 184,
+    "documentedSettingsRows": 248,
+    "settingsSchemaProperties": 187,
     "untypedSettingsProperties": 0,
-    "documentedEnvironmentVariables": 396,
-    "documentedTopLevelFlags": 80,
+    "documentedEnvironmentVariables": 424,
+    "documentedTopLevelFlags": 82,
     "documentedKeybindingActions": 147,
     "documentedKeybindingContexts": 27,
     "keybindingSchemaActions": 139,
-    "probedCommands": 56,
-    "probedOptionsAcrossCommands": 245,
-    "probedArgumentsAcrossCommands": 37,
+    "probedCommands": 57,
+    "probedOptionsAcrossCommands": 246,
+    "probedArgumentsAcrossCommands": 38,
     "uniqueProbedOptionNames": 152,
-    "staticEnvironmentCandidates": 880,
-    "staticCliOptionStringCandidates": 3365,
-    "retainedStaticCliOptionCandidates": 166,
-    "binaryCorroboratedDocumentedSettings": 181,
+    "staticEnvironmentCandidates": 1046,
+    "staticCliOptionStringCandidates": 3909,
+    "retainedStaticCliOptionCandidates": 169,
+    "binaryCorroboratedDocumentedSettings": 182,
     "binaryCorroboratedDocumentedKeybindingActions": 138,
-    "changelogBullets": 92,
-    "changelogEntriesNeedingReview": 92,
-    "typedSettingsProperties": 184,
-    "settingsFacts": 256,
-    "runtimeSettingsDiagnostics": 106,
-    "environmentSchemaProperties": 423,
+    "changelogBullets": 150,
+    "changelogEntriesNeedingReview": 150,
+    "typedSettingsProperties": 187,
+    "settingsFacts": 261,
+    "runtimeSettingsDiagnostics": 105,
+    "environmentSchemaProperties": 451,
     "globalConfigProperties": 10,
     "desktopManagedProperties": 2,
     "legacyCandidatesAccounted": 7,
     "retiredKeybindingActions": 0,
-    "runtimeKeybindingActionCandidates": 729,
+    "runtimeKeybindingActionCandidates": 805,
     "publishedArtifacts": 15,
     "digestedArtifacts": 13,
     "publishedSchemas": 7,
@@ -389,6 +389,7 @@
       "--append-subagent-system-prompt-file",
       "--append-system-prompt-file",
       "--channels",
+      "--correlation-id",
       "--dangerously-load-development-channels",
       "--enable-auto-mode",
       "--exec",
@@ -396,6 +397,7 @@
       "--init-only",
       "--maintenance",
       "--max-turns",
+      "--metadata",
       "--permission-prompt-tool",
       "--rc",
       "--ref",
@@ -419,10 +421,7 @@
       "ANTHROPIC_DEFAULT_HAIKU_MODEL_SUPPORTED_CAPABILITIES3",
       "ANTHROPIC_ENVIRONMENT_ID",
       "ANTHROPIC_ENVIRONMENT_KEY",
-      "ANTHROPIC_GOOGLE_CLOUD_BASE_URL",
-      "ANTHROPIC_GOOGLE_CLOUD_LOCATION",
-      "ANTHROPIC_GOOGLE_CLOUD_PROJECT",
-      "ANTHROPIC_GOOGLE_CLOUD_WORKSPACE_ID",
+      "ANTHROPIC_FOUNDRY_",
       "ANTHROPIC_IDENTITY_TOKEN",
       "ANTHROPIC_IDENTITY_TOKEN_FILE",
       "ANTHROPIC_LOG",
@@ -473,6 +472,7 @@
       "CLAUDE_CODE_ARTIFACT_HOT",
       "CLAUDE_CODE_ARTIFACT_INHERITED_TYPE_GRANT",
       "CLAUDE_CODE_ARTIFACT_LIVE_BASE_URL",
+      "CLAUDE_CODE_ARTIFACT_LIVE_WATCH",
       "CLAUDE_CODE_ARTIFACT_MCP",
       "CLAUDE_CODE_ARTIFACT_MULTI_FILE",
       "CLAUDE_CODE_ARTIFACT_OPENING_PREFETCH",
@@ -514,6 +514,7 @@
       "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_REPLY_TURN",
       "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_TURN",
       "CLAUDE_CODE_AUTO_MODE_EXTERNAL_PERMISSIONS",
+      "CLAUDE_CODE_AUTO_MODE_FULL_CONTEXT",
       "CLAUDE_CODE_AUTO_MODE_GIT_STATUS",
       "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_LIMIT",
       "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_UPLOADS",
@@ -521,11 +522,11 @@
       "CLAUDE_CODE_AUTO_MODE_OUTCOME_CODES",
       "CLAUDE_CODE_AUTO_MODE_PRIOR_ASSISTANT_CONTEXT",
       "CLAUDE_CODE_AUTO_MODE_REMOTE_BROWSER",
-      "CLAUDE_CODE_AUTO_MODE_REMOTE_BROWSERO",
       "CLAUDE_CODE_AUTO_MODE_REPO_VISIBILITY",
       "CLAUDE_CODE_AUTO_MODE_SEGMENTED_TRANSCRIPT",
       "CLAUDE_CODE_AUTO_MODE_TEMPERATURE",
       "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_HELD",
+      "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_OWN_WORK",
       "CLAUDE_CODE_AUTO_MODE_TIER",
       "CLAUDE_CODE_BASALT_COVE",
       "CLAUDE_CODE_BASE_REF",
@@ -539,18 +540,23 @@
       "CLAUDE_CODE_BREEZY_HORIZON",
       "CLAUDE_CODE_BRIDGE_CHILD_ARTIFACT",
       "CLAUDE_CODE_BRIDGE_CHILD_AUTO_DEFAULT",
+      "CLAUDE_CODE_BRIDGE_CHILD_CLI_ENTRYPOINT",
+      "CLAUDE_CODE_BRIDGE_CHILD_HELD_TO_AUTO",
       "CLAUDE_CODE_BRIDGE_CHILD_MACHINE_SETTINGS",
       "CLAUDE_CODE_BRIDGE_CHILD_PROJECTS_ENTRYPOINT",
+      "CLAUDE_CODE_BRIDGE_CHILD_START_DIR",
       "CLAUDE_CODE_BRIDGE_MCP_CARRIER",
       "CLAUDE_CODE_BRIDGE_OWNER_ACCOUNT_UUID",
       "CLAUDE_CODE_BRIDGE_OWNER_ORG_UUID",
       "CLAUDE_CODE_BRIDGE_PROMPT_SHA256",
+      "CLAUDE_CODE_BRIDGE_SETTINGS_BINDING",
       "CLAUDE_CODE_BRIDGE_SOURCE_DIR",
       "CLAUDE_CODE_BRIEF",
       "CLAUDE_CODE_BRIEF_UPLOAD",
       "CLAUDE_CODE_BUBBLEWRAP",
       "CLAUDE_CODE_BYOC_ENABLE_DATADOG",
       "CLAUDE_CODE_CALM_MOCHI",
+      "CLAUDE_CODE_CCR_AFFINITY_KEY",
       "CLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCH",
       "CLAUDE_CODE_CCR_EARLY_PLUGINS_SYNC",
       "CLAUDE_CODE_CCR_EARLY_REMOTE_CONNECT",
@@ -558,20 +564,29 @@
       "CLAUDE_CODE_CCR_EARLY_SYNC_AFTER_SETTINGS_REFUSAL",
       "CLAUDE_CODE_CCR_EVENT_FLUSH_POLICY",
       "CLAUDE_CODE_CCR_FOLD_FIRST_TURN_RESCAN",
+      "CLAUDE_CODE_CCR_LONG_POLL",
+      "CLAUDE_CODE_CCR_ONE_PLUGIN_LOAD_PER_RELOAD",
       "CLAUDE_CODE_CCR_OWN_CONNECTION_POOL",
+      "CLAUDE_CODE_CCR_REQUESTS_BY_FETCH",
       "CLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONS",
+      "CLAUDE_CODE_CCR_SKIP_HYDRATE_ON_CURRENT_TIP",
+      "CLAUDE_CODE_CCR_SLOW_SKILLS_WATCH",
       "CLAUDE_CODE_CCR_SURFACE",
       "CLAUDE_CODE_CCR_WORKER_SOCKET",
+      "CLAUDE_CODE_CFC_REFUSED",
+      "CLAUDE_CODE_CHILD_NOTES_DIR",
       "CLAUDE_CODE_CHROME_LATE_MCP_SERVER",
       "CLAUDE_CODE_CHROME_MCP_ORG_DENIED",
+      "CLAUDE_CODE_CHROME_SIDE_PANEL",
       "CLAUDE_CODE_CLASSIFIER_SUMMARY",
+      "CLAUDE_CODE_CLIENT_",
       "CLAUDE_CODE_CLIENT_DATA_URL",
       "CLAUDE_CODE_CLOUD_SESSION_ID",
       "CLAUDE_CODE_COLD_COMPACT",
+      "CLAUDE_CODE_COLD_COMPACT2",
       "CLAUDE_CODE_COMPILED_ACORN",
       "CLAUDE_CODE_CONFIG_PROBE",
       "CLAUDE_CODE_CONFIG_WATCH_EVENTS",
-      "CLAUDE_CODE_CONSENT_POINTERLESS",
       "CLAUDE_CODE_CONTAINER_ID",
       "CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS",
       "CLAUDE_CODE_COORDINATOR_FORCE_WORKER_INHERIT_MODEL",
@@ -580,7 +595,10 @@
       "CLAUDE_CODE_COORDINATOR_SKILL_GUIDANCE",
       "CLAUDE_CODE_COUNT_GARBAGE_COLLECTIONS",
       "CLAUDE_CODE_COWORK_FRAME_ARTIFACTS",
+      "CLAUDE_CODE_COWORK_PLUGIN_SKILL",
+      "CLAUDE_CODE_COWORK_SHELL_CHECK",
       "CLAUDE_CODE_COZY_TEAPOT",
+      "CLAUDE_CODE_CRYPTIC_HORIZON",
       "CLAUDE_CODE_CURRIED_TRINKET",
       "CLAUDE_CODE_CUSTOM_OAUTH_URL",
       "CLAUDE_CODE_DAEMON_COLD_START",
@@ -588,58 +606,84 @@
       "CLAUDE_CODE_DATADOG_FLUSH_INTERVAL_MS",
       "CLAUDE_CODE_DD_ERROR_TRACKING_FLUSH_INTERVAL_MS",
       "CLAUDE_CODE_DEBUG_REPAINTS",
-      "CLAUDE_CODE_DECSTBM",
+      "CLAUDE_CODE_DEEP_TWILIGHT",
       "CLAUDE_CODE_DESIGN_OAUTH_CLIENT_ID",
       "CLAUDE_CODE_DESKTOP_APP_VERSION",
       "CLAUDE_CODE_DESKTOP_CONNECTOR_NAMES",
+      "CLAUDE_CODE_DESKTOP_MESSAGE_CARD",
+      "CLAUDE_CODE_DESKTOP_MODE_FROM_RECORD",
+      "CLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMES",
+      "CLAUDE_CODE_DESKTOP_RESULT_FIRST",
       "CLAUDE_CODE_DESKTOP_SKILLS_PLUGIN_DIR",
       "CLAUDE_CODE_DESKTOP_SKILL_SWITCHES",
+      "CLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAIT",
       "CLAUDE_CODE_DEV_RAW_CHANGELOG_URL",
       "CLAUDE_CODE_DIAGNOSTICS_FILE",
       "CLAUDE_CODE_DIFF_COPY_ROOT",
       "CLAUDE_CODE_DISABLE_ADMIN_ENV_UNION",
+      "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES",
       "CLAUDE_CODE_DISABLE_ATTRIBUTION_BASELINE_REUSE",
       "CLAUDE_CODE_DISABLE_ATTRIBUTION_CROSS_REPO",
       "CLAUDE_CODE_DISABLE_AWAITING_USER_IDLE",
       "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS0",
-      "CLAUDE_CODE_DISABLE_BG_STABLE_PATH",
       "CLAUDE_CODE_DISABLE_CLAUDE_API_SKILL",
       "CLAUDE_CODE_DISABLE_CLAUDE_CODE_SKILL",
+      "CLAUDE_CODE_DISABLE_DESKTOP_SHIP",
       "CLAUDE_CODE_DISABLE_DIR_",
+      "CLAUDE_CODE_DISABLE_EARLY_KEY_GUARD",
       "CLAUDE_CODE_DISABLE_EMPTY_CLASSIC_DISPATCH_SKIP",
       "CLAUDE_CODE_DISABLE_EXPLORE_INHERIT_CAP",
+      "CLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPT",
+      "CLAUDE_CODE_DISABLE_HELD_MESSAGE_RECOGNITION",
       "CLAUDE_CODE_DISABLE_HOME_SETTINGS_SEED",
       "CLAUDE_CODE_DISABLE_HOOK_FORWARDING",
+      "CLAUDE_CODE_DISABLE_HTTPS_AGENT_KEEPING",
       "CLAUDE_CODE_DISABLE_LAUNCHER_SIGN_IN",
       "CLAUDE_CODE_DISABLE_LAUNCH_COMPOSER",
+      "CLAUDE_CODE_DISABLE_LAYOUT_CHECK",
       "CLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUT",
+      "CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP",
+      "CLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNT",
+      "CLAUDE_CODE_DISABLE_MCP_TASKS",
       "CLAUDE_CODE_DISABLE_MEMORY_BULK_INFLATE",
       "CLAUDE_CODE_DISABLE_MEMORY_MASS_DELETE_HOLD",
       "CLAUDE_CODE_DISABLE_MEMORY_PERIODIC_RESYNC",
       "CLAUDE_CODE_DISABLE_MEMORY_RO_UNSAVED_NOTICE",
       "CLAUDE_CODE_DISABLE_MEMORY_STREAM_LIST",
       "CLAUDE_CODE_DISABLE_NESTED_CHAIN_IDLE",
+      "CLAUDE_CODE_DISABLE_NESTED_SESSION_ID",
       "CLAUDE_CODE_DISABLE_NESTED_USER_REPAIR",
       "CLAUDE_CODE_DISABLE_ORG_MEMORY",
       "CLAUDE_CODE_DISABLE_OTEL_EVENT_SKIP",
       "CLAUDE_CODE_DISABLE_PLUGIN_FORWARDING",
+      "CLAUDE_CODE_DISABLE_POOLED_CONNECTION_IDLE_LIMIT",
+      "CLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECK",
+      "CLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARD",
       "CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP",
       "CLAUDE_CODE_DISABLE_PROACTIVITY",
       "CLAUDE_CODE_DISABLE_QUIET_BACKGROUND_WAIT",
+      "CLAUDE_CODE_DISABLE_REDIRECT_CHECK",
+      "CLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECK",
       "CLAUDE_CODE_DISABLE_REFUSAL_RETRY",
+      "CLAUDE_CODE_DISABLE_RESPONSE_COMPARISON",
+      "CLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIP",
+      "CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP",
       "CLAUDE_CODE_DISABLE_STARTUP_WORK_GATE",
+      "CLAUDE_CODE_DISABLE_STOP_OF_HELD_MESSAGES",
+      "CLAUDE_CODE_DISABLE_SUBAGENT_HANDBACK",
+      "CLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEAD",
       "CLAUDE_CODE_DISABLE_TURN_HANDOFF",
       "CLAUDE_CODE_DISABLE_VITALS_EMITTER",
       "CLAUDE_CODE_DISABLE_WORKING_SYNC",
       "CLAUDE_CODE_DISABLE_WORKING_SYNC_WATCH",
       "CLAUDE_CODE_DISPATCH_V2D",
       "CLAUDE_CODE_DISPATCH_V2S",
-      "CLAUDE_CODE_DISPATCH_V2SD",
       "CLAUDE_CODE_DONT_INHERIT_ENV",
       "CLAUDE_CODE_DOWNLOAD_DEADLINE_MS_FOR_TESTING",
       "CLAUDE_CODE_EAGER_FLUSH",
       "CLAUDE_CODE_EDITOR_CODELIVERY",
       "CLAUDE_CODE_ELEGANT_MEADOW",
+      "CLAUDE_CODE_ELEGANT_MIST",
       "CLAUDE_CODE_EMIT_STARTUP_TIMING",
       "CLAUDE_CODE_EMIT_TOOL_USE_SUMMARIES",
       "CLAUDE_CODE_EMIT_USER_PROMPT_SUBMIT_HOOK_EVENTS",
@@ -654,7 +698,9 @@
       "CLAUDE_CODE_ENABLE_REMOTE_RECAP",
       "CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING",
       "CLAUDE_CODE_ENABLE_TOKEN_USAGE_ATTACHMENT",
+      "CLAUDE_CODE_ENABLE_WRAP_UP",
       "CLAUDE_CODE_ENABLE_XAA",
+      "CLAUDE_CODE_END_",
       "CLAUDE_CODE_ENHANCED_TELEMETRY_BETA",
       "CLAUDE_CODE_ENTRYPOINT",
       "CLAUDE_CODE_ENTRYPOINT_ON_REQUESTS",
@@ -665,14 +711,22 @@
       "CLAUDE_CODE_EVAL_ARTIFACT_STUB_DIR",
       "CLAUDE_CODE_EVAL_CONFINED",
       "CLAUDE_CODE_EVAL_INTERVIEW_SESSION",
-      "CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS",
       "CLAUDE_CODE_EXECPATH",
       "CLAUDE_CODE_EXIT_AFTER_FIRST_RENDER",
+      "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTART",
+      "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTARTED_FROM",
       "CLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTS",
+      "CLAUDE_CODE_EXTRA_",
       "CLAUDE_CODE_EXTRA_METADATA",
+      "CLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INIT",
+      "CLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHE",
+      "CLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MS",
       "CLAUDE_CODE_FEDERATION_CACHE_DIR",
+      "CLAUDE_CODE_FETCH_PERSONAL_CLOUD_CONFIGURATION",
       "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_MESSAGE",
       "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_TURN",
+      "CLAUDE_CODE_FIRST_CALL_THINKING_TITLES",
+      "CLAUDE_CODE_FIZZY_GROVE",
       "CLAUDE_CODE_FLAG_FETCH_WAIT_MS",
       "CLAUDE_CODE_FLEETVIEW_SIMPLE",
       "CLAUDE_CODE_FLEET_PAST_SESSIONS",
@@ -695,8 +749,8 @@
       "CLAUDE_CODE_GATEWAY_TOKEN_FILE_DESCRIPTOR",
       "CLAUDE_CODE_GB_BASE_URL",
       "CLAUDE_CODE_GB_DISK_CACHE_WHEN_TELEMETRY_OFF",
-      "CLAUDE_CODE_GB_REFRESH_INTERVAL_MS",
       "CLAUDE_CODE_GENTLE_PARASOL",
+      "CLAUDE_CODE_GIT_CHECK_ONLY_IN_REPOSITORY",
       "CLAUDE_CODE_GORSE_PLOVER",
       "CLAUDE_CODE_GROWTHBOOK_KICK_FROM_INIT",
       "CLAUDE_CODE_GROWTHBOOK_KICK_ON_WARM_CACHE",
@@ -716,19 +770,33 @@
       "CLAUDE_CODE_HOME_SEED_HOLD_TIMEOUT_MS",
       "CLAUDE_CODE_HOME_SEED_VERDICT_TIMEOUT_MS",
       "CLAUDE_CODE_HOOKS_SAME_THREAD",
+      "CLAUDE_CODE_HOOK_HEARTBEAT_INTERVAL_MS",
       "CLAUDE_CODE_HOSTED_DESKTOP",
       "CLAUDE_CODE_HOST_",
+      "CLAUDE_CODE_HOST_ALLOW_RESETS_DENIAL_STREAK",
+      "CLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDS",
+      "CLAUDE_CODE_HOST_AUTH_ASK_AT_START",
       "CLAUDE_CODE_HOST_AUTH_ENV_VAR",
       "CLAUDE_CODE_HOST_AUTH_REFRESH_TIMEOUT_MS",
+      "CLAUDE_CODE_HOST_CHECKED_FOLDER",
       "CLAUDE_CODE_HOST_CREDS_FILE",
       "CLAUDE_CODE_HOST_GATEWAY_LINEAGE",
+      "CLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCP",
       "CLAUDE_CODE_HOST_HTTP_PROXY_PORT",
+      "CLAUDE_CODE_HOST_HYBRID_ORGANIZATION_UUID",
+      "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
+      "CLAUDE_CODE_HOST_OWNED_SPAWN_ENV",
       "CLAUDE_CODE_HOST_PLATFORM",
       "CLAUDE_CODE_HOST_PROMPT_SUPERSEDES_RECORD",
+      "CLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFF",
       "CLAUDE_CODE_HOST_SCHEDULED_RUN",
       "CLAUDE_CODE_HOST_SESSION_ID",
+      "CLAUDE_CODE_HOST_SHORT_SCRATCHPAD",
+      "CLAUDE_CODE_HOST_SHORT_TEMP_DIRS",
+      "CLAUDE_CODE_HOST_SHOWS_CONNECTION_NOTICE",
       "CLAUDE_CODE_HOST_SKILL_CATALOG",
       "CLAUDE_CODE_HOST_SOCKS_PROXY_PORT",
+      "CLAUDE_CODE_HOST_STARTED_AHEAD",
       "CLAUDE_CODE_HOST_WORKTREE",
       "CLAUDE_CODE_HOST_WORKTREE_FENCE",
       "CLAUDE_CODE_HOVER_REST",
@@ -740,19 +808,24 @@
       "CLAUDE_CODE_IGNORE_PERSISTED_TRUST",
       "CLAUDE_CODE_INCLUDE_PARTIAL_MESSAGES",
       "CLAUDE_CODE_INCREMENTAL_REQUEST_BODY",
+      "CLAUDE_CODE_INDEXED_SALAMANDER",
       "CLAUDE_CODE_INLINE_TOOLS",
       "CLAUDE_CODE_INSTALLED_VIA_NPM_WRAPPER",
       "CLAUDE_CODE_INVOKED_SKILLS",
       "CLAUDE_CODE_IS_COWORK",
+      "CLAUDE_CODE_I_ACCEPT_CROSS_ORG_DATA_RISK",
       "CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP",
       "CLAUDE_CODE_JUNIPER_SUNDIAL",
       "CLAUDE_CODE_KB_COHESION_FIXES",
       "CLAUDE_CODE_LANTERN_PRISM",
       "CLAUDE_CODE_LARCH_CISTERN",
-      "CLAUDE_CODE_LAZY_ENV_GETTERS",
+      "CLAUDE_CODE_LAUNCHED_BY_SESSION_IDS",
+      "CLAUDE_CODE_LAUNCHER_RUNS_API_KEY_HELPER",
+      "CLAUDE_CODE_LAZY_WORKTREE",
       "CLAUDE_CODE_LEGACY_BUNDLE",
-      "CLAUDE_CODE_LOOP_KEEPALIVE",
+      "CLAUDE_CODE_LINKED_SPINDLE",
       "CLAUDE_CODE_LOOP_PERSISTENT",
+      "CLAUDE_CODE_MAIN_REPLY_HOLD_MS",
       "CLAUDE_CODE_MANAGED_CONFIG_PREFETCH",
       "CLAUDE_CODE_MANAGED_SETTINGS_PATH",
       "CLAUDE_CODE_MARKETPLACE_NAME",
@@ -761,56 +834,75 @@
       "CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY",
       "CLAUDE_CODE_MCP_ALWAYS_LOAD_JOIN_BEFORE_INPUT",
       "CLAUDE_CODE_MCP_APPS_HOST",
+      "CLAUDE_CODE_MCP_APPS_NO_TOOL_ROUTE",
       "CLAUDE_CODE_MCP_CONNECTOR_PREWAIT_MS",
-      "CLAUDE_CODE_MCP_HANDED_LISTINGS",
       "CLAUDE_CODE_MCP_MEMORY_CGROUP",
+      "CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL",
       "CLAUDE_CODE_MCP_PREWAIT_SERVERS",
       "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS",
+      "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS_BY_NAME",
       "CLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUP",
       "CLAUDE_CODE_MCP_SERVER_NAME",
       "CLAUDE_CODE_MCP_SERVER_URL",
       "CLAUDE_CODE_MCP_SERVE_AUTH_TOKEN",
       "CLAUDE_CODE_MCP_SERVE_ENABLED_PLUGINS",
+      "CLAUDE_CODE_MCP_SERVE_GARBAGE_COLLECTIONS",
       "CLAUDE_CODE_MCP_SERVE_INTERFACE_MIN_VERSION",
+      "CLAUDE_CODE_MCP_SERVE_MACHINE_PLUGINS",
       "CLAUDE_CODE_MCP_SERVE_SETTINGS",
       "CLAUDE_CODE_MCP_SERVE_TOOL_OUTPUT",
+      "CLAUDE_CODE_MCP_SERVE_TUNNEL_BINARY_FRAMES",
       "CLAUDE_CODE_MCP_SERVE_WORKSPACE_ROOT",
+      "CLAUDE_CODE_MCP_SKIP_UNCHANGED_RELIST",
       "CLAUDE_CODE_MEMORY_API_BASE_URL",
       "CLAUDE_CODE_MEMORY_API_TOKEN",
-      "CLAUDE_CODE_MEMORY_API_TOKEN4",
+      "CLAUDE_CODE_MEMORY_CONTEXT_NO_WAIT",
       "CLAUDE_CODE_MEMORY_PUSH_DELETE_MODE",
       "CLAUDE_CODE_MEMORY_SUBAGENT_APPEND",
       "CLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTL",
       "CLAUDE_CODE_MOCK_REMOTE_SETTINGS",
-      "CLAUDE_CODE_MOCK_TRIAL",
       "CLAUDE_CODE_MODEL_CAPABILITIES",
       "CLAUDE_CODE_MODEL_CATALOG",
       "CLAUDE_CODE_MODEL_CATALOG_URL",
+      "CLAUDE_CODE_MODEL_NOBODY_CHOSE",
       "CLAUDE_CODE_NANKEEN_KESTREL",
+      "CLAUDE_CODE_NATIVE_APP_BUNDLE",
+      "CLAUDE_CODE_NEW_RENDERER",
+      "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE",
+      "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFY",
+      "CLAUDE_CODE_NOTIFICATIONS_HOST",
       "CLAUDE_CODE_NO_MODEL_FALLBACK",
       "CLAUDE_CODE_OAUTH_401_WAIT_MS",
       "CLAUDE_CODE_OAUTH_CLIENT_ID",
       "CLAUDE_CODE_OAUTH_TOKEN_FILE_DESCRIPTOR",
+      "CLAUDE_CODE_OFF_PERSONS_MACHINE",
       "CLAUDE_CODE_ORGANIZATION_UUID",
+      "CLAUDE_CODE_OVERLOADED_RETRY_MAX_WAIT_MS",
       "CLAUDE_CODE_OVERRIDE_DATE",
       "CLAUDE_CODE_PARKED_PERMISSION_WAIT_MS",
       "CLAUDE_CODE_PARKED_RUN_BEFORE_CLEAR",
       "CLAUDE_CODE_PARKED_STOP_RETIRES",
       "CLAUDE_CODE_PARSED_WILLOW",
+      "CLAUDE_CODE_PEPPY_STARLIGHT",
       "CLAUDE_CODE_PERFETTO_TRACE",
       "CLAUDE_CODE_PERFETTO_WRITE_INTERVAL_S",
       "CLAUDE_CODE_PERSONAL_CONFIG_FIX",
+      "CLAUDE_CODE_PERSONAL_HOOKS_OFF",
       "CLAUDE_CODE_PER_TURN_TIMING",
       "CLAUDE_CODE_PEWTER_OWL",
       "CLAUDE_CODE_PEWTER_OWL_TOOL",
+      "CLAUDE_CODE_PLAIN_DELTA_DIRECT_WRITE",
       "CLAUDE_CODE_PLAIN_DELTA_FAST_PATH",
+      "CLAUDE_CODE_PLAIN_DELTA_TAKE_AT_SOURCE",
       "CLAUDE_CODE_PLAN_MODE_REQUIRED",
       "CLAUDE_CODE_PLAN_V2_AGENT_COUNT",
       "CLAUDE_CODE_PLAN_V2_EXPLORE_AGENT_COUNT",
       "CLAUDE_CODE_PLUGIN_ARCHIVE_URL",
       "CLAUDE_CODE_PLUGIN_ATTRIBUTION",
       "CLAUDE_CODE_PLUGIN_BINARY_ASSETS",
+      "CLAUDE_CODE_PLUGIN_MCPB_DIR",
       "CLAUDE_CODE_PLUGIN_NAME",
+      "CLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINT",
       "CLAUDE_CODE_PLUGIN_USE_ZIP_CACHE",
       "CLAUDE_CODE_POLICY_HELPER_PS1_PATH",
       "CLAUDE_CODE_POLICY_HELPER_PSMODULEPATH",
@@ -824,7 +916,11 @@
       "CLAUDE_CODE_PROACTIVE",
       "CLAUDE_CODE_PROFILE_QUERY",
       "CLAUDE_CODE_PROFILE_STARTUP",
+      "CLAUDE_CODE_PROGRAM_USE_CASE_ID",
+      "CLAUDE_CODE_PROGRAM_USE_CASE_STAMPED",
+      "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
       "CLAUDE_CODE_PROJECTS_SESSION",
+      "CLAUDE_CODE_PROJECT_DOC_LOOK_TIMEOUT_MS",
       "CLAUDE_CODE_PROXY_AUTHENTICATE",
       "CLAUDE_CODE_PROXY_AUTH_HELPER_TTL_MS",
       "CLAUDE_CODE_PROXY_HOST",
@@ -833,16 +929,21 @@
       "CLAUDE_CODE_QUESTION_EXTENDED",
       "CLAUDE_CODE_QUESTION_OPTIONAL_DESCRIPTIONS",
       "CLAUDE_CODE_QUESTION_PREVIEW_FORMAT",
+      "CLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLL",
       "CLAUDE_CODE_RATE_LIMIT_TIER",
       "CLAUDE_CODE_RC_PERMISSION_NUDGE",
       "CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL",
       "CLAUDE_CODE_RELAUNCH_",
+      "CLAUDE_CODE_RELAUNCH_BYPASS_SWITCH",
       "CLAUDE_CODE_RELAUNCH_HOME_TRUST",
       "CLAUDE_CODE_RELAUNCH_PROACTIVITY_",
       "CLAUDE_CODE_RELAUNCH_PROACTIVITY_BASELINE",
       "CLAUDE_CODE_RELAUNCH_PROACTIVITY_DECIDED",
       "CLAUDE_CODE_RELAUNCH_PROACTIVITY_EVER_ON",
       "CLAUDE_CODE_RELAUNCH_PROACTIVITY_LEVEL",
+      "CLAUDE_CODE_RELAUNCH_RESUME_HINT_FLAGS",
+      "CLAUDE_CODE_RELAUNCH_SANDBOX_HOLD",
+      "CLAUDE_CODE_RELAUNCH_SEAT_LAUNCH",
       "CLAUDE_CODE_RELAUNCH_TERMINAL_SIZE",
       "CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE",
       "CLAUDE_CODE_REMOTE_HERMETIC_MODE",
@@ -855,11 +956,14 @@
       "CLAUDE_CODE_REMOTE_SESSION_UUID",
       "CLAUDE_CODE_REMOTE_SETTINGS_PATH",
       "CLAUDE_CODE_REMOTE_SETTINGS_POLL_MS",
+      "CLAUDE_CODE_REMOTE_STALL_CHECK_INTERVAL_MS",
       "CLAUDE_CODE_REMOTE_TOOLS_ADOPT_MCP",
       "CLAUDE_CODE_REMOTE_TOOLS_ASK_SEATS",
       "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAX",
+      "CLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOST",
       "CLAUDE_CODE_REMOTE_TOOLS_FORWARD",
       "CLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDED",
+      "CLAUDE_CODE_REMOTE_TOOLS_HOST_IDLE_RELEASE_MINUTES",
       "CLAUDE_CODE_REMOTE_TOOLS_JUMP_QUEUE",
       "CLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGIN",
       "CLAUDE_CODE_REMOTE_TOOLS_POLICY",
@@ -868,15 +972,18 @@
       "CLAUDE_CODE_REMOTE_TOOLS_SPECULATIVE_CLASSIFIER",
       "CLAUDE_CODE_REMOVE_PROMPT_STRINGS",
       "CLAUDE_CODE_REPL",
+      "CLAUDE_CODE_REPLY_GATE_POLICY",
       "CLAUDE_CODE_REPORT_FINDINGS",
+      "CLAUDE_CODE_REPORT_REPO_PROVENANCE",
       "CLAUDE_CODE_REPO_CHECKOUTS",
+      "CLAUDE_CODE_REQUIRED_PLUGINS_HOLD",
       "CLAUDE_CODE_RESTRICTEDY",
       "CLAUDE_CODE_RESTRICT_PERSONAL_CONFIG",
       "CLAUDE_CODE_RESULT_NONCE",
+      "CLAUDE_CODE_RESUME_CACHE_WARM",
       "CLAUDE_CODE_RESUME_FROM_SESSION",
       "CLAUDE_CODE_RESUME_REASON",
       "CLAUDE_CODE_RESUME_SESSIONSTART_HOOKS_WAIT_MS",
-      "CLAUDE_CODE_RESUME_SHOWS_CUT_OFF_CALLS",
       "CLAUDE_CODE_RESUME_SOURCE_ALIVE",
       "CLAUDE_CODE_RESUME_THRESHOLD_MINUTES",
       "CLAUDE_CODE_RESUME_TOKEN_THRESHOLD",
@@ -886,27 +993,42 @@
       "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE",
       "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE1",
       "CLAUDE_CODE_RIPPLING_TULIP",
+      "CLAUDE_CODE_RUNNER_MODEL_SOCKET",
+      "CLAUDE_CODE_RUNNER_START_NOTES",
       "CLAUDE_CODE_RUSTLING_PIXEL",
       "CLAUDE_CODE_SANDBOXED",
       "CLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WIN",
       "CLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONE",
+      "CLAUDE_CODE_SCRATCHPAD_DIR",
       "CLAUDE_CODE_SDK_",
       "CLAUDE_CODE_SDK_HAS_HOST_AUTH_REFRESH",
       "CLAUDE_CODE_SDK_HAS_OAUTH_REFRESH",
       "CLAUDE_CODE_SDK_HAS_SESSIONS_OAUTH_REFRESH",
+      "CLAUDE_CODE_SDK_MCP_TOOL_IDLE_TIMEOUT",
       "CLAUDE_CODE_SDK_READS_SESSION_STATE",
       "CLAUDE_CODE_SDK_READS_STARTUP_MARKS",
       "CLAUDE_CODE_SENDMESSAGE_HANDBACK",
+      "CLAUDE_CODE_SENDS_VIA_SESSION_SERVICE",
+      "CLAUDE_CODE_SERVED_PATHS",
+      "CLAUDE_CODE_SERVED_SCHEMA_VERSION",
       "CLAUDE_CODE_SESSIONS_OAUTH_TOKEN",
       "CLAUDE_CODE_SESSION_",
       "CLAUDE_CODE_SESSION_ACCESS_TOKEN",
       "CLAUDE_CODE_SESSION_ATTENDED",
+      "CLAUDE_CODE_SESSION_BEGAN_AS_COPY",
+      "CLAUDE_CODE_SESSION_CREATED_AT_MS",
       "CLAUDE_CODE_SESSION_KIND",
       "CLAUDE_CODE_SESSION_LOG",
       "CLAUDE_CODE_SESSION_NAME",
       "CLAUDE_CODE_SESSION_ORIGIN",
       "CLAUDE_CODE_SESSION_START_ANNOUNCEMENTS_BEFORE_PROMPT",
+      "CLAUDE_CODE_SHELL_HANDOVER_KEY",
+      "CLAUDE_CODE_SHELL_HANDOVER_PATH",
       "CLAUDE_CODE_SHELL_LAUNCHER_SCRIPT",
+      "CLAUDE_CODE_SHELL_MCP_SERVERS",
+      "CLAUDE_CODE_SHINY_FOUNTAIN",
+      "CLAUDE_CODE_SHOWN_PLUGINS_DIR",
+      "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS",
       "CLAUDE_CODE_SILENT_TURN_REMINDER",
       "CLAUDE_CODE_SILENT_TURN_REMINDER_SECONDS",
       "CLAUDE_CODE_SILENT_TURN_REMINDER_TEXT",
@@ -915,7 +1037,6 @@
       "CLAUDE_CODE_SKILL_ATTRIBUTION",
       "CLAUDE_CODE_SKILL_PROPOSALS",
       "CLAUDE_CODE_SKIP_",
-      "CLAUDE_CODE_SKIP_ANTHROPIC_GOOGLE_CLOUD_AUTH",
       "CLAUDE_CODE_SKIP_HFI_VERSION_CHECK",
       "CLAUDE_CODE_SKIP_MCP_DEBUG_LOG_FILES",
       "CLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERS",
@@ -930,17 +1051,24 @@
       "CLAUDE_CODE_SLEEP_COMPACT_AFTER_MS",
       "CLAUDE_CODE_SLOW_OPERATION_THRESHOLD_MS",
       "CLAUDE_CODE_SNAPPY_PELICAN",
+      "CLAUDE_CODE_SORTED_OTTER",
+      "CLAUDE_CODE_SPARE_DEFER_ALL_MCP",
       "CLAUDE_CODE_SPAWNED_BY_SERVER",
       "CLAUDE_CODE_SPAWN_TIMESTAMP_MS",
+      "CLAUDE_CODE_SPEND_PROJECT",
       "CLAUDE_CODE_SSE_PORT",
       "CLAUDE_CODE_STALL_TIMEOUT_MS_FOR_TESTING",
+      "CLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILE",
       "CLAUDE_CODE_STELLAR_DRIFT",
+      "CLAUDE_CODE_STOP_ON_UNUSABLE_PROFILE",
       "CLAUDE_CODE_STREAMED_BUMBLEBEE",
       "CLAUDE_CODE_STREAMED_BUMBLEBEE_TEXT",
-      "CLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPT",
+      "CLAUDE_CODE_STREAM_EVENT_HOLD_MS",
+      "CLAUDE_CODE_STREAM_EVENT_MAX_LINE_BYTES",
+      "CLAUDE_CODE_STREAM_EVENT_NO_SUBSCRIBER_HOLD_MS",
+      "CLAUDE_CODE_STREAM_TIMER_SLACK_MS",
       "CLAUDE_CODE_SUBAGENT_CACHE_EVICT",
       "CLAUDE_CODE_SUBAGENT_CONFIG_WARNING",
-      "CLAUDE_CODE_SUBAGENT_HISTORY",
       "CLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOT",
       "CLAUDE_CODE_SUBSCRIPTION_TYPE",
       "CLAUDE_CODE_SUPERVISED",
@@ -953,22 +1081,21 @@
       "CLAUDE_CODE_SYNC_PLUGINS_MCP_TIMEOUT_MS",
       "CLAUDE_CODE_SYNC_REUSE_WITHIN_MS",
       "CLAUDE_CODE_SYNC_SESSION_REFS",
+      "CLAUDE_CODE_SYSTEM_PROMPT_FEATURE_FLAG",
       "CLAUDE_CODE_SYSTEM_PROMPT_GB_FEATURE",
       "CLAUDE_CODE_TAGS",
       "CLAUDE_CODE_TAG_ISMETA_MESSAGES",
       "CLAUDE_CODE_TEAMMATE_COMMAND",
       "CLAUDE_CODE_TEAM_TEARDOWN_PARK_TIMEOUT_MS",
       "CLAUDE_CODE_TEE_SDK_STDOUT",
+      "CLAUDE_CODE_TELEPORT_MOVE",
       "CLAUDE_CODE_TERMINAL_MCP_TOOLS",
       "CLAUDE_CODE_TERMINAL_RECORDING",
-      "CLAUDE_CODE_TEST_ALLOW_REAL_NETWORK",
-      "CLAUDE_CODE_TEST_FIXTURES_ROOT",
-      "CLAUDE_CODE_TEST_FORCE_DENY",
-      "CLAUDE_CODE_TEST_NO_GIT_BASH",
-      "CLAUDE_CODE_TEST_NO_PWSH",
       "CLAUDE_CODE_TETHER_LIVE",
       "CLAUDE_CODE_THINKING_DISPLAY_UPDATES",
+      "CLAUDE_CODE_THINKING_RESUMPTION",
       "CLAUDE_CODE_THISTLE_GREBE",
+      "CLAUDE_CODE_THREAD_CPU_ONE_IN",
       "CLAUDE_CODE_THRIFTY_SONIC",
       "CLAUDE_CODE_TICKLISH_WHISPER",
       "CLAUDE_CODE_TICKLISH_WHISPER_TIMEOUT_MS",
@@ -977,28 +1104,41 @@
       "CLAUDE_CODE_TMUX_SESSION",
       "CLAUDE_CODE_TOASTY_THIMBLE",
       "CLAUDE_CODE_TODO_REMINDER_MODE",
+      "CLAUDE_CODE_TOOL_PICTURE_SERVERS",
       "CLAUDE_CODE_TOOL_USE_ID",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER_AFTER_USER_TURN",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGET",
       "CLAUDE_CODE_TRANSCRIPT_SLIM_TOOL_RESULTS",
+      "CLAUDE_CODE_TRANSCRIPT_TAIL_LOAD",
       "CLAUDE_CODE_TRIGGER_ID",
+      "CLAUDE_CODE_TUI_ASKED",
       "CLAUDE_CODE_TUI_JUST_SWITCHED",
       "CLAUDE_CODE_TUI_TRIAL",
       "CLAUDE_CODE_TURN_UPDATES",
       "CLAUDE_CODE_TWO_STAGE_CLASSIFIER",
-      "CLAUDE_CODE_ULTRAREVIEW_PREFLIGHT_FIXTURE",
-      "CLAUDE_CODE_ULTRAREVIEW_QUOTA_FIXTURE",
+      "CLAUDE_CODE_ULTRAREVIEW_LAUNCH_RECORD",
+      "CLAUDE_CODE_ULTRAREVIEW_PR_AS_MERGED",
+      "CLAUDE_CODE_ULTRAREVIEW_REVIEW_MD_FILE",
       "CLAUDE_CODE_UNWATCHED_REPLY_HOLD_MS",
+      "CLAUDE_CODE_UPFRONT_TOOLS",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_CHECK_MODELS",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_PROVIDERS",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_ANY_CHECK_MODEL",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_DIRECT_API",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_ROUTINE_SERVER_CHECK_PROVIDERS",
+      "CLAUDE_CODE_USER_DELEGATED_SESSION_SERVER_CHECK_PROVIDERS",
       "CLAUDE_CODE_USER_EMAIL",
       "CLAUDE_CODE_USE_",
-      "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD",
       "CLAUDE_CODE_USE_CCR_V2",
       "CLAUDE_CODE_USE_COWORK_PLUGINS",
       "CLAUDE_CODE_USE_GATEWAY",
       "CLAUDE_CODE_USE_NATIVE_FILE_SEARCH",
       "CLAUDE_CODE_VERSION",
       "CLAUDE_CODE_VOICE_FORWARD_INTERIMS_TYPED",
+      "CLAUDE_CODE_WATCHED_SLEEP",
+      "CLAUDE_CODE_WEBFETCH_MCP_TOOL",
       "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
       "CLAUDE_CODE_WEBSEARCH_CITATIONS",
       "CLAUDE_CODE_WEBSEARCH_USE_CCR_PROXY",
@@ -1008,6 +1148,7 @@
       "CLAUDE_CODE_WHIMSICAL_ELEPHANT",
       "CLAUDE_CODE_WILLOW_TERN",
       "CLAUDE_CODE_WISE_COMET",
+      "CLAUDE_CODE_WITHHOLD_PRODUCT_EVENTS",
       "CLAUDE_CODE_WITTY_DEWDROP",
       "CLAUDE_CODE_WORKER_EPOCH",
       "CLAUDE_CODE_WORKFLOWS",
@@ -1016,376 +1157,609 @@
       "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTS",
       "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENS",
       "CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL",
-      "CLAUDE_CODE_WORKSPACE_HOST_PATHS"
+      "CLAUDE_CODE_WORKSPACE_HOST_PATHS",
+      "CLAUDE_CODE_YOU_SHOULD_KNOW_AUTO_SEND"
     ],
     "changelogReviewQueue": [
       {
-        "bulletSha256": "7b99ccf6f37d0ab6b450b01ff0f2f8bcfad78631bf8fa911f29933e9a4bae168",
+        "bulletSha256": "7752c69b8df0497949b080a6eb095ca1a53218d516573e9b92bedebc6d3692cf",
         "sourceLine": 5
       },
       {
-        "bulletSha256": "907fca5cf3d7a3a051e8c09d362f2bcfa857b17c9da4783b1f62b64bd23dfc98",
+        "bulletSha256": "2a803d463c234db327d699c79bfef980e84f30793dadc92292b228ad3b483b61",
         "sourceLine": 6
       },
       {
-        "bulletSha256": "a8e5f18f1312a33806bd7805a70001d018e39e60f648c2cd45bcaca1135945d4",
+        "bulletSha256": "3788da5d2b685f5e6e813850a92483f551faf5af0807ecd2ac1c4b677db02417",
         "sourceLine": 7
       },
       {
-        "bulletSha256": "47105921a3b3435d9a59350de4ec91c6dd870e8ec113a8b3e4afbf8edc8b0b0a",
+        "bulletSha256": "ef63db9012e7d6eaabc5e38ade70f336260411633aad70958699cd4fb21ef10f",
         "sourceLine": 8
       },
       {
-        "bulletSha256": "9b0ca3b6ede01f874488231fc6a4ac85eda8bac32d6e256ce2d175141e3eded0",
+        "bulletSha256": "3f0df718d4d28d2e48399226209216ffe8de3743842ce1197f91e4fe48ce553a",
         "sourceLine": 9
       },
       {
-        "bulletSha256": "b46ab9a8dfd5e1b4c536e99582cb6adf3b559a2095e2f9bb16a0a1ee8a065f10",
+        "bulletSha256": "398820e5e6d76572994d7684fa3a32665cd06d74a1426c918273100af8a43da6",
         "sourceLine": 10
       },
       {
-        "bulletSha256": "e97cfcc0910758430cf82b8474affd4f352eaa95580f13111aabe60b79e37eec",
+        "bulletSha256": "e122fa262f91e41de2298227255dc5d1d2056a5190fcc52731942ea62fa39873",
         "sourceLine": 11
       },
       {
-        "bulletSha256": "2adf5bf1719bb0d3ec2d3f935846382c251dca9fc012d4ef68b9c56ae6280ed2",
+        "bulletSha256": "93084a0143c1465588ce0bde8c382e54b9d68f53a77522cde68190ff72cb7cc3",
         "sourceLine": 12
       },
       {
-        "bulletSha256": "8ccdd525577c9d3c5af40ddf45c8521176ecb70933ecdc809909ae99e3b5a95d",
+        "bulletSha256": "4cc49ab499c1542a017f851645f89101458b54da6d7886160c562414d6b0a9e4",
         "sourceLine": 13
       },
       {
-        "bulletSha256": "0a3066e9d801601d757f3a9b7a1cee92cb6093ee0b9d75f939612d5ed9abb442",
+        "bulletSha256": "b13def9cf51950f49bd3e814ae8b06bec77962e4be632cb47b6413ae6a41e84b",
         "sourceLine": 14
       },
       {
-        "bulletSha256": "618b52b169037248f9ed09ba156cbc9328717f29e14aaa3d852122f00cec70bc",
+        "bulletSha256": "a7d88b81d94ee928674eae226285b279a2df3fa3c1c20cc15c635fc3e740ac69",
         "sourceLine": 15
       },
       {
-        "bulletSha256": "475eca0edc98b0ac8eeaa75d39c9741a325cc81eeceb8551115919f3b36d40f7",
+        "bulletSha256": "2bfdd2ce4e4cfef08f83bc5b8e82c7b7e30e6d54b58183419793f75dc868b998",
         "sourceLine": 16
       },
       {
-        "bulletSha256": "d0476382ac0d36548063060115214e07ce1f4530715902dea1f728f48b7e8e4f",
+        "bulletSha256": "479e019b058e73a070ca6b66c8200b308939163e330f709e269f7ef468a6a4bd",
         "sourceLine": 17
       },
       {
-        "bulletSha256": "16e3b05333f0300d6f8e0ed1916f1574930ac52fca829621158eace9374f5753",
+        "bulletSha256": "cbc16e9d8b93228d00b19342ca6c06d889412aef91402c4c956035d9bf161b97",
         "sourceLine": 18
       },
       {
-        "bulletSha256": "ad63260286d6c492765cada725440d4e3643e07358872c3dce701c28ddf57423",
+        "bulletSha256": "92ac0b83595f9b5ec4caaec383225fd6515f80bf5b9e5283d5a57fc2ed285b6a",
         "sourceLine": 19
       },
       {
-        "bulletSha256": "595c43e5c917efeaca061d7d8a821455f4bf7425f9dbd8f88dd222ae84d3870a",
+        "bulletSha256": "f273c97fe0a860806547736d74427fa0a99fcbfd35bc3c72cb7734f058e8ac59",
         "sourceLine": 20
       },
       {
-        "bulletSha256": "0c6c596eb8e502573d7ac4413c6a4cab79d15f71cafa485d835844e178232a60",
+        "bulletSha256": "7c5521b54937d6d7c5648a89813907d182facaadda4f5a306243e806c0063c9d",
         "sourceLine": 21
       },
       {
-        "bulletSha256": "34d818436d7e22a89b0d4d7a00b3b029e22719734c5f1f4cea380b931558b6ac",
+        "bulletSha256": "5fd1674324f42a2027798f93b529984067e23c4ecf6f707e927818349693febd",
         "sourceLine": 22
       },
       {
-        "bulletSha256": "eeddc8a7b0e284286fd79d8b5d7d33247d9dbb69103dad55efda1e252710dce1",
+        "bulletSha256": "01c8db0c133317a7e32a0e92f4d529cda7cc5f664c9d7d3b25bc92153b3e7a50",
         "sourceLine": 23
       },
       {
-        "bulletSha256": "592dbd097141ab841db9c885078563d1d044bf03c8783629d6282be1f8bb8601",
+        "bulletSha256": "451935e82f24c3e4c30a362427c1480f55017e5720634256e1176bef6e3e8d92",
         "sourceLine": 24
       },
       {
-        "bulletSha256": "7655299ec3ae5c1d5b2d06e1f95766961cf735ea1d04da2cfbc2478fe9e10df9",
+        "bulletSha256": "7e1cf4c11de0c0ec39fd20b05f16293b66a70cf2b27e3dc1c403b7fed63d57fc",
         "sourceLine": 25
       },
       {
-        "bulletSha256": "96de2d7cfcc51cb9d785012879961526a25abb2a959c7e163d454d4ccaa2f1c8",
+        "bulletSha256": "0d686f456d3c3fc650b9fd741412137afa485c3f9f5756d072285a6d4349de6a",
         "sourceLine": 26
       },
       {
-        "bulletSha256": "6f7e4b49b24e492b3d249492d27ac73cac4f1da4c6ab04a2b73422382fd7a490",
+        "bulletSha256": "1f720922030535cdda578b28d13014164f7a7092638d506cf4376fb288f5f866",
         "sourceLine": 27
       },
       {
-        "bulletSha256": "5b68b9504bf9ed485f79f1daa7333a79b914eec45a3d41bd8871c8fa9f17a931",
+        "bulletSha256": "1469b2b4029de5742f59ce1945384d4565d4a196f4b7f3df62e84925d4e84815",
         "sourceLine": 28
       },
       {
-        "bulletSha256": "039e6def939b2a7cfed9e70fe267bdde79c9aea1c9db32ce232825c08b7af4e9",
+        "bulletSha256": "14c5f3bc16080f4f4f23c30b07339644e55edd438e55ad7b1c017f23e10c2e7b",
         "sourceLine": 29
       },
       {
-        "bulletSha256": "23c369363e20f58656f8f311ec7518c7f01203afeb41f90a5069e2201fc1d8b0",
+        "bulletSha256": "a08d12a8aafe0d294f75182cd21b0acfedbc32593725f0ef59cf80fea204bd93",
         "sourceLine": 30
       },
       {
-        "bulletSha256": "830e6c4e68d7f701324dfd6d725a24e190eb92ff7e0cc083b58defaa3ca43b03",
+        "bulletSha256": "6a90c55337d573827b5ce6d0c426a24bbf4d200ea32a2c6bb133262cba42ee71",
         "sourceLine": 31
       },
       {
-        "bulletSha256": "887238dd522de72c03a5e38d83a9173e4163c8601a2556a18b31577425c081b0",
+        "bulletSha256": "34f79b3b9240c6a1d99491a88a697f30b837be27e7242af55fefa29084db381e",
         "sourceLine": 32
       },
       {
-        "bulletSha256": "667f7678a2d6af2d7deb9e0282088dada9c8d5a5a2956e37195d2fb7200551fd",
+        "bulletSha256": "dc944a235eb95ed4cb67477f0b6d99edf53f87eba4cd41d17308c2101f119fb6",
         "sourceLine": 33
       },
       {
-        "bulletSha256": "b17a5164a8e092d684a5c17a80ee622a0e082ee72910f5607254b5289ee1d7e3",
+        "bulletSha256": "6b37f829c5b4f6ef771dcf7c6d53a08ece328beff8f2e1696424af14bda3a69c",
         "sourceLine": 34
       },
       {
-        "bulletSha256": "d852ef29cb872d5fcdf5ebebdb6af9ba7655d1c5607b278cf7b9d37e6477a9df",
+        "bulletSha256": "ed1b0ab432ec64509c53609f5fb1dbfe80f95744b1e41fa7c75ec8e26bc414ba",
         "sourceLine": 35
       },
       {
-        "bulletSha256": "58dfbf51f1b3d3466565d4aa8d7f15c0d88e4258b8e188f198a85d1163815296",
+        "bulletSha256": "7904862f7395da8582a228dac8366c26a5fe2fe9c5ed3df2f6daff1e8bc6b7b8",
         "sourceLine": 36
       },
       {
-        "bulletSha256": "490ecb41fc37d639fff9c07f3fc1a0746ec6fbb5bcb65fbec0dac7b10ba8a9c5",
+        "bulletSha256": "f52dd7fc5ada7bd2187578ee98e140d7330883efc69b85ce25806ae01c65cb80",
         "sourceLine": 37
       },
       {
-        "bulletSha256": "8a13cfe23d3e06183840adcdd9214435f04fd195e0d4bbc2fea96dc963c95f33",
+        "bulletSha256": "a143200b9c5a0fdf2989160bc9286e4558d30168b3c6a00644d6c910123f2325",
         "sourceLine": 38
       },
       {
-        "bulletSha256": "77f70f108b0cdcb0b0836f6961184c4bbdcd78061396812776bc5a72bfc6e7a7",
+        "bulletSha256": "ab637169b0a3221225380ba5f72f7cc32fd22589aabc8aef6644105d98abe64b",
         "sourceLine": 39
       },
       {
-        "bulletSha256": "a8f81a8a75c3ea6bbc38df95a251397d2aac43e734620c569df1f3bb67387642",
+        "bulletSha256": "adcec2a1e0e1024e4a6da208600714e774ea6608b4a2c6997990802a5d397f17",
         "sourceLine": 40
       },
       {
-        "bulletSha256": "6414fb179eb0ec6428c51f3e1688f0adf2584f0116f4e2d4d25dbc1fc5c9c12c",
+        "bulletSha256": "23f5e1385f6491deac8b60ff9cc9de8d2937f303026ef6222137755242f025f1",
         "sourceLine": 41
       },
       {
-        "bulletSha256": "9a0b04688abf0686c9fc99399c30199fc650e4d2f07ba100ff689f209cc14cc9",
+        "bulletSha256": "68e93a31f0038972d94fc41b4793af9bf44ec3be4e12860483a637583371ca52",
         "sourceLine": 42
       },
       {
-        "bulletSha256": "e070564175eede6d4e344a971b6268ae03b1ea46a7e4486e061732ec3b04a2ad",
+        "bulletSha256": "8232ae856d52ef37cab24bf36cabb734bdfceb6aad4e6f5646cc32fd5f753ea6",
         "sourceLine": 43
       },
       {
-        "bulletSha256": "cc6ccfb2fdb9c9b8460606de626522aa4dac39b54c27dd898712c61b529dbc3d",
+        "bulletSha256": "a08537379fb5cdf1b761daee215e6176ea866502449440c4979a11a4265c3c9f",
         "sourceLine": 44
       },
       {
-        "bulletSha256": "2745aa0eb76f2a6595f3ce7a64f547dc007c1dbdadf7873b43cc1371c54c4515",
+        "bulletSha256": "b4fc642abcd33264eec82ec3387b93751d428b9e15c864cb93bfe6cb4d92edca",
         "sourceLine": 45
       },
       {
-        "bulletSha256": "7ec8d90363b7d209bc0b40af8acd3677f2e358d0be41ff918bcbd25e36c279ef",
+        "bulletSha256": "2955f37a653a56cb630e31bc01eea86bf2e9aaf5d919f7f36be4ffae22314e41",
         "sourceLine": 46
       },
       {
-        "bulletSha256": "b9061bdbbaa34b7d5bc08299ab8719721f96a3b762042dce0afa026fd7566546",
+        "bulletSha256": "5b243e5638472780b704554c2c0803b566837e1a669a1de3f99903cbd69f1925",
         "sourceLine": 47
       },
       {
-        "bulletSha256": "d90f148527715ed777c4d06505259338568d5787aeebf89505a23d48a4677cf5",
+        "bulletSha256": "8110a1a59f7674f884f92103d837f0d034bf2abc6420aac8bd9251efbc51bdf0",
         "sourceLine": 48
       },
       {
-        "bulletSha256": "57a7fa9d4c0f2d14d9aaa70fc27f29b4e8845925835445acceae950df7252920",
+        "bulletSha256": "5a4a6a899c5511e0982ab6889e752cfb0301540a1a5dd650515771fc0a4be8f6",
         "sourceLine": 49
       },
       {
-        "bulletSha256": "81e6dec9244594482a0c73ad0d62ebccf5116bce68074ea27048ddbf12aa400c",
+        "bulletSha256": "225470d942027acf4782a7f8040e18794ec5f2ca598b3f5153d24f1ab58daac8",
         "sourceLine": 50
       },
       {
-        "bulletSha256": "dced58af6febfddba17d4838167fa90bc157dd7b0678e5844be06469ff665e5d",
+        "bulletSha256": "1cd5c38d9302d53e65c15666b0d5f0655b7aceba135a6faf1441436084962d35",
         "sourceLine": 51
       },
       {
-        "bulletSha256": "c426769cd021faadc4e25073d124d13b42367cc3a5477f0b6f559c6585aa454c",
+        "bulletSha256": "f7e69c2cc6fcb7632d1ca36afddecee7e990623765b8552e2e3fa50d6f12acf9",
         "sourceLine": 52
       },
       {
-        "bulletSha256": "8100bcdf7412a451d6987624293a7e0f3c2324d5cabc2117c74236a3b93738c5",
+        "bulletSha256": "ca07441b0cc3351720a1945225c40b30c86f8806c0fe03f3a2c6744f83931cf6",
         "sourceLine": 53
       },
       {
-        "bulletSha256": "4fb37908616b03ce6eaa93c4754dbdbc914d18a84efe2c3d2c455b30c7224360",
+        "bulletSha256": "29a46818357eb08eb616724d9c2fd7a1d21a85fa6574eb207ceb2b67791b0643",
         "sourceLine": 54
       },
       {
-        "bulletSha256": "e43a044b8613dbd9647d769a9a8338cfbe77ccd5be47673108e4187612cc750d",
+        "bulletSha256": "0d41253b097a49eea3cd613d627012b06ecc0b677be6d0f658a63bdbd22ff3c3",
         "sourceLine": 55
       },
       {
-        "bulletSha256": "72e28703a55b08ef9c201ef5de88e0a75d3e6e14fd584a58bd87b107dcf5d2a6",
+        "bulletSha256": "27a9494f92cbff0e807d5605d6e44e0ec7c1fccd5d58e423bee8557249de8549",
         "sourceLine": 56
       },
       {
-        "bulletSha256": "5ffd3320ab0593f90ae95687d0f7e7229c4707c89f9ba93c4e41d819bc4b4900",
+        "bulletSha256": "58d2b3066ad427d2cc6ab2d3a780e67a2185940ba74b6f0dbd7e179a8639227c",
         "sourceLine": 57
       },
       {
-        "bulletSha256": "493a21e6ade52ebeba7c809e263142461c46a4b3edabb4a3e53dd1eb507c381c",
+        "bulletSha256": "8cf746a0e4740674ad2d11b6f91db2d5e0477af3a0da9700546af512092c396d",
         "sourceLine": 58
       },
       {
-        "bulletSha256": "cc8ea6e767bf7a73c307e782e76d5df733f77d57f4bcedc3c16d164b41923c84",
+        "bulletSha256": "64e85332256aba61456c109ccc513f4611548b3d9f43a2d2c9aa9b93749b0d60",
         "sourceLine": 59
       },
       {
-        "bulletSha256": "4f560a2fa8bec68755e4c347ae6cd9c316efd14a8e71bf0f82ccf6f7b9764036",
+        "bulletSha256": "212a40cfb52f0a3274b9d29a14d188ef745861c61d879c02dbce992f11c2bbc0",
         "sourceLine": 60
       },
       {
-        "bulletSha256": "095012a998961ec19cecaedc9d622e41f7e7427fc28b3ce161267748b6b51ab5",
+        "bulletSha256": "5249942fbc24405e30f3460962ffa7ecdbc77116ae4a19b0dc210b0cd4758653",
         "sourceLine": 61
       },
       {
-        "bulletSha256": "a2598b3eac250be4906ddb1e7be88069680b28fbdf1933bef333a264c92e83a1",
+        "bulletSha256": "d62f89fb5e74f953cb95f19104f975e9be965cc4b6a2709b2dbc9413d0cb85d5",
         "sourceLine": 62
       },
       {
-        "bulletSha256": "1ea50f93ca1e243be53b99c0cf4396d3a186f6aa6aa019b5dd9a75bd160e133a",
+        "bulletSha256": "b0b808bd44968db402b16ba8e5b300fc556ad0e9962bccda8faa2ee6538ea663",
         "sourceLine": 63
       },
       {
-        "bulletSha256": "7a13f4829be71e8b0dccd1785d424bd0dee4cd4e11405e0e28c7ccfe72f2d416",
+        "bulletSha256": "83ad95ace8dbb9e43b5471625dfbbb62f5b14243573738f31c6c67e47ec27dc4",
         "sourceLine": 64
       },
       {
-        "bulletSha256": "3dce7875760e9d0449fd91f9ee715ff3aadbc14ec0697f348b76d9516fa85458",
+        "bulletSha256": "f094660c2aa477f69fa7f79e86ec37efb4ba2dcd61e23558d7092770a5aa5b77",
         "sourceLine": 65
       },
       {
-        "bulletSha256": "7916e2c4de01d40256b5eb2d64019b37218272377ba8ce8a735f1102e0b5c3d7",
+        "bulletSha256": "ececc5300e859021387bed0e602d90f21fb194647df467e7525f7afa248e0798",
         "sourceLine": 66
       },
       {
-        "bulletSha256": "98ce443efa8cf0e0c394206d1bdcebd2865d8ae97e405d93ba0a8f79091c8c8f",
+        "bulletSha256": "34b6c2206b19dfe3df92076864f4e21a347581fe0f52e705805826c1937fa386",
         "sourceLine": 67
       },
       {
-        "bulletSha256": "0cf8d8b4e5019ab4ec6b1ca8f9b46995d7c3190bc6efa5468049b2d47eac2140",
+        "bulletSha256": "663675759b76054d4faf744c76bc13e00c886c3a3922fab2f52bdb737845a4ba",
         "sourceLine": 68
       },
       {
-        "bulletSha256": "53635396ec1d9b49de5aa7badac185e12e4beca44cb80c237acf66f46d136cda",
+        "bulletSha256": "2040d12d83875e07d34a31417b55cc56e032879a67615d9baa8bc6e5b26b880b",
         "sourceLine": 69
       },
       {
-        "bulletSha256": "3a05eff8bb6bf6ae9d2deb34b752097be84680b036b167e732187b03da1b8094",
+        "bulletSha256": "a4f305cf3380eaaf49fcd307fa7c9c7294e599723644344c97073d418102cd72",
         "sourceLine": 70
       },
       {
-        "bulletSha256": "6d7b30168662f126363948e7492a4424a9da4c7e43b4197bc68a06d0077b03ad",
+        "bulletSha256": "3ce7b8a943232f9a82b86b2b5661ffc8653111b7954c9358e1f13b157bded4d3",
         "sourceLine": 71
       },
       {
-        "bulletSha256": "ab1ba20de3e29ddd3466b090a92f42ba03d72f13f0c95a46d9cfe1322b4c0c44",
+        "bulletSha256": "a4a90335297686617bac30f5a8c24773a0f71ef263f0eb95d5d850e0c40a9f82",
         "sourceLine": 72
       },
       {
-        "bulletSha256": "ee5cf4c8c1c4bcd96dfb1b53b037f4c9c02592e49a630f97822c87cf6fabce0d",
+        "bulletSha256": "4acd7ccf1871b7751781411a249886ec2267396dc6502a1bc634cf5d8920dc72",
         "sourceLine": 73
       },
       {
-        "bulletSha256": "538145a8a1883b438d9e19b0b8558065e0f2f1da2b04c8391d7be6508a002aa3",
+        "bulletSha256": "b184143916b645a45c8f29df58f795a937d0537bc6f9749283186563a38f3c38",
         "sourceLine": 74
       },
       {
-        "bulletSha256": "0f9d9c3362c8d19c180338b611792d4163508c168e398bc3d1b1f1fab6315a9b",
+        "bulletSha256": "795b4e8633daeb891f06ed5a8cb959b730b7a7fac2693f2a494f2284074ef412",
         "sourceLine": 75
       },
       {
-        "bulletSha256": "d817bea1d328ab72eb155c5af3d09f89857170cc0196f2f49fcebcff77f15bf1",
+        "bulletSha256": "1b60675f054fc0f0a8f143767a3416aa4a0a2fd239091c4a90b4b1e9b87d9409",
         "sourceLine": 76
       },
       {
-        "bulletSha256": "e320324df653effb7d214ed9d15ccba6e7f5ccf2c138ee055f46866e676e317a",
+        "bulletSha256": "59a32b873055dcf102407b1b6cda65f8c9ed00a68b91ca5c8ae03a613cbccef8",
         "sourceLine": 77
       },
       {
-        "bulletSha256": "bce0e75bbf901f39657c57232f313b29f11e91e908b2626ea4d6ded2389ad62b",
+        "bulletSha256": "56faa40968d12d8333fb200cd3dbdc98f1b330784963e406954e7c91893f2ace",
         "sourceLine": 78
       },
       {
-        "bulletSha256": "fced80251f10217a28d3819fda4f553744f379e238ef6afa2f597379994a4dba",
+        "bulletSha256": "2c182e62233f1adc9cd5aeb173ea6816445f2eef41f14f0b125eee00ce37a6b0",
         "sourceLine": 79
       },
       {
-        "bulletSha256": "5b6983fd856dd80fedb252ca19657e49cdba3b32d12d9cef1b48effc14025d30",
+        "bulletSha256": "95b78d16760af187867f805230e9b1e4fe3385924c784eae67db3cf82ff57e2b",
         "sourceLine": 80
       },
       {
-        "bulletSha256": "386cf676992f93b433bc88162f38b3eeea5f02633b35e78a89e461c4508c69d9",
+        "bulletSha256": "ecf9b0dfed12875ad1fd83767617489a68af02207f0ec28dd1f3d2e3ada83fcd",
         "sourceLine": 81
       },
       {
-        "bulletSha256": "31ae5eab1e7a5ac3f4c13d48f101f679c82a09f493a8623a89a7c7c7c8489950",
+        "bulletSha256": "e2cb94bd081633af4f60b0a7beb9894204654f54ec545b67d46bf0bad4f1a2ba",
         "sourceLine": 82
       },
       {
-        "bulletSha256": "8ef919202b30dae56d5bb95903423d1b1e4cb8196fb2858d18632bbb64e43e23",
+        "bulletSha256": "8ef0a53abbd6cbe7ffa08b968589bae732c0d3dd2c36e255d8cbfa78cd577ac6",
         "sourceLine": 83
       },
       {
-        "bulletSha256": "02c4dfa7b0628b5044922433d6e2ee0768838b33e913bfea6d32c458c85a04f6",
+        "bulletSha256": "2017fb33f8a948c6c75310b4e565f6c3bace47bfd23d0ad287728f0b5b596619",
         "sourceLine": 84
       },
       {
-        "bulletSha256": "c53f39fd8560ab21f5bed254b713fa9b3bf27c5c214d251fd11d277a10510bbc",
+        "bulletSha256": "8be630fe3930a65b89bf970452b988ffc1a530dcdca0d02238883bb978451507",
         "sourceLine": 85
       },
       {
-        "bulletSha256": "ab62787c427dc4c64b71ebe5f000b59ee2a5ff119c1b1fbbca496a490757066e",
+        "bulletSha256": "01c8e80522ff8c580e29a294036b4b5dae572369c347ce890e4a2bfc6e7acf7d",
         "sourceLine": 86
       },
       {
-        "bulletSha256": "ee7ddc1fd77ab8268aac48e82b9842ac764a29b6c17b24a8f8adc4fb0ab45274",
+        "bulletSha256": "f013c40b780b32f0a94200afc524cb1b94cc22c37a8b0bc4f146c9ff3c4505b6",
         "sourceLine": 87
       },
       {
-        "bulletSha256": "5f40dc1e4ef53d297f11914a971009acbc95cf36028c827bfb03284b6b68c545",
+        "bulletSha256": "35b562d46918a0447fb574acbbdbd2a693c89249395798c0df72ac06e5348de3",
         "sourceLine": 88
       },
       {
-        "bulletSha256": "bea869ba057c3a162aada57210ed7575814b2146ad7c4673b4e506a994cfeced",
+        "bulletSha256": "dd10360a4f8658005cd073fc5a7021f2cba28c3680be9f9c9bf6b39477ffd6f1",
         "sourceLine": 89
       },
       {
-        "bulletSha256": "b99b1a095645eb156ca3c493b981804b236b62557a598bf46cf1ffbd5c712312",
+        "bulletSha256": "93218280e8139dd6072dd9008ea54c096456a9df6c3edcf4a6892753705c7677",
         "sourceLine": 90
       },
       {
-        "bulletSha256": "1756c821df8ee8c6da8570f4dc9abcef079b762bf0987578a58d2a8a44867342",
+        "bulletSha256": "601e2dc9095c825cfdf585b0d7afe48186c4d9b3acf3ba7ea4c6f529126a1405",
         "sourceLine": 91
       },
       {
-        "bulletSha256": "8892729bdb7868199b82a15adc22b41df34dd7acf94e3cc4c854dd3a7e93fd9f",
+        "bulletSha256": "1368a708dccef46809c75c8b8034cc66dd2cad471484d8f975aa1edc1381e8a9",
         "sourceLine": 92
       },
       {
-        "bulletSha256": "7e89511c471d54f8874199ae55b63f577fda67951d413dd419b928f05fca0837",
+        "bulletSha256": "45f416d393f9292547bcd6e885cf6d660ed640b41d4247746c719aa023b74493",
         "sourceLine": 93
       },
       {
-        "bulletSha256": "51dd3c96041121f66e066dc697451b466d68116cfbc0fca0cb7f572ef4471556",
+        "bulletSha256": "54bd36d2304869e4cd3b6ae81f46c37ad9192a42e423594f8839b22c12972d9e",
         "sourceLine": 94
       },
       {
-        "bulletSha256": "fb3071f3a9f651033a9e492b6e63dbfd21ebd53a322e40122f39f91b748c1b5d",
+        "bulletSha256": "aedeeec673264c05607d835710a858fb683c0df22400b07b9be8c41e63002a50",
         "sourceLine": 95
       },
       {
-        "bulletSha256": "19b86c720eef2a5b2c93d4e72c33a032a8b3129b54c9cf1349ba997e8f1c61a1",
+        "bulletSha256": "ea6842d68ce8087b6ca3f9e5ad50293f8e85e785accb6b68d3af362876eca261",
         "sourceLine": 96
+      },
+      {
+        "bulletSha256": "5cca587435320f61e3edfc33788851d75741b2afc6ed2986c72a081ddb653be1",
+        "sourceLine": 97
+      },
+      {
+        "bulletSha256": "d67af0438bc51b3aa2fc1fa5f8fb9cfcdde5daf413c8ea44af5112c3d48dcc2d",
+        "sourceLine": 98
+      },
+      {
+        "bulletSha256": "8fb6aaba8393da8a548cb4c2d0a0c0b681e1f1510fb892f806dd9a1562a8c79e",
+        "sourceLine": 99
+      },
+      {
+        "bulletSha256": "bc8669b5253d3f3b999eed2dad3522e260082fde98ccc8d37b2f5fe9a12b6601",
+        "sourceLine": 100
+      },
+      {
+        "bulletSha256": "f21f0d077c7e859049babce5ac2d114485ef8e9d2a85157ee073c600b94215d9",
+        "sourceLine": 101
+      },
+      {
+        "bulletSha256": "249693857bbc29014460ba4c3bb8de3a6b199f64f532dea9cfc149bde0e4bbbd",
+        "sourceLine": 102
+      },
+      {
+        "bulletSha256": "4a3783508d4117290a881c37ae236ba7deb428486f34acfbbff9e2818a3a5c2e",
+        "sourceLine": 103
+      },
+      {
+        "bulletSha256": "5d875f93cf83b708bff02e29364ac4edfbab38c9f6a84855b08c3b7a69f46be0",
+        "sourceLine": 104
+      },
+      {
+        "bulletSha256": "7aa896e940a6581d15ebb392206c88e7b5ffb4be9aaef20447b68fab6582ed5c",
+        "sourceLine": 105
+      },
+      {
+        "bulletSha256": "dab8188e88201b3bdefcc8860b1d864f9621bf54ec92e59d319f5255c2796f06",
+        "sourceLine": 106
+      },
+      {
+        "bulletSha256": "6bcd01d90cba4f0c55224bc8584da2ee5b01f8d0aac77464ce4584a949d07f94",
+        "sourceLine": 107
+      },
+      {
+        "bulletSha256": "51aa844003a01d0540fa664ab7559154d100e3a296b46d292fe3829f340d06d7",
+        "sourceLine": 108
+      },
+      {
+        "bulletSha256": "282e2eadc20e11234cb0c8df936cf1dee3062044187491f692dfb4cb1df36431",
+        "sourceLine": 109
+      },
+      {
+        "bulletSha256": "51e06af33aa69830e61cb526f4f3392e21b8057a87fc3da3368816f8b488da75",
+        "sourceLine": 110
+      },
+      {
+        "bulletSha256": "1eecc2f2c21f72f3ad1ee8d1bdca1a729b5b96dc48f6677c78c5099bbc0d1fcb",
+        "sourceLine": 111
+      },
+      {
+        "bulletSha256": "6869adbf04c057acf097202d0f011e1222eb3ace2d5a183117f9fca5a289b0f0",
+        "sourceLine": 112
+      },
+      {
+        "bulletSha256": "6d6f3c7c34b3b3cff3063a205586e4eb8c2f0154c20c966ad08ae0f051c7b13a",
+        "sourceLine": 113
+      },
+      {
+        "bulletSha256": "47d381f085948b566b6451a4d4a94818eed44fa45c368af4033c3a941e7d06c4",
+        "sourceLine": 114
+      },
+      {
+        "bulletSha256": "666dfa6b2d9f36ac9826c723c60d931ab6f7ba361915a58918e8b8449cd268d4",
+        "sourceLine": 115
+      },
+      {
+        "bulletSha256": "2f0a06e372a3e73ef98bcd1fae4d527a17d446f257325a19a970583359df5ea3",
+        "sourceLine": 116
+      },
+      {
+        "bulletSha256": "f7f4ca72a64f793ec8b0c49019a3d825381030b44d02a94ad1d5c6220d8ed203",
+        "sourceLine": 117
+      },
+      {
+        "bulletSha256": "984fcba177205eda7a003a227b75d3d4fc5a18f26f01bc83acc579f9dcbafd4d",
+        "sourceLine": 118
+      },
+      {
+        "bulletSha256": "12a52e6df18880255cc679f64e91b469b79c0bb20d4ed4ee4fe96c8be809aea4",
+        "sourceLine": 119
+      },
+      {
+        "bulletSha256": "4c657a0e9fac0897240d503d9bf65d5319b8c6fff16e732b1655196872ed8b1c",
+        "sourceLine": 120
+      },
+      {
+        "bulletSha256": "140e1e951a3773da4c68b19f31ed4601ec1d3824550d9b10da99122f50a70bbc",
+        "sourceLine": 121
+      },
+      {
+        "bulletSha256": "4c096b3b0c1aeb1b0ab1f55dd2caad75c89c996ef8c84dd23d2c4f465e93ac09",
+        "sourceLine": 122
+      },
+      {
+        "bulletSha256": "2b33e65204a1c2d6ad2b9e6bc1f2f2edfe566b295440406f66d2aa5a4f0c2ace",
+        "sourceLine": 123
+      },
+      {
+        "bulletSha256": "f718254a51607d717cf86b2a62d3a29a2188ca8cca6ba2335603f0bc37ad83c8",
+        "sourceLine": 124
+      },
+      {
+        "bulletSha256": "f20f3338fad851dbf6728b38959e8e57653e367237fbdec31fb793780f38d3e0",
+        "sourceLine": 125
+      },
+      {
+        "bulletSha256": "b95f3ca832ed04701d2daca011af2fedee601ee2edbd41764a82fec7ddc4eae8",
+        "sourceLine": 126
+      },
+      {
+        "bulletSha256": "d13973b7c7bc3400206999b8d05660f4a318065fcf30c235c6e2e63a93725697",
+        "sourceLine": 127
+      },
+      {
+        "bulletSha256": "6b7bfb61caa7254763b2f400746cc2917a23d6968e34a0482ad1d008a8cba0c9",
+        "sourceLine": 128
+      },
+      {
+        "bulletSha256": "5f4bddf32ec2c0b6f125bd5d8c99bd5807cdf3ecd98e6f4bd51ba4b3c2a4dfc6",
+        "sourceLine": 129
+      },
+      {
+        "bulletSha256": "083b6710c836d8787fc70898f7789f0f37c8e4e418cbc7825184fb33abd5a911",
+        "sourceLine": 130
+      },
+      {
+        "bulletSha256": "3c9298699857bafc3795254468e7c36822e20603b2fccf364f78de0f0e95fb53",
+        "sourceLine": 131
+      },
+      {
+        "bulletSha256": "4f085fc0bf055c63787108b0cd038b12006556cc37042e9a1f88e4a18fd82ed7",
+        "sourceLine": 132
+      },
+      {
+        "bulletSha256": "7d2ebecc8bd6a7485e138ac4cbf153bdef31a6ab40ecebd8e1909c508c147161",
+        "sourceLine": 133
+      },
+      {
+        "bulletSha256": "43c4b2133342a391d6530d32d9f375747f90a5a7c58f63d74fc6080a29fee3e4",
+        "sourceLine": 134
+      },
+      {
+        "bulletSha256": "9bccb28f2361dee9c33c41472ae2ff7e3ffa6544c7428f8f35dbbebac9667fba",
+        "sourceLine": 135
+      },
+      {
+        "bulletSha256": "d3aff8d5cfd3c8c99eb77c3e3507876cb821d9dd379339b9c379be23217c6be6",
+        "sourceLine": 136
+      },
+      {
+        "bulletSha256": "3537a1428c98cc0a19cfbd8c581d96240a0eabb038a489b42b2fe6172ec3c4fe",
+        "sourceLine": 137
+      },
+      {
+        "bulletSha256": "a86fbb4cdaedc2769e88ebcda1ba5b3ac5c75a813ba68bd25203150a2b00e25d",
+        "sourceLine": 138
+      },
+      {
+        "bulletSha256": "54599246ee61ab43ea3212601fc88582c93dce6622c85074d51572130014484b",
+        "sourceLine": 139
+      },
+      {
+        "bulletSha256": "686f36857ff7335619c4fb29586871c3d62cc578516fb54213607314d7b84c38",
+        "sourceLine": 140
+      },
+      {
+        "bulletSha256": "4b5c4ca123025940872b7b0029c84221d485ab5f929e3c0a17df92e456bc9d96",
+        "sourceLine": 141
+      },
+      {
+        "bulletSha256": "a3d2ef8bfbf6ca2453115893027d408b61818797159d0b77f734c28e856027a9",
+        "sourceLine": 142
+      },
+      {
+        "bulletSha256": "725fe4ec3b5cb1293efecbc8938b78163eed345e59a9f9a3c7237d4af81f25f1",
+        "sourceLine": 143
+      },
+      {
+        "bulletSha256": "8a33cb1463adce234dbb33e860fa27e4c3ddd14ed14f420b4379f2467f604528",
+        "sourceLine": 144
+      },
+      {
+        "bulletSha256": "15dab3a56d8ae8c8e8f8ac14861d13911121202c45c39b2479be2ed3f36cf32f",
+        "sourceLine": 145
+      },
+      {
+        "bulletSha256": "6652c49c7fe306d730233e009eac087a69817a0769fc342da6fb217b9e4777b8",
+        "sourceLine": 146
+      },
+      {
+        "bulletSha256": "a94617bfef7a09312bbbb33eaacda78e40b24202d4909b0880210227a13eadae",
+        "sourceLine": 147
+      },
+      {
+        "bulletSha256": "22fb9f5b4b0b37550dae14f0b0de225e2b445173011aa1d4ad5efd0fc90b498f",
+        "sourceLine": 148
+      },
+      {
+        "bulletSha256": "98e7a75e31ed4aff6478de8cb177c95c59af31f45b4a4dba461c08db70cb975c",
+        "sourceLine": 149
+      },
+      {
+        "bulletSha256": "53a4ca7aea8bd1f843fcba2af97a0788e7cf3406845521fc5350e8f4dfdd7fa2",
+        "sourceLine": 150
+      },
+      {
+        "bulletSha256": "53f29eb1ea11acbc002ee93286a6d4ef797b007b3e473fbb23c0908ceef93011",
+        "sourceLine": 151
+      },
+      {
+        "bulletSha256": "0c8fc4ca226f4dbbcdeff75051ef013afafba4ddb203862a14ac0a59b0f68257",
+        "sourceLine": 152
+      },
+      {
+        "bulletSha256": "a5c6b444d62fbde2759d808abecfd65bea4e59cc563efadbc14180c64fa4e408",
+        "sourceLine": 153
+      },
+      {
+        "bulletSha256": "265fa1d165c3558e73d92c6ae3c5a1b9366f9d4c81fc8f5b58f81527482c25b0",
+        "sourceLine": 154
       }
     ],
     "runtimeAcceptedNullOrUnreported": [
@@ -1404,6 +1778,7 @@
       "skipDangerousModePermissionPrompt",
       "autoCompactWindow",
       "bashOutputMaxChars",
+      "fileCheckpointingEnabled",
       "askUserQuestionTimeout",
       "autoContinueAtUsageLimit",
       "dialogExpiry",
@@ -1431,21 +1806,23 @@
       "prependPlugins",
       "appendPlugins",
       "allowManagedMcpServersOnly",
+      "disableDirectMcpSkills",
       "disableClaudeAiConnectors",
       "enableAllProjectMcpServers",
       "disableAgentView",
       "isolatePeerMachines",
-      "teammateMode",
       "disableArtifact",
       "disableDeepLinkRegistration",
       "disableDesktopLocalSessions",
       "disableRemoteControl",
+      "disableRemotePreviewScripts",
       "enableArtifact",
       "preferredNotifChannel",
       "remoteControlAtStartup",
       "sshHostAllowlist",
       "sshHostCommands",
       "allowedProviders",
+      "enforceAnthropicSignIn",
       "forceLoginMethod",
       "forceLoginGatewayUrl",
       "gatewayInternalNetworks",
@@ -1465,7 +1842,8 @@
       "diffTool",
       "externalEditorContext",
       "leftArrowOpensAgents",
-      "prStatusFooterEnabled"
+      "prStatusFooterEnabled",
+      "subagentStatusLine"
     ],
     "legacyOrDifferentSurfaceCandidates": [
       {
@@ -1527,8 +1905,8 @@
       "networkSuppressionRequested": true,
       "credentialsInherited": false,
       "rawOutputRedistributed": false,
-      "configSha256": "e0d1e98e04b765ac70dd8ed27f4884d20aa37e8dfe4ef939cba7813886a8004f",
-      "diagnosticsSha256": "adca661afe88dad7c6765ff36a75753e9249fb3b49f1a1d285604cd585031e18",
+      "configSha256": "c1d2c39ef7aef95f3e7bc954bb2bce4b821331e2647550ecb06bf25142447975",
+      "diagnosticsSha256": "024cdc655ca3678c1fc02b4c4d7b6b0d7a80fa1f25f5599b14faba8e09065968",
       "rawOutputExcludedFromDeterministicArtifacts": true,
       "exitCode": 0
     },
