@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.332",
+  "claudeCodeVersion": "2.1.333",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -93,6 +93,7 @@
     "CLAUDE_CODE_ARTIFACT_COMMENTS_AUTOREACT",
     "CLAUDE_CODE_ARTIFACT_PUBLISH_EDITS",
     "CLAUDE_CODE_ATTRIBUTION_HEADER",
+    "CLAUDE_CODE_ATTRIBUTION_PROJECT",
     "CLAUDE_CODE_AUTOMOUNT_ROOTS",
     "CLAUDE_CODE_AUTO_BACKGROUND_WORKER_CHECKIN_SECONDS",
     "CLAUDE_CODE_AUTO_COMPACT_WINDOW",
@@ -533,7 +534,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "a2df1f41bb00250992926420d0063f89b127cb81abdd284dbefb80c50ff1d026",
+    "binarySha256": "d8b4eb85b7df544a72d690779048ec5eff60c1475f00cdd4f73d0c473634967b",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -1123,7 +1124,7 @@
     },
     {
       "name": "CLAUDE_CODE_ATTRIBUTION_PROJECT",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_ATTRIBUTION_STATUS_TIMEOUT_MS",
@@ -1206,6 +1207,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_TOOL_CALL",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_UPLOADS",
       "documented": false
     },
@@ -1255,6 +1260,10 @@
     },
     {
       "name": "CLAUDE_CODE_AUTO_MODE_TIER",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_AWAIT_FIRST_MESSAGE",
       "documented": false
     },
     {
@@ -1463,6 +1472,10 @@
     },
     {
       "name": "CLAUDE_CODE_CFC_REFUSED",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_CHILD_ENV_",
       "documented": false
     },
     {
@@ -1874,6 +1887,14 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_IN_PLACE_DELTAS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_LAUNCHER_SIGN_IN",
       "documented": false
     },
@@ -2014,6 +2035,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP",
       "documented": false
     },
@@ -2083,6 +2108,10 @@
     },
     {
       "name": "CLAUDE_CODE_DISABLE_SUBAGENT_HANDBACK",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_SUBAGENT_NAMES",
       "documented": false
     },
     {
@@ -2562,6 +2591,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_GC_TIMER_FOR_THIS_PROCESS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_GENTLE_PARASOL",
       "documented": false
     },
@@ -2714,6 +2747,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_FIRST_TURN_PLUGIN_FETCH_TIMEOUT_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_GATEWAY_LINEAGE",
       "documented": false
     },
@@ -2727,6 +2764,14 @@
     },
     {
       "name": "CLAUDE_CODE_HOST_HYBRID_ORGANIZATION_UUID",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_KEEPS_ROUTE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_KEPT_ENV",
       "documented": false
     },
     {
@@ -3038,6 +3083,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_MCP_SERVE_CHILD",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_MCP_SERVE_ENABLED_PLUGINS",
       "documented": false
     },
@@ -3076,6 +3125,10 @@
     {
       "name": "CLAUDE_CODE_MCP_STARTUP_WAIT_MS",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_MCP_TOOL_DISCOVERY",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_MCP_TOOL_IDLE_TIMEOUT",
@@ -3523,6 +3576,10 @@
     },
     {
       "name": "CLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_QUIET_GIRAFFE",
       "documented": false
     },
     {
@@ -3995,6 +4052,10 @@
     },
     {
       "name": "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_SIDE_CHAT",
       "documented": false
     },
     {
@@ -4622,6 +4683,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
       "documented": false
     },
@@ -4667,6 +4732,10 @@
     },
     {
       "name": "CLAUDE_CODE_WITTY_DEWDROP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_WOBBLY_TOUCAN",
       "documented": false
     },
     {
