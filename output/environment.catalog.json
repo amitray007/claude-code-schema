@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.333",
+  "claudeCodeVersion": "2.1.335",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -160,6 +160,7 @@
     "CLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENY",
     "CLAUDE_CODE_DISABLE_PROXY_SCHEME_REPAIR",
     "CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK",
+    "CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE",
     "CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION",
     "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
     "CLAUDE_CODE_DISABLE_SHIP",
@@ -534,7 +535,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "d8b4eb85b7df544a72d690779048ec5eff60c1475f00cdd4f73d0c473634967b",
+    "binarySha256": "bddfd8542422b9ffa26d9d21e5cad439fa825a211ec471cbe36b79ba51fbd848",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -1107,6 +1108,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_ASKED_BY_CODE_TAB",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_ATTACHMENTS_BY_PATH",
       "documented": false
     },
@@ -1160,6 +1165,10 @@
     },
     {
       "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_OVERLAP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_TOOL_CALLS",
       "documented": false
     },
     {
@@ -2071,6 +2080,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE",
+      "documented": true
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_RESPONSE_COMPARISON",
       "documented": false
     },
@@ -2220,6 +2233,10 @@
     },
     {
       "name": "CLAUDE_CODE_EMIT_STARTUP_TIMING",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_EMIT_STOP_HOOK_EVENTS",
       "documented": false
     },
     {
@@ -2376,6 +2393,10 @@
     },
     {
       "name": "CLAUDE_CODE_EVAL_INTERVIEW_SESSION",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_EVAL_MOCKED_TOOLS",
       "documented": false
     },
     {
@@ -2775,6 +2796,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_NARROWS_SERVED_SETTINGS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
       "documented": false
     },
@@ -2923,6 +2948,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_LANTERN_PRISM",
       "documented": false
     },
@@ -2936,6 +2965,10 @@
     },
     {
       "name": "CLAUDE_CODE_LAUNCHER_RUNS_API_KEY_HELPER",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_LAUNCH_FOLDER_PLUGINS_TRUSTED",
       "documented": false
     },
     {
@@ -3435,6 +3468,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_PLUGIN_RULES",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PLUGIN_SEED_DIR",
       "documented": true
     },
@@ -3521,10 +3558,6 @@
     {
       "name": "CLAUDE_CODE_PROJECT_DIR_NAME",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PROJECT_DOC_LOOK_TIMEOUT_MS",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PROMPT_CACHE_TTL",
@@ -3731,6 +3764,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REMOTE_TOOLS_MCP_ONLY",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGIN",
       "documented": false
     },
@@ -3853,6 +3890,10 @@
     {
       "name": "CLAUDE_CODE_RETRY_WATCHDOG",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMIT",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS",
