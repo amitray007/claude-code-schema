@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.335",
+  "claudeCodeVersion": "2.1.336",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -332,6 +332,7 @@
     "CLAUDE_CODE_WARN_MEMORY_FREE_GIB",
     "CLAUDE_CODE_WEBFETCH_CACHE_TTL_MS",
     "CLAUDE_CODE_WEBFETCH_DEADLINE_MS",
+    "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
     "CLAUDE_CODE_WEB_SEARCH_REFILLS_PER_HOUR",
     "CLAUDE_CODE_WORKER_CHECKIN_SCHEDULE",
     "CLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTS",
@@ -535,7 +536,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "bddfd8542422b9ffa26d9d21e5cad439fa825a211ec471cbe36b79ba51fbd848",
+    "binarySha256": "5d3404165dbce2799e52375361a3704151c927cdb1c7d2b42ec7847aa21f26da",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -1600,6 +1601,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_COWORK_SAVE_CARDS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_COWORK_SHELL_CHECK",
       "documented": false
     },
@@ -2388,6 +2393,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_EVAL_AWAIT_SETTINGS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_EVAL_CONFINED",
       "documented": false
     },
@@ -2489,6 +2498,10 @@
     },
     {
       "name": "CLAUDE_CODE_FLAG_FETCH_WAIT_MS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_FLAG_SURFACE",
       "documented": false
     },
     {
@@ -2852,6 +2865,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_HOST_STARTED_TO_SIGN_IN",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_HOST_WORKTREE",
       "documented": false
     },
@@ -2940,11 +2957,19 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_JOYFUL_DOVE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_JUNIPER_SUNDIAL",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_KB_COHESION_FIXES",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_KEEP_AGENT_MEMORY",
       "documented": false
     },
     {
@@ -2984,6 +3009,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_LOOKING_GLASS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_LOOP_KEEPALIVE",
       "documented": true
     },
@@ -3009,6 +3038,14 @@
     },
     {
       "name": "CLAUDE_CODE_MARKETPLACE_URL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MARL_SORREL",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MARL_SORREL_UNTIL",
       "documented": false
     },
     {
@@ -3340,6 +3377,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_OWNER_TYPING_WAKE_AT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE",
       "documented": true
     },
@@ -3636,6 +3677,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_RELAUNCH_FOLDERS_LEFT_OUT",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_RELAUNCH_HOME_TRUST",
       "documented": false
     },
@@ -3673,6 +3718,10 @@
     },
     {
       "name": "CLAUDE_CODE_RELAUNCH_TERMINAL_SIZE",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULES",
       "documented": false
     },
     {
@@ -3893,6 +3942,10 @@
     },
     {
       "name": "CLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMIT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS",
       "documented": false
     },
     {
@@ -4260,6 +4313,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_SPEND_TAGS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_SSE_PORT",
       "documented": false
     },
@@ -4338,6 +4395,10 @@
     {
       "name": "CLAUDE_CODE_SUBAGENT_MODEL_FORCE",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_SUBAGENT_NO_SMALL_MODELS",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTL",
@@ -4608,6 +4669,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_UPLOADS_KEPT_IN",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_USER_DELEGATED_SESSION",
       "documented": false
     },
@@ -4725,7 +4790,7 @@
     },
     {
       "name": "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
