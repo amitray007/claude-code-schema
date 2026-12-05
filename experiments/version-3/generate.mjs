@@ -99,11 +99,19 @@ async function runProcess(command, args, options = {}) {
   });
 }
 
+// Anonymous api.github.com calls share a 60-per-hour limit per runner IP.
+function githubAuthHeaders(url, env) {
+  const token = env.GITHUB_TOKEN || env.GH_TOKEN;
+  if (!token || new URL(url).hostname !== "api.github.com") return {};
+  return { authorization: `Bearer ${token}` };
+}
+
 async function fetchText(id, url, role, headers = {}) {
   const response = await fetch(url, {
     redirect: "follow",
     headers: {
       "user-agent": "claude-schema-independent-probe-experiment/0.0.0",
+      ...githubAuthHeaders(url, process.env),
       ...headers
     }
   });
