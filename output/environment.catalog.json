@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.336",
+  "claudeCodeVersion": "2.1.337",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -536,7 +536,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "5d3404165dbce2799e52375361a3704151c927cdb1c7d2b42ec7847aa21f26da",
+    "binarySha256": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -1041,14 +1041,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ARTIFACT_PREVIEW",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_PREVIEW_EMULATOR",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ARTIFACT_PUBLISH_EDITS",
       "documented": true
     },
@@ -1058,10 +1050,6 @@
     },
     {
       "name": "CLAUDE_CODE_ARTIFACT_REPL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_ROOM",
       "documented": false
     },
     {
@@ -1597,6 +1585,14 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_COWORK_GUEST_WRITES_CONFIG",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDS",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_COWORK_PLUGIN_SKILL",
       "documented": false
     },
@@ -1713,6 +1709,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING",
       "documented": true
     },
@@ -1791,6 +1791,10 @@
     {
       "name": "CLAUDE_CODE_DISABLE_BG_STABLE_PATH",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_BOOT_IDLE_REPORT",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS",
@@ -2121,6 +2125,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECK",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTS",
       "documented": true
     },
@@ -2159,6 +2167,10 @@
     {
       "name": "CLAUDE_CODE_DISABLE_ULTRATHINK",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT",
@@ -2354,6 +2366,10 @@
     },
     {
       "name": "CLAUDE_CODE_ENABLE_XAA",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCH",
       "documented": false
     },
     {
@@ -2790,6 +2806,10 @@
     },
     {
       "name": "CLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCP",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF",
       "documented": false
     },
     {
@@ -3793,6 +3813,10 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAXE",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOST",
       "documented": false
     },
@@ -3882,6 +3906,10 @@
     },
     {
       "name": "CLAUDE_CODE_RESUME_CACHE_WARM",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_RESUME_FILES_KEPT",
       "documented": false
     },
     {
@@ -4091,6 +4119,10 @@
     {
       "name": "CLAUDE_CODE_SESSION_ID",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_SESSION_IDENTITY_TOKEN",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SESSION_KIND",
@@ -4329,11 +4361,23 @@
       "documented": false
     },
     {
+      "name": "CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STARTER_SAVES_NOTHING",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_STARTUP_FAILURE_RESULTS",
       "documented": true
     },
     {
       "name": "CLAUDE_CODE_STELLAR_DRIFT",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_STOP_HOLD_SECONDS",
       "documented": false
     },
     {
