@@ -54,3 +54,28 @@ test("real top-level sections still stop option extraction", () => {
   assert.equal(options.length, 4);
   assert.deepEqual(parseOptions("Commands:\n  --command-only"), []);
 });
+
+const authStart = script.indexOf("function githubAuthHeaders(");
+const authEnd = script.indexOf("async function fetchText(", authStart);
+assert.ok(authStart >= 0 && authEnd > authStart);
+const githubAuthHeaders = new Function(
+  `${script.slice(authStart, authEnd)}; return githubAuthHeaders;`,
+)();
+
+test("GitHub API requests use the workflow token when one is set", () => {
+  const api =
+    "https://api.github.com/repos/anthropics/claude-code/releases/tags/v1";
+  assert.deepEqual(githubAuthHeaders(api, { GITHUB_TOKEN: "t" }), {
+    authorization: "Bearer t",
+  });
+  assert.deepEqual(githubAuthHeaders(api, { GH_TOKEN: "g" }), {
+    authorization: "Bearer g",
+  });
+  assert.deepEqual(githubAuthHeaders(api, {}), {});
+  assert.deepEqual(
+    githubAuthHeaders("https://raw.githubusercontent.com/x/CHANGELOG.md", {
+      GITHUB_TOKEN: "t",
+    }),
+    {},
+  );
+});

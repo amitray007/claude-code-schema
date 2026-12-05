@@ -31,6 +31,8 @@ jobs:
           npm run test:coverage
           npm run experiment:benchmark
       - name: Generate and validate the current exact release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: >-
           npm run schema:generate --
           --version latest
