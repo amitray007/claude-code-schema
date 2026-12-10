@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "artifactKind": "cli-surface-catalog",
-  "claudeCodeVersion": "2.1.337",
+  "claudeCodeVersion": "2.1.341",
   "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-  "binarySha256": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282",
+  "binarySha256": "7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa",
   "probePolicy": {
     "allowedOperations": [
       "--version",
@@ -19,7 +19,7 @@
     "maximumCommands": 80,
     "rawHelpRedistributed": false
   },
-  "versionOutput": "2.1.337 (Claude Code)",
+  "versionOutput": "2.1.341 (Claude Code)",
   "commands": [
     {
       "commandPath": [
@@ -33,8 +33,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "a3606b1c0019a144dd1af469a2275f433e8a15eb927a7ab23d1f7ef98330eba7",
-      "helpBytes": 22464,
+      "helpSha256": "fdfe80512f8f22c730456ea50883ea311d0c1f9b6a24a3506bc0f0de02203e00",
+      "helpBytes": 22771,
       "usage": "claude [options] [command] [prompt]",
       "arguments": [
         {
@@ -71,6 +71,16 @@
           ],
           "valueNotation": "<json-or-file>",
           "valueArity": "required",
+          "variadic": false,
+          "negated": false,
+          "repeatable": false
+        },
+        {
+          "names": [
+            "--allow-account-switch"
+          ],
+          "valueNotation": null,
+          "valueArity": "none",
           "variadic": false,
           "negated": false,
           "repeatable": false
@@ -1166,8 +1176,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "a0076c4130360fc40cca4a21084f0801e34ca5f6ebb844a95784dbde955c87bd",
-      "helpBytes": 262,
+      "helpSha256": "cef18b912493e5314d2daa1198970a00f0e429b441c60e1bb05a710e49585bcb",
+      "helpBytes": 269,
       "usage": "claude attach <id|name>",
       "arguments": [
         {
@@ -7288,6 +7298,11 @@
       "exposedByHelpProbe": true
     },
     {
+      "name": "--allow-account-switch",
+      "documentedTopLevel": false,
+      "exposedByHelpProbe": true
+    },
+    {
       "name": "--allow-dangerously-skip-permissions",
       "documentedTopLevel": true,
       "exposedByHelpProbe": true
@@ -7343,11 +7358,6 @@
       "exposedByHelpProbe": true
     },
     {
-      "name": "--available",
-      "documentedTopLevel": false,
-      "exposedByHelpProbe": true
-    },
-    {
       "name": "--ax-screen-reader",
       "documentedTopLevel": true,
       "exposedByHelpProbe": true
@@ -7363,18 +7373,8 @@
       "exposedByHelpProbe": true
     },
     {
-      "name": "--betas",
-      "documentedTopLevel": true,
-      "exposedByHelpProbe": true
-    },
-    {
       "name": "--bg",
       "documentedTopLevel": true,
-      "exposedByHelpProbe": true
-    },
-    {
-      "name": "--brief",
-      "documentedTopLevel": false,
       "exposedByHelpProbe": true
     },
     {
@@ -7478,17 +7478,7 @@
       "exposedByHelpProbe": true
     },
     {
-      "name": "--description",
-      "documentedTopLevel": false,
-      "exposedByHelpProbe": true
-    },
-    {
       "name": "--desktop",
-      "documentedTopLevel": true,
-      "exposedByHelpProbe": true
-    },
-    {
-      "name": "--disable-slash-commands",
       "documentedTopLevel": true,
       "exposedByHelpProbe": true
     },
@@ -7543,11 +7533,6 @@
       "exposedByHelpProbe": true
     },
     {
-      "name": "--exclude-dynamic-system-prompt-sections",
-      "documentedTopLevel": true,
-      "exposedByHelpProbe": true
-    },
-    {
       "name": "--exec",
       "documentedTopLevel": true,
       "exposedByHelpProbe": false
@@ -7598,19 +7583,9 @@
       "exposedByHelpProbe": true
     },
     {
-      "name": "--include-hook-events",
-      "documentedTopLevel": true,
-      "exposedByHelpProbe": true
-    },
-    {
       "name": "--include-partial-messages",
       "documentedTopLevel": true,
       "exposedByHelpProbe": true
-    },
-    {
-      "name": "--init",
-      "documentedTopLevel": true,
-      "exposedByHelpProbe": false
     },
     {
       "name": "--init-only",
@@ -7639,11 +7614,6 @@
     },
     {
       "name": "--judge-model",
-      "documentedTopLevel": false,
-      "exposedByHelpProbe": true
-    },
-    {
-      "name": "--keep-data",
       "documentedTopLevel": false,
       "exposedByHelpProbe": true
     },
@@ -7729,11 +7699,6 @@
     },
     {
       "name": "--no-publish",
-      "documentedTopLevel": false,
-      "exposedByHelpProbe": true
-    },
-    {
-      "name": "--no-scaffold",
       "documentedTopLevel": false,
       "exposedByHelpProbe": true
     },
@@ -8103,5 +8068,5 @@
       "exposedByHelpProbe": true
     }
   ],
-  "unclassifiedStaticCandidateCount": 3804
+  "unclassifiedStaticCandidateCount": 3307
 }
