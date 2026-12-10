@@ -2,34 +2,34 @@
   "schemaVersion": 1,
   "sourcePolicy": "current official documentation, release-tagged first-party examples, integrity-verified platform package, bounded CLI probes, and isolated runtime validation; SchemaStore is not a generation source",
   "artifactKind": "claude-code-surface-manifest",
-  "claudeCodeVersion": "2.1.337",
+  "claudeCodeVersion": "2.1.341",
   "release": {
     "npmPackage": "@anthropic-ai/claude-code",
-    "npmIntegrity": "sha512-JuH7xI6IzMtpOGblBFQMN9kAWw9WHT5HV8qkg2ITNAjV/57NdLyGASQAfm01lNDl5tnRcP1DHnB+m+sVmQ4GCw==",
-    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.337.tgz",
+    "npmIntegrity": "sha512-hriJ3ic2O/lNIIDIinwfpTqazQENt6HDN0cCPbo9Hz2ckrNshp3A6gCoiq8zjFGfzFZvfLVSTJw2NWZBr9TAcQ==",
+    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.341.tgz",
     "platformPackages": {
-      "@anthropic-ai/claude-code-linux-x64": "2.1.337",
-      "@anthropic-ai/claude-code-win32-x64": "2.1.337",
-      "@anthropic-ai/claude-code-darwin-x64": "2.1.337",
-      "@anthropic-ai/claude-code-linux-arm64": "2.1.337",
-      "@anthropic-ai/claude-code-win32-arm64": "2.1.337",
-      "@anthropic-ai/claude-code-darwin-arm64": "2.1.337",
-      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.337",
-      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.337"
+      "@anthropic-ai/claude-code-linux-x64": "2.1.341",
+      "@anthropic-ai/claude-code-win32-x64": "2.1.341",
+      "@anthropic-ai/claude-code-darwin-x64": "2.1.341",
+      "@anthropic-ai/claude-code-linux-arm64": "2.1.341",
+      "@anthropic-ai/claude-code-win32-arm64": "2.1.341",
+      "@anthropic-ai/claude-code-darwin-arm64": "2.1.341",
+      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.341",
+      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.341"
     },
-    "expectedGitTag": "v2.1.337",
+    "expectedGitTag": "v2.1.341",
     "selectedPlatformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "platformNpmIntegrity": "sha512-Wce/AADPVSsX4txVsbtajQ8dHgqUZo5JP6DskT91BUHEMsnzlO4oodZMXpc8skllMfIdj6s3sd6ClGQ6ebnOAg==",
+    "platformNpmIntegrity": "sha512-/RFy7Mpgfj+RNDr8u8FAIYMvC/utAAmJHJ5fvMIi6lkOr7WRV7i+AnbqChSvqWhRfC2kvo7e/nPIKXx1aDB6zQ==",
     "platformIntegrityVerified": true,
-    "binarySha256": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282"
+    "binarySha256": "7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa"
   },
   "sources": [
     {
       "id": "npmRelease",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.337",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.337",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.341",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.341",
       "role": "release identity and platform matrix",
-      "sha256": "c4f38e6799a6adb3bcfa712b457eaa8cc7ea64a80a94211486000ed4fa806683",
+      "sha256": "ceb42d8d959b131b8458407a1a86410d8d7612dbc17d5ddf02ebb0676d0f2f04",
       "bytes": 3501
     },
     {
@@ -37,7 +37,7 @@
       "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "role": "guard that mutable docs are paired with the current release",
-      "sha256": "c4f38e6799a6adb3bcfa712b457eaa8cc7ea64a80a94211486000ed4fa806683",
+      "sha256": "ceb42d8d959b131b8458407a1a86410d8d7612dbc17d5ddf02ebb0676d0f2f04",
       "bytes": 3501
     },
     {
@@ -45,16 +45,16 @@
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "public per-key settings entries: scope, type, default, example",
-      "sha256": "4c0f233296fc8702d62b7018aa94cf15ec6a21ff61182a85c035ebe3b5665006",
-      "bytes": 474742
+      "sha256": "888da67cbc29fa093055656eec66320cb3cc982809dda0d5707609889b33609a",
+      "bytes": 484576
     },
     {
       "id": "envDocs",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "public environment-variable existence and prose",
-      "sha256": "ebb114eca10386fc4ff147c1a0b9e16e55703e91332929c28d47cfc30d6ec7f9",
-      "bytes": 194782
+      "sha256": "b6354cb905ed9f710153aca17975cb3a2b2a58efeeebae5444893517fde8ca6b",
+      "bytes": 196463
     },
     {
       "id": "cliDocs",
@@ -69,33 +69,33 @@
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "public actions, contexts, and default shortcuts",
-      "sha256": "a5ed233af9fa797026db32444c035edaf1bac2df458c70e3915a549d54d248b6",
-      "bytes": 40255
+      "sha256": "02f3d1ae9b2209505a54b3a2994348eb3aa0938aca70933f8cc507c4acfb7e2b",
+      "bytes": 40928
     },
     {
       "id": "docsIndex",
       "requestedUrl": "https://code.claude.com/docs/llms.txt",
       "resolvedUrl": "https://code.claude.com/docs/llms.txt",
       "role": "documentation route discovery",
-      "sha256": "737125f2f89d91be8c6906b348f46f1dac2316f21cd2bc826e08f42f73c9173d",
-      "bytes": 53423
+      "sha256": "5e021faadf752c38246a421c4beaf7fca677e981e862740119dd01f204f34eb7",
+      "bytes": 54097
     },
     {
       "id": "platformPackageMetadata",
-      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.337",
-      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.337",
+      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.341",
+      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.341",
       "role": "exact platform tarball identity and integrity",
-      "sha256": "973d2e152142b03ce86268f6931c15c712679ad559dd750ac1da59aca6c69e71",
+      "sha256": "43aa3efc82614473ffabd07e7abbea0c9fd970b6fa7310f138fafad95bc4971d",
       "bytes": 2531
     },
     {
       "id": "platformTarball",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.337.tgz",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.337.tgz",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.341.tgz",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.341.tgz",
       "role": "integrity-verified package used for static inspection and safe probing",
-      "sha256": "707ad7e061a871d06bb8bc6ef2d0b8ea9b75402b106bfc31fae0b3e0806740e9",
-      "bytes": 196161336,
-      "npmIntegrity": "sha512-Wce/AADPVSsX4txVsbtajQ8dHgqUZo5JP6DskT91BUHEMsnzlO4oodZMXpc8skllMfIdj6s3sd6ClGQ6ebnOAg==",
+      "sha256": "e2fe8660f0e4724317fb08cfd66c90de8c6fd1b1885710ec43e11b308b210365",
+      "bytes": 152620353,
+      "npmIntegrity": "sha512-/RFy7Mpgfj+RNDr8u8FAIYMvC/utAAmJHJ5fvMIi6lkOr7WRV7i+AnbqChSvqWhRfC2kvo7e/nPIKXx1aDB6zQ==",
       "integrityVerified": true
     },
     {
@@ -103,8 +103,8 @@
       "role": "extracted executable used only for static strings and bounded help/version probes",
       "extractedFrom": "platformTarball",
       "pathInPackage": "package/claude",
-      "sha256": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282",
-      "bytes": 428306920,
+      "sha256": "7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa",
+      "bytes": 300528488,
       "executedOperations": [
         "--version",
         "--help",
@@ -113,51 +113,51 @@
     },
     {
       "id": "matchingTagChangelog",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/CHANGELOG.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/CHANGELOG.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/CHANGELOG.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/CHANGELOG.md",
       "role": "release-scoped change hints",
-      "sha256": "b53dd33432cc36ffd84b568a1af9599dd989cc485c507c255121b369b02396c4",
-      "bytes": 1559665
+      "sha256": "533b0e861146cb0461236bd6290b42cd39b2c6a24e516ddc344c380aefe1dcf7",
+      "bytes": 1597728
     },
     {
       "id": "githubReleaseNotes",
-      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.337",
-      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.337",
+      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.341",
+      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.341",
       "role": "matching GitHub release metadata and notes",
-      "sha256": "640b9eab2f6c763d9fe688f1a753c756c29887102f4cbb7c5ecd0327c614bd38",
-      "bytes": 36590
+      "sha256": "ab82f7d6a8f12935175cbaa5efb8f8b61219a36705156af551773848644916cb",
+      "bytes": 31820
     },
     {
       "id": "settingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "per-key settings entries: scope, type, default, and official example",
-      "sha256": "4c0f233296fc8702d62b7018aa94cf15ec6a21ff61182a85c035ebe3b5665006",
-      "bytes": 474742
+      "sha256": "888da67cbc29fa093055656eec66320cb3cc982809dda0d5707609889b33609a",
+      "bytes": 484576
     },
     {
       "id": "envDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "primary configurable environment-variable reference and cross-references",
-      "sha256": "ebb114eca10386fc4ff147c1a0b9e16e55703e91332929c28d47cfc30d6ec7f9",
-      "bytes": 194782
+      "sha256": "b6354cb905ed9f710153aca17975cb3a2b2a58efeeebae5444893517fde8ca6b",
+      "bytes": 196463
     },
     {
       "id": "keybindingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "contexts, actions, version bounds, keystroke syntax, unbinding, validation behavior",
-      "sha256": "a5ed233af9fa797026db32444c035edaf1bac2df458c70e3915a549d54d248b6",
-      "bytes": 40255
+      "sha256": "02f3d1ae9b2209505a54b3a2994348eb3aa0938aca70933f8cc507c4acfb7e2b",
+      "bytes": 40928
     },
     {
       "id": "pluginReferenceDocs",
       "requestedUrl": "https://code.claude.com/docs/en/plugins-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/plugins/manifest-reference.md",
       "role": "plugin configuration and plugin settings",
-      "sha256": "7b23d4eec809e10dc23a7c57eab48982a539a48fa5fd5b4fa8d83480cebf52df",
-      "bytes": 43839
+      "sha256": "e92215368409de675db0d77465d560670b2aac462d6534be2220aacbea65dec8",
+      "bytes": 44270
     },
     {
       "id": "statuslineDocs",
@@ -172,93 +172,93 @@
       "requestedUrl": "https://code.claude.com/docs/en/desktop.md",
       "resolvedUrl": "https://code.claude.com/docs/en/desktop.md",
       "role": "Desktop-only managed settings",
-      "sha256": "651bcee979992420033cc43e4d04ccde34c0feafd65323138c90fb64ed5be740",
-      "bytes": 276303
+      "sha256": "768dd0d6f3ae9488c406771afcc4a2f09c0ed1736c77df1129ec556313f85dcd",
+      "bytes": 276540
     },
     {
       "id": "hooksDocs",
       "requestedUrl": "https://code.claude.com/docs/en/hooks.md",
       "resolvedUrl": "https://code.claude.com/docs/en/hooks.md",
       "role": "hook configuration structure",
-      "sha256": "d06f1bbe0e142dd42488018f77fbcc423bce5643b81a454191edf095839b46f5",
-      "bytes": 299973
+      "sha256": "f9a03d5c8704ff3ed21dff2170ded3518ae59901fcfcfd306ae43dc4a1b6fac8",
+      "bytes": 305045
     },
     {
       "id": "monitoringDocs",
       "requestedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "resolvedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "role": "standard OpenTelemetry environment configuration",
-      "sha256": "1e6a132d35f34e75e508dea74c73c2e59aed0653717a69500c986314ff299383",
-      "bytes": 186742
+      "sha256": "ed2cfbea1827e0125090011ecb1b9029193cb0ac462b4db3bd44c27bf3cd8a19",
+      "bytes": 189090
     },
     {
       "id": "autoModeConfigDocs",
       "requestedUrl": "https://code.claude.com/docs/en/auto-mode-config.md",
       "resolvedUrl": "https://code.claude.com/docs/en/auto-mode-config.md",
       "role": "autoMode nested rule structure",
-      "sha256": "d02a6413c8e4d74eda49ea148c20fdfda7ef6557c3cae351fb7d304cad5ddcd8",
-      "bytes": 34652
+      "sha256": "8267dd820f2614775ed50944452d8a3044939750cc97962ccbfe3e7f9417cf7b",
+      "bytes": 34863
     },
     {
       "id": "voiceDictationDocs",
       "requestedUrl": "https://code.claude.com/docs/en/voice-dictation.md",
       "resolvedUrl": "https://code.claude.com/docs/en/voice-dictation.md",
       "role": "voice nested settings",
-      "sha256": "18917d41ce86e642f381fc133e3e6459e68367ff722e7c24555cf41f7f463141",
-      "bytes": 22431
+      "sha256": "064781744719c20086369890d6a047f3906a9e3bdbec01f6573f817a0438f3c9",
+      "bytes": 22539
     },
     {
       "id": "sandboxingDocs",
       "requestedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "resolvedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "role": "sandbox behavior and nested configuration",
-      "sha256": "8bd0c90ab670fe3acd6d0e89187fbbcde679a3695f3d562c1f8638437b23e434",
-      "bytes": 111654
+      "sha256": "dfbcee8911a33f4e1dcfd316d439ee2d43597f6313f7af0f05612541c73548e7",
+      "bytes": 124148
     },
     {
       "id": "managedMcpDocs",
       "requestedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "resolvedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "role": "managed MCP policy structures",
-      "sha256": "805cb4ad44fbfc00bc2038b4c4c73c8421e782fa9d82d180e60ec5fd5a3c4a53",
-      "bytes": 48664
+      "sha256": "09ea029b2a4dfb11860d0b18800f6a4762721a47d9c2f1e248e175c64ea0d356",
+      "bytes": 48818
     },
     {
       "id": "serverManagedSettingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "role": "server-managed settings delivery and scope",
-      "sha256": "64166fd24fb7d8073471ce389181bf4b89d0534c5a6354af1933c990c00578a9",
-      "bytes": 58964
+      "sha256": "e5462291c3c75e88420e347502cdee7fe58928a868026f254f04cb475033bb26",
+      "bytes": 59449
     },
     {
       "id": "officialSettingsExamplesReadme",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/README.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/README.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/README.md",
       "role": "tag-pinned official settings examples",
       "sha256": "07ce243f3fb58b45b4505bd813624ac041a3d101c4de2777379aadce27b106d2",
       "bytes": 2468
     },
     {
       "id": "officialStrictSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/settings-strict.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/settings-strict.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/settings-strict.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/settings-strict.json",
       "role": "tag-pinned strict settings example",
       "sha256": "24434853701e419d030668ca1f045f115cb66cca6edc3748dc90c0d3fa558843",
       "bytes": 608
     },
     {
       "id": "officialSandboxSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/settings-bash-sandbox.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/settings/settings-bash-sandbox.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/settings-bash-sandbox.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/settings/settings-bash-sandbox.json",
       "role": "tag-pinned sandbox settings example",
       "sha256": "d3b8f709f9b783b38fac3c10f4c15fa28a8eedb44cd644f1140a788115de5d15",
       "bytes": 442
     },
     {
       "id": "officialManagedSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/mdm/managed-settings.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.337/examples/mdm/managed-settings.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/mdm/managed-settings.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.341/examples/mdm/managed-settings.json",
       "role": "tag-pinned managed settings example",
       "sha256": "61592cdc3d8983265ea33becbb59162c75b5cd9e26af7204b09b02c1488b6ad6",
       "bytes": 73
@@ -275,86 +275,86 @@
   "artifacts": {
     "settings.schema.json": {
       "artifactKind": "settings-json-schema",
-      "sha256": "ac8cf6b41ca79d7a45f35db97d8ddc1210b9c5de665415be1ec94744c108f264"
+      "sha256": "dd71fa66cfd1d4533e18837813f8bd44cc8f29369ab35fc0bc93ba80c72801dd"
     },
     "global-config.schema.json": {
       "artifactKind": "global-config-json-schema",
-      "sha256": "18192071cc388460da734e914fd79789959568d65e93caf5e546230b2817adaa"
+      "sha256": "42baa9a0237a6cbadeaed2ef25199b98df765089d0e1cf129f42a0993779e4c3"
     },
     "desktop-managed-settings.schema.json": {
       "artifactKind": "desktop-managed-settings-json-schema",
-      "sha256": "74af3e13c15ccc224e4a7ec2ad29eb5ad51edd44ad908f014ef830308b6f042c"
+      "sha256": "292b685f2dc28c4442a902c6556c8eef0b75bfca6d9fd28724c8402d5e8d9157"
     },
     "environment.schema.json": {
       "artifactKind": "environment-object-json-schema",
-      "sha256": "b739004f52ed116b8a3eaf945c5e9614e901fb9193f35c0caf3fbb06e229e51c"
+      "sha256": "13e7bd6eac5ee3ff7cd2b1ff79a2feb45f2fbb6a9d41671e74c71eb6dd8efd4a"
     },
     "keybindings.schema.json": {
       "artifactKind": "keybindings-json-schema",
-      "sha256": "39cf595ca1aecfc382d2e90f1c0df5dd68da80966e444be27c8bfdf54f705f54"
+      "sha256": "95a5f3a8fad0f7762377f24693567d5550dcc94ced50c7bae39243136df0ca11"
     },
     "keybindings.compat.schema.json": {
       "artifactKind": "keybindings-runtime-compat-json-schema",
-      "sha256": "34e5037f5c0c7b70e18b4e91b5600c35f1b7f40ccebd1e04fdb2147864746618"
+      "sha256": "e8ba3cde1accd8e053e9994feaada8478eb087710d0da67a3590f93fcb9bea4b"
     },
     "settings.catalog.json": {
       "artifactKind": "settings-surface-catalog",
-      "sha256": "6af2ee6e4a341cc2402406d1b70fbfa3e3ae17d57d32cbbae36de2b1be8b150a"
+      "sha256": "aa04b65c4a4e9d3f2b192cd346fc9267dd1d38bcd55d026bbd9439efa5b348d7"
     },
     "environment.catalog.json": {
       "artifactKind": "environment-surface-catalog",
-      "sha256": "3199901eb433cd0e8b84574c76d2dcabe133bbb5a23956347c5f419879a29e29"
+      "sha256": "3e689bc17d16f6d52a5f6cfcda683f8f349562de4f4ceccb4e94e173b89c2282"
     },
     "cli.catalog.json": {
       "artifactKind": "cli-surface-catalog",
-      "sha256": "ed1ee6f91c35a15ee16ceb4774d7acdb59976d357de63804cc6aed35e1e35855"
+      "sha256": "eb32622780fe5b149d893fafc672e7cdc844da66e8873742a4052c82846ad70c"
     },
     "keybindings.catalog.json": {
       "artifactKind": "keybindings-surface-catalog",
-      "sha256": "d3e38fb98f9ecffb63148ed8f3f88450978e121c3b54462f35c884c23af7790d"
+      "sha256": "6c1b314fc0996127c517e5ae865f43c0119ac3019b066757fb42f9f470daa821"
     },
     "review.catalog.json": {
       "artifactKind": "release-review-catalog",
-      "sha256": "1b74b1937668b5794d086e134d63d9c8290a9aaf4154c42f33f4fe427b6774ff"
+      "sha256": "5e20f68345bddfbe03e20b56b11b086722b4c722615462b4b116ade394cc8e7e"
     },
     "claude-code.schema.json": {
       "artifactKind": "combined-configuration-envelope-json-schema",
-      "sha256": "344de786ab920d9db038f90c393d6142eefda18c13e84f00509fe9490cc8868f"
+      "sha256": "b5ee14364c7d70675d3edd369e98062a5493501a3d9747c203698ff133431d7d"
     },
     "catalog.json": {
       "artifactKind": "claude-code-release-catalog",
-      "sha256": "c469c853b02cc42e63b6fb304594a4eb6d98ec5551e88525e7d94ef23dd7077e"
+      "sha256": "78beaeed1ea17fc4996b3de1254f664fd1092e1a816cef8c506e8f6afee0d22c"
     }
   },
   "counts": {
-    "documentedSettingsRows": 252,
-    "settingsSchemaProperties": 191,
+    "documentedSettingsRows": 255,
+    "settingsSchemaProperties": 193,
     "untypedSettingsProperties": 0,
-    "documentedEnvironmentVariables": 427,
+    "documentedEnvironmentVariables": 431,
     "documentedTopLevelFlags": 82,
-    "documentedKeybindingActions": 147,
-    "documentedKeybindingContexts": 27,
-    "keybindingSchemaActions": 139,
+    "documentedKeybindingActions": 148,
+    "documentedKeybindingContexts": 28,
+    "keybindingSchemaActions": 140,
     "probedCommands": 58,
-    "probedOptionsAcrossCommands": 249,
+    "probedOptionsAcrossCommands": 250,
     "probedArgumentsAcrossCommands": 39,
-    "uniqueProbedOptionNames": 154,
-    "staticEnvironmentCandidates": 1100,
-    "staticCliOptionStringCandidates": 3974,
-    "retainedStaticCliOptionCandidates": 170,
-    "binaryCorroboratedDocumentedSettings": 186,
-    "binaryCorroboratedDocumentedKeybindingActions": 138,
-    "changelogBullets": 120,
-    "changelogEntriesNeedingReview": 120,
-    "typedSettingsProperties": 191,
-    "settingsFacts": 265,
-    "runtimeSettingsDiagnostics": 108,
-    "environmentSchemaProperties": 454,
+    "uniqueProbedOptionNames": 155,
+    "staticEnvironmentCandidates": 271,
+    "staticCliOptionStringCandidates": 3468,
+    "retainedStaticCliOptionCandidates": 161,
+    "binaryCorroboratedDocumentedSettings": 124,
+    "binaryCorroboratedDocumentedKeybindingActions": 7,
+    "changelogBullets": 90,
+    "changelogEntriesNeedingReview": 90,
+    "typedSettingsProperties": 193,
+    "settingsFacts": 268,
+    "runtimeSettingsDiagnostics": 109,
+    "environmentSchemaProperties": 458,
     "globalConfigProperties": 10,
     "desktopManagedProperties": 2,
     "legacyCandidatesAccounted": 7,
     "retiredKeybindingActions": 0,
-    "runtimeKeybindingActionCandidates": 836,
+    "runtimeKeybindingActionCandidates": 37,
     "publishedArtifacts": 15,
     "digestedArtifacts": 13,
     "publishedSchemas": 7,
@@ -407,1290 +407,528 @@
       "-id"
     ],
     "rootHelpOptionsMissingFromDocumentedTopLevelTable": [
+      "--allow-account-switch",
       "--brief",
       "--file",
       "--help",
       "-h"
     ],
     "binaryOnlyEnvironmentCandidates": [
-      "ANTHROPIC_API_HOST",
-      "ANTHROPIC_ASSETS_HOST",
       "ANTHROPIC_CONFIG_DIR",
       "ANTHROPIC_DEFAULT_",
-      "ANTHROPIC_DEFAULT_FABLE_MODEL_SUPPORTED_CAPABILITIES4",
-      "ANTHROPIC_DEFAULT_HAIKU_MODEL_SUPPORTED_CAPABILITIES3",
-      "ANTHROPIC_ENVIRONMENT_ID",
+      "ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIESVERTEX_REGION_CLAUDE_4_7_OPUSVERTEX_REGION_CLAUDE_5_OPUS",
       "ANTHROPIC_ENVIRONMENT_KEY",
       "ANTHROPIC_FOUNDRY_",
       "ANTHROPIC_IDENTITY_TOKEN",
       "ANTHROPIC_IDENTITY_TOKEN_FILE",
       "ANTHROPIC_LOG",
-      "ANTHROPIC_SCOPE",
       "ANTHROPIC_SECRET_PLACEHOLDER_",
-      "ANTHROPIC_SERVICE_ACCOUNT_ID",
-      "ANTHROPIC_SESSION_ID",
-      "ANTHROPIC_TELEMETRY_GROUP",
-      "ANTHROPIC_TIER_NAMES",
       "ANTHROPIC_UNIX_SOCKET",
-      "ANTHROPIC_WEBHOOK_SIGNING_KEY",
-      "ANTHROPIC_WORK_ID",
-      "ANTHROPIC_WORK_SECRET",
-      "CLAUDE_CODE_ACCOUNT_TAGGED_ID",
-      "CLAUDE_CODE_ACCOUNT_UUID",
-      "CLAUDE_CODE_ACTION",
-      "CLAUDE_CODE_ACT_DONT_REDERIVE",
-      "CLAUDE_CODE_ADDITIONAL_PROTECTION",
-      "CLAUDE_CODE_AGENT",
-      "CLAUDE_CODE_AGENTS_MD_ROWS_EVERY_PROCESS",
-      "CLAUDE_CODE_AGENT_PROGRESS_SUMMARIES",
-      "CLAUDE_CODE_AGENT_PROXY_GH_SHIM",
-      "CLAUDE_CODE_AGENT_PROXY_GIT_CONFIG",
-      "CLAUDE_CODE_AGENT_PROXY_GIT_HOSTS",
-      "CLAUDE_CODE_AGENT_RULE_DISABLED",
-      "CLAUDE_CODE_AGENT_VIEW_RELAUNCH",
+      "ANTHROPIC_UNIX_SOCKETANTHROPIC_AUTH_TOKEN",
+      "ANTHROPIC_WORK_IDANTHROPIC_WORK_SECRET",
       "CLAUDE_CODE_ALLOW_OTHER_MODELS",
-      "CLAUDE_CODE_ALTGR_AS_TEXT",
-      "CLAUDE_CODE_AMBER_ASTROLABE",
-      "CLAUDE_CODE_API_BASE_URL",
       "CLAUDE_CODE_API_KEY_FILE_DESCRIPTOR",
-      "CLAUDE_CODE_APPEND_PROMPT_HEAD",
-      "CLAUDE_CODE_ARG_KEY_SHAPE",
+      "CLAUDE_CODE_ARGS_FROM_ENV",
       "CLAUDE_CODE_ARTIFACT",
-      "CLAUDE_CODE_ARTIFACTS_API_BASE_URL",
-      "CLAUDE_CODE_ARTIFACTS_API_TOKEN",
-      "CLAUDE_CODE_ARTIFACT_ASK_FIRST",
-      "CLAUDE_CODE_ARTIFACT_ASSETS",
-      "CLAUDE_CODE_ARTIFACT_ASSET_BASE_URL",
-      "CLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK",
-      "CLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK_FIXED",
-      "CLAUDE_CODE_ARTIFACT_COMMENT_RESPONDER",
-      "CLAUDE_CODE_ARTIFACT_DB",
-      "CLAUDE_CODE_ARTIFACT_DB_STR_REPLACE",
-      "CLAUDE_CODE_ARTIFACT_DELETE",
-      "CLAUDE_CODE_ARTIFACT_FD",
-      "CLAUDE_CODE_ARTIFACT_FRESH_READ",
-      "CLAUDE_CODE_ARTIFACT_HOT",
-      "CLAUDE_CODE_ARTIFACT_INHERITED_TYPE_GRANT",
-      "CLAUDE_CODE_ARTIFACT_LIVE_BASE_URL",
-      "CLAUDE_CODE_ARTIFACT_LIVE_WATCH",
-      "CLAUDE_CODE_ARTIFACT_MCP",
       "CLAUDE_CODE_ARTIFACT_MULTI_FILE",
-      "CLAUDE_CODE_ARTIFACT_OPENING_PREFETCH",
-      "CLAUDE_CODE_ARTIFACT_OPEN_ACTION",
-      "CLAUDE_CODE_ARTIFACT_PATH_PIN",
-      "CLAUDE_CODE_ARTIFACT_PIN",
-      "CLAUDE_CODE_ARTIFACT_PRESENCE",
-      "CLAUDE_CODE_ARTIFACT_QUICKSTART",
-      "CLAUDE_CODE_ARTIFACT_REPL",
-      "CLAUDE_CODE_ARTIFACT_SHARE",
-      "CLAUDE_CODE_ARTIFACT_SHARE_PROBE_REUSE_MS",
-      "CLAUDE_CODE_ARTIFACT_START_KIT",
-      "CLAUDE_CODE_ARTIFACT_SYNC_BASE_URL",
-      "CLAUDE_CODE_ARTIFACT_TOOLSET",
       "CLAUDE_CODE_ARTIFACT_TYPES",
       "CLAUDE_CODE_ARTIFACT_TYPE_CATALOG",
-      "CLAUDE_CODE_ARTIFACT_TYPE_CLOUD_CREATE",
-      "CLAUDE_CODE_ARTIFACT_VERIFY",
-      "CLAUDE_CODE_ARTIFACT_VERSIONS",
-      "CLAUDE_CODE_ARTIFACT_VIEWER_BASE_URL",
-      "CLAUDE_CODE_ASKED_BY_CODE_TAB",
-      "CLAUDE_CODE_ATTACHMENTS_BY_PATH",
-      "CLAUDE_CODE_ATTACHMENTS_IN_USER_DATA",
-      "CLAUDE_CODE_ATTRIBUTION_ANNOUNCEMENT",
-      "CLAUDE_CODE_ATTRIBUTION_STATUS_TIMEOUT_MS",
-      "CLAUDE_CODE_AUTH_FAIL_EXIT_MS",
-      "CLAUDE_CODE_AUTOUPDATER_DISABLED_BY_HOST",
-      "CLAUDE_CODE_AUTO_BACKGROUND_TIMEOUT_MS",
-      "CLAUDE_CODE_AUTO_MODE_ARTIFACT_CONSENT_RULE",
-      "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_OVERLAP",
-      "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_TOOL_CALLS",
-      "CLAUDE_CODE_AUTO_MODE_CLASSIFY_ASK_USER_QUESTION",
-      "CLAUDE_CODE_AUTO_MODE_CLASSIFY_EDITS",
-      "CLAUDE_CODE_AUTO_MODE_COMPACT_THREAD_RULE",
-      "CLAUDE_CODE_AUTO_MODE_EDIT_REMOVAL",
-      "CLAUDE_CODE_AUTO_MODE_EDIT_REMOVAL_CAP",
-      "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_REPLY_TURN",
-      "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_TURN",
-      "CLAUDE_CODE_AUTO_MODE_EXTERNAL_PERMISSIONS",
-      "CLAUDE_CODE_AUTO_MODE_FULL_CONTEXT",
-      "CLAUDE_CODE_AUTO_MODE_GIT_STATUS",
-      "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_LIMIT",
-      "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_TOOL_CALL",
-      "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_UPLOADS",
-      "CLAUDE_CODE_AUTO_MODE_HEARTH_MEMBER_RELAY_ROWS",
-      "CLAUDE_CODE_AUTO_MODE_OUTCOME_CODES",
-      "CLAUDE_CODE_AUTO_MODE_PRIOR_ASSISTANT_CONTEXT",
-      "CLAUDE_CODE_AUTO_MODE_REMOTE_BROWSER",
-      "CLAUDE_CODE_AUTO_MODE_REPO_VISIBILITY",
-      "CLAUDE_CODE_AUTO_MODE_SEGMENTED_TRANSCRIPT",
-      "CLAUDE_CODE_AUTO_MODE_TEMPERATURE",
-      "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_HELD",
-      "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_OWN_WORK",
       "CLAUDE_CODE_AUTO_MODE_TIER",
       "CLAUDE_CODE_AWAIT_FIRST_MESSAGE",
-      "CLAUDE_CODE_BASALT_COVE",
-      "CLAUDE_CODE_BASE_REF",
-      "CLAUDE_CODE_BASE_REFS",
-      "CLAUDE_CODE_BASH_OUTPUT_AUDIENCE_NOTE",
-      "CLAUDE_CODE_BASH_SANDBOX_SHOW_INDICATOR",
-      "CLAUDE_CODE_BENCH_LIVE_COUNTS",
-      "CLAUDE_CODE_BG_CLASSIFIER_MODEL",
-      "CLAUDE_CODE_BISON_CAIRN",
-      "CLAUDE_CODE_BLOCKING_LIMIT_OVERRIDE",
-      "CLAUDE_CODE_BREEZY_HORIZON",
-      "CLAUDE_CODE_BRIDGE_CHILD_ARTIFACT",
-      "CLAUDE_CODE_BRIDGE_CHILD_AUTO_DEFAULT",
-      "CLAUDE_CODE_BRIDGE_CHILD_CLI_ENTRYPOINT",
-      "CLAUDE_CODE_BRIDGE_CHILD_HELD_TO_AUTO",
-      "CLAUDE_CODE_BRIDGE_CHILD_MACHINE_SETTINGS",
-      "CLAUDE_CODE_BRIDGE_CHILD_PROJECTS_ENTRYPOINT",
-      "CLAUDE_CODE_BRIDGE_CHILD_START_DIR",
-      "CLAUDE_CODE_BRIDGE_MCP_CARRIER",
-      "CLAUDE_CODE_BRIDGE_OWNER_ACCOUNT_UUID",
-      "CLAUDE_CODE_BRIDGE_OWNER_ORG_UUID",
-      "CLAUDE_CODE_BRIDGE_PROMPT_SHA256",
-      "CLAUDE_CODE_BRIDGE_SETTINGS_BINDING",
-      "CLAUDE_CODE_BRIDGE_SOURCE_DIR",
-      "CLAUDE_CODE_BRIEF",
-      "CLAUDE_CODE_BRIEF_UPLOAD",
-      "CLAUDE_CODE_BUBBLEWRAP",
-      "CLAUDE_CODE_BYOC_ENABLE_DATADOG",
-      "CLAUDE_CODE_CALM_MOCHI",
-      "CLAUDE_CODE_CCR_AFFINITY_KEY",
-      "CLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCH",
-      "CLAUDE_CODE_CCR_EARLY_PLUGINS_SYNC",
-      "CLAUDE_CODE_CCR_EARLY_REMOTE_CONNECT",
-      "CLAUDE_CODE_CCR_EARLY_SKILLS_SYNC",
-      "CLAUDE_CODE_CCR_EARLY_SYNC_AFTER_SETTINGS_REFUSAL",
-      "CLAUDE_CODE_CCR_EVENT_FLUSH_POLICY",
       "CLAUDE_CODE_CCR_FOLD_FIRST_TURN_RESCAN",
-      "CLAUDE_CODE_CCR_LONG_POLL",
+      "CLAUDE_CODE_CCR_FOLD_FIRST_TURN_RESCANMONO_PATHC",
       "CLAUDE_CODE_CCR_ONE_PLUGIN_LOAD_PER_RELOAD",
-      "CLAUDE_CODE_CCR_OWN_CONNECTION_POOL",
       "CLAUDE_CODE_CCR_REQUESTS_BY_FETCH",
-      "CLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONS",
       "CLAUDE_CODE_CCR_SKIP_HYDRATE_ON_CURRENT_TIP",
       "CLAUDE_CODE_CCR_SLOW_SKILLS_WATCH",
-      "CLAUDE_CODE_CCR_SURFACE",
-      "CLAUDE_CODE_CCR_WORKER_SOCKET",
-      "CLAUDE_CODE_CFC_REFUSED",
       "CLAUDE_CODE_CHILD_ENV_",
-      "CLAUDE_CODE_CHILD_NOTES_DIR",
-      "CLAUDE_CODE_CHROME_LATE_MCP_SERVER",
-      "CLAUDE_CODE_CHROME_MCP_ORG_DENIED",
-      "CLAUDE_CODE_CHROME_SIDE_PANEL",
-      "CLAUDE_CODE_CLASSIFIER_SUMMARY",
       "CLAUDE_CODE_CLIENT_",
       "CLAUDE_CODE_CLIENT_DATA_URL",
-      "CLAUDE_CODE_CLOUD_SESSION_ID",
-      "CLAUDE_CODE_COLD_COMPACT",
-      "CLAUDE_CODE_COLD_COMPACT2",
-      "CLAUDE_CODE_COMPILED_ACORN",
       "CLAUDE_CODE_CONFIG_PROBE",
-      "CLAUDE_CODE_CONFIG_WATCH_EVENTS",
-      "CLAUDE_CODE_CONTAINER_ID",
-      "CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS",
-      "CLAUDE_CODE_COORDINATOR_FORCE_WORKER_INHERIT_MODEL",
-      "CLAUDE_CODE_COORDINATOR_MODE",
-      "CLAUDE_CODE_COORDINATOR_PROPAGATE_NESTED_MEMORY",
-      "CLAUDE_CODE_COORDINATOR_SKILL_GUIDANCE",
       "CLAUDE_CODE_COUNT_GARBAGE_COLLECTIONS",
-      "CLAUDE_CODE_COWORK_FRAME_ARTIFACTS",
-      "CLAUDE_CODE_COWORK_GUEST_WRITES_CONFIG",
-      "CLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDS",
-      "CLAUDE_CODE_COWORK_PLUGIN_SKILL",
-      "CLAUDE_CODE_COWORK_SAVE_CARDS",
-      "CLAUDE_CODE_COWORK_SHELL_CHECK",
-      "CLAUDE_CODE_COZY_TEAPOT",
-      "CLAUDE_CODE_CRYPTIC_HORIZON",
-      "CLAUDE_CODE_CURRIED_TRINKET",
       "CLAUDE_CODE_CUSTOM_OAUTH_URL",
-      "CLAUDE_CODE_DAEMON_COLD_START",
-      "CLAUDE_CODE_DAPPER_CUPCAKE",
-      "CLAUDE_CODE_DATADOG_FLUSH_INTERVAL_MS",
-      "CLAUDE_CODE_DD_ERROR_TRACKING_FLUSH_INTERVAL_MS",
-      "CLAUDE_CODE_DEBUG_REPAINTS",
-      "CLAUDE_CODE_DEEP_TWILIGHT",
       "CLAUDE_CODE_DESIGN_OAUTH_CLIENT_ID",
-      "CLAUDE_CODE_DESKTOP_APP_VERSION",
-      "CLAUDE_CODE_DESKTOP_CONNECTOR_NAMES",
-      "CLAUDE_CODE_DESKTOP_MESSAGE_CARD",
-      "CLAUDE_CODE_DESKTOP_MODE_FROM_RECORD",
-      "CLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMES",
-      "CLAUDE_CODE_DESKTOP_RESULT_FIRST",
-      "CLAUDE_CODE_DESKTOP_SKILLS_PLUGIN_DIR",
-      "CLAUDE_CODE_DESKTOP_SKILL_SWITCHES",
-      "CLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAIT",
-      "CLAUDE_CODE_DEV_RAW_CHANGELOG_URL",
       "CLAUDE_CODE_DIAGNOSTICS_FILE",
       "CLAUDE_CODE_DIFF_COPY_ROOT",
-      "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG",
-      "CLAUDE_CODE_DISABLE_ADMIN_ENV_UNION",
-      "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES",
-      "CLAUDE_CODE_DISABLE_ATTRIBUTION_BASELINE_REUSE",
-      "CLAUDE_CODE_DISABLE_ATTRIBUTION_CROSS_REPO",
-      "CLAUDE_CODE_DISABLE_AWAITING_USER_IDLE",
-      "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS0",
-      "CLAUDE_CODE_DISABLE_BOOT_IDLE_REPORT",
-      "CLAUDE_CODE_DISABLE_CLAUDE_API_SKILL",
-      "CLAUDE_CODE_DISABLE_CLAUDE_CODE_SKILL",
-      "CLAUDE_CODE_DISABLE_DESKTOP_SHIP",
-      "CLAUDE_CODE_DISABLE_DIR_",
-      "CLAUDE_CODE_DISABLE_EARLY_KEY_GUARD",
-      "CLAUDE_CODE_DISABLE_EMPTY_CLASSIC_DISPATCH_SKIP",
-      "CLAUDE_CODE_DISABLE_EXPLORE_INHERIT_CAP",
-      "CLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPT",
-      "CLAUDE_CODE_DISABLE_HELD_MESSAGE_RECOGNITION",
-      "CLAUDE_CODE_DISABLE_HOME_SETTINGS_SEED",
-      "CLAUDE_CODE_DISABLE_HOOK_FORWARDING",
       "CLAUDE_CODE_DISABLE_HTTPS_AGENT_KEEPING",
-      "CLAUDE_CODE_DISABLE_IN_PLACE_DELTAS",
-      "CLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READS",
-      "CLAUDE_CODE_DISABLE_LAUNCHER_SIGN_IN",
-      "CLAUDE_CODE_DISABLE_LAUNCH_COMPOSER",
-      "CLAUDE_CODE_DISABLE_LAYOUT_CHECK",
-      "CLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUT",
-      "CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP",
-      "CLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNT",
-      "CLAUDE_CODE_DISABLE_MCP_TASKS",
-      "CLAUDE_CODE_DISABLE_MEMORY_BULK_INFLATE",
-      "CLAUDE_CODE_DISABLE_MEMORY_MASS_DELETE_HOLD",
-      "CLAUDE_CODE_DISABLE_MEMORY_PERIODIC_RESYNC",
-      "CLAUDE_CODE_DISABLE_MEMORY_RO_UNSAVED_NOTICE",
-      "CLAUDE_CODE_DISABLE_MEMORY_STREAM_LIST",
-      "CLAUDE_CODE_DISABLE_NESTED_CHAIN_IDLE",
       "CLAUDE_CODE_DISABLE_NESTED_SESSION_ID",
-      "CLAUDE_CODE_DISABLE_NESTED_USER_REPAIR",
-      "CLAUDE_CODE_DISABLE_ORG_MEMORY",
-      "CLAUDE_CODE_DISABLE_OTEL_EVENT_SKIP",
-      "CLAUDE_CODE_DISABLE_PLUGIN_FORWARDING",
-      "CLAUDE_CODE_DISABLE_POOLED_CONNECTION_IDLE_LIMIT",
-      "CLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECK",
-      "CLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARD",
-      "CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP",
-      "CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP",
-      "CLAUDE_CODE_DISABLE_PROACTIVITY",
-      "CLAUDE_CODE_DISABLE_QUIET_BACKGROUND_WAIT",
-      "CLAUDE_CODE_DISABLE_REDIRECT_CHECK",
-      "CLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECK",
-      "CLAUDE_CODE_DISABLE_REFUSAL_RETRY",
-      "CLAUDE_CODE_DISABLE_RESPONSE_COMPARISON",
-      "CLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIP",
       "CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP",
-      "CLAUDE_CODE_DISABLE_STARTUP_WORK_GATE",
-      "CLAUDE_CODE_DISABLE_STOP_OF_HELD_MESSAGES",
-      "CLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECK",
-      "CLAUDE_CODE_DISABLE_SUBAGENT_HANDBACK",
-      "CLAUDE_CODE_DISABLE_SUBAGENT_NAMES",
-      "CLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEAD",
-      "CLAUDE_CODE_DISABLE_TURN_HANDOFF",
-      "CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR",
-      "CLAUDE_CODE_DISABLE_VITALS_EMITTER",
-      "CLAUDE_CODE_DISABLE_WORKING_SYNC",
-      "CLAUDE_CODE_DISABLE_WORKING_SYNC_WATCH",
-      "CLAUDE_CODE_DISPATCH_V2D",
-      "CLAUDE_CODE_DISPATCH_V2S",
-      "CLAUDE_CODE_DONT_INHERIT_ENV",
-      "CLAUDE_CODE_DOWNLOAD_DEADLINE_MS_FOR_TESTING",
-      "CLAUDE_CODE_EAGER_FLUSH",
-      "CLAUDE_CODE_EDITOR_CODELIVERY",
-      "CLAUDE_CODE_ELEGANT_MEADOW",
-      "CLAUDE_CODE_ELEGANT_MIST",
+      "CLAUDE_CODE_DISABLE_WEB_FETCHCLAUDE_CODE_DISABLE_WINDOWS_SHELL_LAUNCHERCLAUDE_CODE_DISABLE_WORKFLOWSCLAUDE_CODE_EDITOR_CODELIVERYCLAUDE_CODE_ELEGANT_MEADOWCLAUDE_CODE_ELEGANT_MISTCLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPTCLAUDE_CODE_ENABLE_AWAY_SUMMARYCLAUDE_CODE_ENABLE_BACKGROUND_PLUGIN_REFRESHCLAUDE_CODE_ENABLE_BG_SHELL_PRESSURE_REAPCLAUDE_CODE_ENABLE_CFCCLAUDE_CODE_ENABLE_DESIGN_SYNCCLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOLCLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTELCLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMINGCLAUDE_CODE_ENABLE_LAUNCH_COMPOSERCLAUDE_CODE_ENABLE_MENU_KIND_LANESCLAUDE_CODE_ENABLE_PROMPT_SUGGESTIONCLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLSCLAUDE_CODE_ENABLE_REMOTE_RECAPCLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTINGCLAUDE_CODE_ENABLE_SHARE_BUNDLECLAUDE_CODE_ENABLE_TASKSCLAUDE_CODE_ENABLE_TODO_TOOLSCLAUDE_CODE_ENABLE_TOKEN_USAGE_ATTACHMENTCLAUDE_CODE_ENABLE_WRAP_UPCLAUDE_CODE_ENABLE_XAACLAUDE_CODE_EVAL_INTERVIEW_SESSIONCLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONSCLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMSCLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTSCLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INITCLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHECLAUDE_CODE_FIZZY_GROVECLAUDE_CODE_FLEETVIEW_SIMPLECLAUDE_CODE_FORCE_MID_CONVERSATION_SYSTEMCLAUDE_CODE_FORCE_SESSION_PERSISTENCECLAUDE_CODE_FORCE_STRIKETHROUGHCLAUDE_CODE_FORCE_TERMINAL_IMAGESCLAUDE_CODE_FORCE_WINDOWS_CREDMANCLAUDE_CODE_FORK_EACH_MESSAGECLAUDE_CODE_FORK_SUBAGENTCLAUDE_CODE_FORWARD_SUBAGENT_TEXTCLAUDE_CODE_FORWARD_USER_INTENTCLAUDE_CODE_GATEWAY_HINT_HEADERSCLAUDE_CODE_GB_DISK_CACHE_WHEN_TELEMETRY_OFFCLAUDE_CODE_GENTLE_PARASOLCLAUDE_CODE_GLOB_HIDDENCLAUDE_CODE_GLOB_NO_IGNORECLAUDE_CODE_GROWTHBOOK_KICK_FROM_INITCLAUDE_CODE_GROWTHBOOK_KICK_ON_WARM_CACHECLAUDE_CODE_HARBOR_KITE_PACING_OFFCLAUDE_CODE_HARBOR_KITE_CLOUDCLAUDE_CODE_HARMONIC_RIDDLECLAUDE_CODE_HIDE_CWDCLAUDE_CODE_HOOKS_SAME_THREADCLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDSCLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCPCLAUDE_CODE_HOST_GUARDS_SETUP_TERMINALCLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFFCLAUDE_CODE_HOST_KEEPS_PROJECT_CONFIGCLAUDE_CODE_HOST_KEPT_ENVCLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFFCLAUDE_CODE_HOST_SCHEDULED_RUNCLAUDE_CODE_HUMBLE_HAMMOCKCLAUDE_CODE_IDE_SKIP_AUTO_INSTALLCLAUDE_CODE_IDE_SKIP_VALID_CHECKCLAUDE_CODE_INCLUDE_PARTIAL_MESSAGESCLAUDE_CODE_INDEXED_SALAMANDERCLAUDE_CODE_INLINE_TOOLSCLAUDE_CODE_JOYFUL_DOVECLAUDE_CODE_JUNIPER_SUNDIALCLAUDE_CODE_KB_COHESION_FIXESCLAUDE_CODE_LANTERN_PRISMCLAUDE_CODE_LARCH_CISTERNCLAUDE_CODE_LINKED_SPINDLECLAUDE_CODE_LOOKING_GLASSCLAUDE_CODE_MANAGED_CONFIG_PREFETCHCLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUPCLAUDE_CODE_MEMORY_PUSH_DELETE_MODECLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTLCLAUDE_CODE_MODEL_CAPABILITIESCLAUDE_CODE_NANKEEN_KESTRELCLAUDE_CODE_NATIVE_APP_BUNDLECLAUDE_CODE_NATIVE_CURSORCLAUDE_CODE_NEW_INITCLAUDE_CODE_NEW_PAINTERCLAUDE_CODE_NEW_RENDERERCLAUDE_CODE_NEW_VIRTUAL_LISTCLAUDE_CODE_NONBLOCKING_STDOUTCLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFYCLAUDE_CODE_NO_FLICKERCLAUDE_CODE_OWNER_TYPING_WAKE_ATCLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATECLAUDE_CODE_PARSED_WILLOWCLAUDE_CODE_PEPPY_STARLIGHTCLAUDE_CODE_PEWTER_OWL_TOOLCLAUDE_CODE_PLAN_MODE_REQUIREDCLAUDE_CODE_PLUGIN_BINARY_ASSETSCLAUDE_CODE_PLUGIN_DIR_WATCHCLAUDE_CODE_PLUGIN_KEEP_MARKETPLACE_ON_FAILURECLAUDE_CODE_PLUGIN_PREFER_HTTPSCLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINTCLAUDE_CODE_PLUGIN_USE_ZIP_CACHECLAUDE_CODE_POLISHED_DEWDROPCLAUDE_CODE_POLL_EVENTSCLAUDE_CODE_POLL_EVENT_DECLARATIONSCLAUDE_CODE_POWERSHELL_RESPECT_EXECUTION_POLICYCLAUDE_CODE_PROACTIVECLAUDE_CODE_PROJECTS_FEATURE_FLAGSCLAUDE_CODE_PROJECTS_SESSIONCLAUDE_CODE_PROMPT_CACHE_TTLCLAUDE_CODE_PROPAGATE_TRACEPARENTCLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLLCLAUDE_CODE_QUIET_GIRAFFECLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALLCLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULESCLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOSTCLAUDE_CODE_REMOTE_TOOLS_FORWARDCLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDEDCLAUDE_CODE_REMOTE_TOOLS_LINKED_MACHINECLAUDE_CODE_REMOTE_TOOLS_MCP_ONLYCLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGINCLAUDE_CODE_REMOVE_PROMPT_STRINGSCLAUDE_CODE_REPLY_GATE_POLICYCLAUDE_CODE_REPORT_FINDINGSCLAUDE_CODE_RIPPLING_TULIPCLAUDE_CODE_RUSTLING_PIXELCLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WINCLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONECLAUDE_CODE_SENDS_VIA_SESSION_SERVICECLAUDE_CODE_SEND_FEEDBACKCLAUDE_CODE_SESSION_ATTENDEDCLAUDE_CODE_SHINY_FOUNTAINCLAUDE_CODE_SHOW_HIDDEN_CHARACTERSCLAUDE_CODE_SILENT_TURN_REMINDER_SECONDSCLAUDE_CODE_SILENT_TURN_REMINDER_TEXTCLAUDE_CODE_SILENT_TURN_REMINDER_TURNSCLAUDE_CODE_SKILL_PROPOSALSCLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERSCLAUDE_CODE_SKIP_PLUGIN_MCP_BUNDLESCLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPTCLAUDE_CODE_SKIP_PROJECT_BACKFILLCLAUDE_CODE_SKIP_PROMPT_HISTORYCLAUDE_CODE_SKIP_REPO_UPLOADCLAUDE_CODE_SNAPPY_PELICANCLAUDE_CODE_SORTED_OTTERCLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILECLAUDE_CODE_STARTER_READS_FOLDER_SETTINGSCLAUDE_CODE_STARTER_SAVES_NOTHINGCLAUDE_CODE_STELLAR_DRIFTCLAUDE_CODE_STOP_ON_UNUSABLE_PROFILECLAUDE_CODE_STREAMED_BUMBLEBEE_TEXTCLAUDE_CODE_STREAM_SUBAGENT_TOOL_INPUTCLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPTCLAUDE_CODE_SUBAGENT_CONFIG_WARNINGCLAUDE_CODE_SUBAGENT_HISTORYCLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTLCLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOTCLAUDE_CODE_SUPPRESS_SESSION_ATTRIBUTIONCLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_CONCURRENCYCLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MSCLAUDE_CODE_SYNC_SKILLS_INSTALL_TIMEOUT_MSCLAUDE_CODE_TAG_ISMETA_MESSAGESCLAUDE_CODE_THINKING_DISPLAY_UPDATESCLAUDE_CODE_THINKING_RESUMPTIONCLAUDE_CODE_THISTLE_GREBECLAUDE_CODE_THRIFTY_SONICCLAUDE_CODE_TOASTY_THIMBLECLAUDE_CODE_TODO_REMINDER_MODECLAUDE_CODE_TOTAL_TOKENS_REMINDER_AFTER_USER_TURNCLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGETCLAUDE_CODE_TRANSCRIPT_LOCAL_GCCLAUDE_CODE_TURN_UPDATESCLAUDE_CODE_TWO_STAGE_CLASSIFIERCLAUDE_CODE_UPLOADS_KEPT_INCLAUDE_CODE_USE_COWORK_PLUGINSCLAUDE_CODE_USE_NATIVE_FILE_SEARCHCLAUDE_CODE_USE_POWERSHELL_TOOLCLAUDE_CODE_WEBFETCH_CACHE_TTL_MSCLAUDE_CODE_WEBFETCH_DEADLINE_MSCLAUDE_CODE_WEBFETCH_MCP_TOOLCLAUDE_CODE_WEBFETCH_SILENCE_MSCLAUDE_CODE_WEBFETCH_USE_CCR_PROXYCLAUDE_CODE_WEBSEARCH_CITATIONSCLAUDE_CODE_WEBSEARCH_USE_CCR_PROXYCLAUDE_CODE_WEB_FETCH_AGENTCLAUDE_CODE_WEB_SEARCH_FAST_ARGCLAUDE_CODE_WHIMSICAL_ELEPHANTCLAUDE_CODE_WILLOW_TERNCLAUDE_CODE_WISE_COMETCLAUDE_CODE_WITTY_DEWDROPCLAUDE_CODE_WOBBLY_TOUCANCLAUDE_CODE_WORKFLOWSCLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTSCLAUDE_CODE_WORKFLOW_PREFIX_STAGGER_MSCLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTSCLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENSCLAUDE_DISABLE_ADOPTCLAUDE_IMPORT_CONVERSATIONSCLAUDE_RUNNER_DISABLE_AWAITING_ACTION_OVERRIDECLAUDE_RUNNER_DISABLE_RENEWAL_WARNINGCLAUDE_RUNNER_DISABLE_START_HEARTBEATSCLAUDE_RUNNER_DISABLE_TURN_BEGAN_BEFORE_INITCLAUDE_WORKFLOW_NAME_ONLYDISABLE_AUTOUPDATERDISABLE_AUTO_COMPACTDISABLE_BRIEF_MODE_STOP_HOOKDISABLE_BUG_COMMANDDISABLE_COST_WARNINGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISABLE_LOGOUT_COMMANDDISABLE_PROMPT_CACHING_SONNETDISABLE_PROMPT_CACHING_FABLEDISABLE_PROMPT_CACHING_HAIKUDISABLE_PROMPT_CACHING_MYTHOSDISABLE_PROMPT_CACHING_OPUSDISABLE_UPDATESDISABLE_UPGRADE_COMMANDEMBEDDED_SEARCH_TOOLSENABLE_BETA_TRACING_DETAILEDENABLE_CLAUDEAI_MCP_SERVERSENABLE_ENHANCED_TELEMETRY_BETAENABLE_LOCKLESS_UPDATESENABLE_LSP_TOOLENABLE_MCP_LARGE_OUTPUT_FILESENABLE_PID_BASED_VERSION_LOCKINGENABLE_PROMPT_CACHING_1H_BEDROCKENABLE_SESSION_BACKGROUNDINGENABLE_SESSION_PERSISTENCEENABLE_TOOL_SEARCHFORCE_AUTOUPDATE_PLUGINSFORCE_CODE_TERMINALFORCE_PROMPT_CACHING_5MINK_SCREEN_READERALL_PROXYANTHROPIC_BETASANTHROPIC_CUSTOM_HEADERSAPI_FORCE_IDLE_TIMEOUTAPI_TIMEOUT_MS",
       "CLAUDE_CODE_EMIT_STARTUP_TIMING",
-      "CLAUDE_CODE_EMIT_STOP_HOOK_EVENTS",
-      "CLAUDE_CODE_EMIT_TOOL_USE_SUMMARIES",
-      "CLAUDE_CODE_EMIT_USER_PROMPT_SUBMIT_HOOK_EVENTS",
       "CLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPT",
-      "CLAUDE_CODE_ENABLE_DESIGN_SYNC",
       "CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL",
-      "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS",
-      "CLAUDE_CODE_ENABLE_LAUNCH_COMPOSER",
-      "CLAUDE_CODE_ENABLE_MENU_KIND_LANES",
       "CLAUDE_CODE_ENABLE_PROXY_AUTH_HELPER",
-      "CLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLS",
-      "CLAUDE_CODE_ENABLE_REMOTE_RECAP",
-      "CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING",
-      "CLAUDE_CODE_ENABLE_TOKEN_USAGE_ATTACHMENT",
-      "CLAUDE_CODE_ENABLE_WRAP_UP",
       "CLAUDE_CODE_ENABLE_XAA",
-      "CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCH",
+      "CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCHCLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MSCLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MSCLAUDE_CODE_GB_BASE_URLCLAUDE_CODE_HOST_GATEWAY_LINEAGECLAUDE_CODE_PROVIDER_MANAGED_BY_HOSTCLAUDE_CODE_PROXY_RESOLVES_HOSTSCLAUDE_CODE_SIMULATE_PROXY_USAGECLAUDE_CODE_SKIP_HFI_VERSION_CHECKCLAUDE_CODE_USE_ANTHROPIC_AWSCLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUDCLAUDE_CODE_USE_BEDROCKCLAUDE_CODE_USE_FOUNDRYCLAUDE_CODE_USE_GATEWAYCLAUDE_CODE_USE_MANTLECLAUDE_CODE_USE_VERTEXCLAUDE_GATEWAY_ALLOW_LOOPBACKCLAUDE_GATEWAY_DRAIN_TIMEOUT_MSCLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAMECLAUDE_GATEWAY_LOG_FORMATCLAUDE_GATEWAY_LOG_LEVELCLAUDE_GATEWAY_PROXY_IS_EGRESS_BOUNDARYCLOUD_ML_REGIONDPKG_ADMINDIRDPKG_MAINTSCRIPT_PACKAGEDPKG_ROOTSELF_HOSTED_RUNNER_DEFAULT_BRANCH_COPY_SECONDSSELF_HOSTED_RUNNER_HOOKS_IN_CHECKOUTSELF_HOSTED_RUNNER_KEEP_CHECKOUT_SETTINGSSELF_HOSTED_RUNNER_NO_AGENT_PROXY_SESSION_TOKENSSELF_HOSTED_RUNNER_REQUIRE_DEFAULT_BRANCH_SETTINGSSELF_HOSTED_RUNNER_SESSION_IDENTITY_TOKEN_CLAUDE_CODE_ASSUME_FIRST_PARTY_BASE_URLANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTIONANTHROPIC_CUSTOM_MODEL_OPTION_NAMEANTHROPIC_DEFAULT_FABLE_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_FABLE_MODEL_NAMEANTHROPIC_DEFAULT_HAIKU_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_HAIKU_MODEL_NAMEANTHROPIC_DEFAULT_MODELANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_OPUS_MODEL_NAMEANTHROPIC_DEFAULT_SONNET_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_SONNET_MODEL_NAMEANTHROPIC_MODELCLAUDE_CODE_3P_PROBE_WROTE_HAIKU_DEFAULTCLAUDE_CODE_3P_PROBE_WROTE_OPUS_DEFAULTCLAUDE_CODE_3P_PROBE_WROTE_SONNET_DEFAULTCLAUDE_CODE_3P_SEEDED_OPUS_DEFAULTCLAUDE_CODE_3P_SEEDED_SONNET_DEFAULTCLAUDE_CODE_ALLOW_OTHER_MODELSCLAUDE_CODE_ALWAYS_ENABLE_EFFORTCLAUDE_CODE_AUTO_MODE_MODELCLAUDE_CODE_BG_CLASSIFIER_MODELCLAUDE_CODE_CLIENT_DATA_URLCLAUDE_CODE_DISABLE_1M_CONTEXTCLAUDE_CODE_DISABLE_EXPLORE_INHERIT_CAPCLAUDE_CODE_DISABLE_FAST_MODECLAUDE_CODE_DISABLE_LEGACY_MODEL_REMAPCLAUDE_CODE_DISABLE_MODEL_ACCESS_FALLBACKCLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENTCLAUDE_CODE_EFFORT_LEVELCLAUDE_CODE_MAX_EFFORT_REMINDERCLAUDE_CODE_MODEL_CATALOG_URLCLAUDE_CODE_NO_MODEL_FALLBACKCLAUDE_CODE_SKIP_FAST_MODE_NETWORK_ERRORSCLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECKCLAUDE_CODE_SKIP_MODEL_ACCESS_MEMORYCLAUDE_CODE_SUBAGENT_EFFORTCLAUDE_CODE_SUBAGENT_MODEL_FORCECLAUDE_CODE_SUBAGENT_NO_SMALL_MODELSCLAUDE_CODE_WORKFLOW_SUBAGENT_MODELFALLBACK_FOR_ALL_PRIMARY_MODELSCLAUDE_AX_ANNOUNCEMENT_HOLD_MSCLAUDE_AX_PREPARK_MSCLAUDE_AX_REWRITE_HELD_ANNOUNCEMENTCLAUDE_AX_SCREEN_READER_FROM_EDITORCLAUDE_AX_STARTUP_QUIET_MSCLAUDE_CHROME_CLASSIFIER_FLOORCLAUDE_CODE_ACCESSIBILITYCLAUDE_CODE_ACT_DONT_REDERIVECLAUDE_CODE_ALT_SCREEN_FULL_REPAINTCLAUDE_CODE_ARTIFACT_ASK_FIRSTCLAUDE_CODE_ARTIFACT_ASSETSCLAUDE_CODE_ARTIFACT_COMMENTS_AUTOREACTCLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK_FIXEDCLAUDE_CODE_ARTIFACT_COMMENT_RESPONDERCLAUDE_CODE_ARTIFACT_DB_STR_REPLACECLAUDE_CODE_ARTIFACT_DELETECLAUDE_CODE_ARTIFACT_FRESH_READCLAUDE_CODE_ARTIFACT_HOTCLAUDE_CODE_ARTIFACT_LIVE_WATCHCLAUDE_CODE_ARTIFACT_MULTI_FILECLAUDE_CODE_ARTIFACT_OPENING_PREFETCHCLAUDE_CODE_ARTIFACT_OPEN_ACTIONCLAUDE_CODE_ARTIFACT_PATH_PINCLAUDE_CODE_ARTIFACT_PINCLAUDE_CODE_ARTIFACT_PRESENCECLAUDE_CODE_ARTIFACT_PUBLISH_EDITSCLAUDE_CODE_ARTIFACT_QUICKSTARTCLAUDE_CODE_ARTIFACT_SHARE_PROBE_REUSE_MSCLAUDE_CODE_ARTIFACT_START_KITCLAUDE_CODE_ARTIFACT_TOOLSETCLAUDE_CODE_ARTIFACT_TYPESCLAUDE_CODE_ARTIFACT_TYPE_CATALOGCLAUDE_CODE_ARTIFACT_TYPE_CLOUD_CREATECLAUDE_CODE_ARTIFACT_VERIFYCLAUDE_CODE_ARTIFACT_VERSIONSCLAUDE_CODE_ATTACHMENTS_IN_USER_DATACLAUDE_CODE_ATTRIBUTION_ANNOUNCEMENTCLAUDE_CODE_AUTOUPDATER_DISABLED_BY_HOSTCLAUDE_CODE_AUTO_CONNECT_IDECLAUDE_CODE_AUTO_MODE_FULL_CONTEXTCLAUDE_CODE_AUTO_MODE_SERVERCLAUDE_CODE_BASH_EDIT_DIFFCLAUDE_CODE_BASH_OUTPUT_AUDIENCE_NOTECLAUDE_CODE_BASH_SANDBOX_SHOW_INDICATORCLAUDE_CODE_BG_TASKS_REPORT_RUNNINGCLAUDE_CODE_BISON_CAIRNCLAUDE_CODE_BREEZY_HORIZONCLAUDE_CODE_BUBBLEWRAPCLAUDE_CODE_CALM_MOCHICLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCHCLAUDE_CODE_CCR_EARLY_PLUGINS_SYNCCLAUDE_CODE_CCR_EARLY_REMOTE_CONNECTCLAUDE_CODE_CCR_EARLY_SKILLS_SYNCCLAUDE_CODE_CCR_EARLY_SYNC_AFTER_SETTINGS_REFUSALCLAUDE_CODE_CCR_LONG_POLLCLAUDE_CODE_CCR_ONE_PLUGIN_LOAD_PER_RELOADCLAUDE_CODE_CCR_OWN_CONNECTION_POOLCLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONSCLAUDE_CODE_CFC_REFUSEDCLAUDE_CODE_CHROME_MCP_ORG_DENIEDCLAUDE_CODE_COORDINATOR_FORCE_WORKER_INHERIT_MODELCLAUDE_CODE_COWORK_FRAME_ARTIFACTSCLAUDE_CODE_COWORK_GUEST_WRITES_CONFIGCLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDSCLAUDE_CODE_COWORK_PLUGIN_SKILLCLAUDE_CODE_COWORK_SAVE_CARDSCLAUDE_CODE_COWORK_SHELL_CHECKCLAUDE_CODE_COZY_TEAPOTCLAUDE_CODE_CRYPTIC_HORIZONCLAUDE_CODE_CURRIED_TRINKETCLAUDE_CODE_DAPPER_CUPCAKECLAUDE_CODE_DEEP_TWILIGHTCLAUDE_CODE_DESKTOP_CONNECTOR_NAMESCLAUDE_CODE_DESKTOP_MESSAGE_CARDCLAUDE_CODE_DESKTOP_MODE_FROM_RECORDCLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMESCLAUDE_CODE_DESKTOP_RESULT_FIRSTCLAUDE_CODE_DESKTOP_SKILL_SWITCHESCLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAITCLAUDE_CODE_DISABLE_ACCOUNT_DIALOGCLAUDE_CODE_DISABLE_ADAPTIVE_THINKINGCLAUDE_CODE_DISABLE_ADMIN_ENV_UNIONCLAUDE_CODE_DISABLE_ADVISOR_TOOLCLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIESCLAUDE_CODE_DISABLE_AGENT_VIEWCLAUDE_CODE_DISABLE_ALTERNATE_SCREENCLAUDE_CODE_DISABLE_ARTIFACTCLAUDE_CODE_DISABLE_ATTACHMENTSCLAUDE_CODE_DISABLE_ATTRIBUTION_CROSS_REPOCLAUDE_CODE_DISABLE_AUTH_REFRESH_LOCKCLAUDE_CODE_DISABLE_AUTO_MEMORYCLAUDE_CODE_DISABLE_AWAITING_USER_IDLECLAUDE_CODE_DISABLE_BACKGROUND_TASKSCLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_DEFAULTCLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_GUARDCLAUDE_CODE_DISABLE_BG_EXIT_HANDOFFCLAUDE_CODE_DISABLE_BG_STABLE_PATHCLAUDE_CODE_DISABLE_BOOT_IDLE_REPORTCLAUDE_CODE_DISABLE_BUNDLED_SKILLSCLAUDE_CODE_DISABLE_CFC_PROMPTCLAUDE_CODE_DISABLE_CLAUDE_API_SKILLCLAUDE_CODE_DISABLE_CLAUDE_CODE_SKILLCLAUDE_CODE_DISABLE_CLAUDE_MDSCLAUDE_CODE_DISABLE_CRONCLAUDE_CODE_DISABLE_DANGEROUS_RM_TIMEOUTCLAUDE_CODE_DISABLE_DESKTOP_SHIPCLAUDE_CODE_DISABLE_EARLY_KEY_GUARDCLAUDE_CODE_DISABLE_EMPTY_CLASSIC_DISPATCH_SKIPCLAUDE_CODE_DISABLE_EXPERIMENTAL_BETASCLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTSCLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPTCLAUDE_CODE_DISABLE_FEATURE_FLAGSCLAUDE_CODE_DISABLE_FEEDBACK_SURVEYCLAUDE_CODE_DISABLE_FILE_CHECKPOINTINGCLAUDE_CODE_DISABLE_FILE_MENTIONSCLAUDE_CODE_DISABLE_GIT_INSTRUCTIONSCLAUDE_CODE_DISABLE_INLINE_SHELL_RM_PROMPTCLAUDE_CODE_DISABLE_IN_PLACE_DELTASCLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READSCLAUDE_CODE_DISABLE_LAUNCH_COMPOSERCLAUDE_CODE_DISABLE_LAYOUT_CHECKCLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUTCLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNTCLAUDE_CODE_DISABLE_MCP_TASKSCLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUNDCLAUDE_CODE_DISABLE_MEMORY_BULK_INFLATECLAUDE_CODE_DISABLE_MEMORY_MASS_DELETE_HOLDCLAUDE_CODE_DISABLE_MEMORY_PERIODIC_RESYNCCLAUDE_CODE_DISABLE_MEMORY_RO_UNSAVED_NOTICECLAUDE_CODE_DISABLE_MEMORY_STREAM_LISTCLAUDE_CODE_DISABLE_MOUNTED_DRIVE_RM_PROMPTCLAUDE_CODE_DISABLE_MOUSE_CLICKSCLAUDE_CODE_DISABLE_NESTED_CHAIN_IDLECLAUDE_CODE_DISABLE_NESTED_USER_REPAIRCLAUDE_CODE_DISABLE_NONSTREAMING_FALLBACKCLAUDE_CODE_DISABLE_NOTIFICATION_PRESENCE_CHECKCLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALLCLAUDE_CODE_DISABLE_ORG_MEMORYCLAUDE_CODE_DISABLE_OTEL_EVENT_SKIPCLAUDE_CODE_DISABLE_PERMISSION_PROMPT_NOTIFY_HOOKSCLAUDE_CODE_DISABLE_POLICY_SKILLSCLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECKCLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENYCLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARDCLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAPCLAUDE_CODE_DISABLE_PRECOMPACT_SKIPCLAUDE_CODE_DISABLE_PROACTIVITYCLAUDE_CODE_DISABLE_REDIRECT_CHECKCLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECKCLAUDE_CODE_DISABLE_REFUSAL_FALLBACKCLAUDE_CODE_DISABLE_REFUSAL_RETRYCLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBECLAUDE_CODE_DISABLE_RESPONSE_COMPARISONCLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIPCLAUDE_CODE_DISABLE_SHELL_HEAD_STARTCLAUDE_CODE_DISABLE_SHIPCLAUDE_CODE_DISABLE_STARTUP_WORK_GATECLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECKCLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTSCLAUDE_CODE_DISABLE_SUBAGENT_HANDBACKCLAUDE_CODE_DISABLE_SUBAGENT_NAMESCLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPTCLAUDE_CODE_DISABLE_TERMINAL_TITLECLAUDE_CODE_DISABLE_THINKINGCLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEADCLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECKCLAUDE_CODE_DISABLE_ULTRATHINKCLAUDE_CODE_DISABLE_VIRTUAL_SCROLL",
       "CLAUDE_CODE_END_",
       "CLAUDE_CODE_ENHANCED_TELEMETRY_BETA",
       "CLAUDE_CODE_ENTRYPOINT",
-      "CLAUDE_CODE_ENTRYPOINT_ON_REQUESTS",
       "CLAUDE_CODE_ENVIRONMENT_KIND",
-      "CLAUDE_CODE_ENVIRONMENT_RUNNER_VERSION",
-      "CLAUDE_CODE_EVAL_ALLOW_ARTIFACT_PUBLISH",
-      "CLAUDE_CODE_EVAL_ALLOW_FLAG_OVERRIDES",
-      "CLAUDE_CODE_EVAL_ARTIFACT_STUB_DIR",
-      "CLAUDE_CODE_EVAL_AWAIT_SETTINGS",
-      "CLAUDE_CODE_EVAL_CONFINED",
-      "CLAUDE_CODE_EVAL_INTERVIEW_SESSION",
-      "CLAUDE_CODE_EVAL_MOCKED_TOOLS",
-      "CLAUDE_CODE_EXECPATH",
-      "CLAUDE_CODE_EXIT_AFTER_FIRST_RENDER",
-      "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTART",
-      "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTARTED_FROM",
       "CLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTS",
       "CLAUDE_CODE_EXTRA_",
-      "CLAUDE_CODE_EXTRA_METADATA",
-      "CLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INIT",
-      "CLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHE",
-      "CLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MS",
       "CLAUDE_CODE_FEDERATION_CACHE_DIR",
-      "CLAUDE_CODE_FETCH_PERSONAL_CLOUD_CONFIGURATION",
-      "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_MESSAGE",
-      "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_TURN",
-      "CLAUDE_CODE_FIRST_CALL_THINKING_TITLES",
-      "CLAUDE_CODE_FIZZY_GROVE",
-      "CLAUDE_CODE_FLAG_FETCH_WAIT_MS",
-      "CLAUDE_CODE_FLAG_SURFACE",
-      "CLAUDE_CODE_FLEETVIEW_SIMPLE",
-      "CLAUDE_CODE_FLEET_PAST_SESSIONS",
-      "CLAUDE_CODE_FOOTER_INDICATOR",
-      "CLAUDE_CODE_FORCE_BRIDGE",
-      "CLAUDE_CODE_FORCE_EVALUATE_MEMORY",
-      "CLAUDE_CODE_FORCE_FIRST_LAUNCH",
-      "CLAUDE_CODE_FORCE_FULLSCREEN_UPSELL",
-      "CLAUDE_CODE_FORCE_MEMORY_SURVEY",
-      "CLAUDE_CODE_FORCE_MID_CONVERSATION_SYSTEM",
-      "CLAUDE_CODE_FORCE_RC_LONG_TURN_NUDGE",
-      "CLAUDE_CODE_FORCE_TIP_ID",
-      "CLAUDE_CODE_FORCE_WINDOWS_CREDMAN",
-      "CLAUDE_CODE_FORWARD_USER_INTENT",
-      "CLAUDE_CODE_FOUND_REPOSITORY_GIT",
-      "CLAUDE_CODE_FOUND_REPOSITORY_GITD",
-      "CLAUDE_CODE_FRAME_TIMING_LOG",
-      "CLAUDE_CODE_FRAME_TIMING_SAMPLE_EVERY",
-      "CLAUDE_CODE_GATEWAY_TOKEN",
-      "CLAUDE_CODE_GATEWAY_TOKEN_FILE_DESCRIPTOR",
-      "CLAUDE_CODE_GB_BASE_URL",
-      "CLAUDE_CODE_GB_DISK_CACHE_WHEN_TELEMETRY_OFF",
-      "CLAUDE_CODE_GC_TIMER_FOR_THIS_PROCESS",
-      "CLAUDE_CODE_GENTLE_PARASOL",
-      "CLAUDE_CODE_GIT_CHECK_ONLY_IN_REPOSITORY",
-      "CLAUDE_CODE_GORSE_PLOVER",
-      "CLAUDE_CODE_GROWTHBOOK_KICK_FROM_INIT",
-      "CLAUDE_CODE_GROWTHBOOK_KICK_ON_WARM_CACHE",
-      "CLAUDE_CODE_GZIP_CCR_REQUEST_BODIES",
-      "CLAUDE_CODE_GZIP_DATADOG_LOGS",
-      "CLAUDE_CODE_GZIP_REQUEST_BODY_BLOCKS",
-      "CLAUDE_CODE_GZIP_REQUEST_BODY_LEVEL",
-      "CLAUDE_CODE_HANDBACK_PROVENANCE",
-      "CLAUDE_CODE_HARBOR_KITE",
-      "CLAUDE_CODE_HARBOR_KITE_CLOUD",
-      "CLAUDE_CODE_HARBOR_KITE_PACING_OFF",
-      "CLAUDE_CODE_HARMONIC_RIDDLE",
-      "CLAUDE_CODE_HFI_BEARER_TOKEN",
-      "CLAUDE_CODE_HIDE_REPLY_SERVER_NAME",
-      "CLAUDE_CODE_HIDE_SETTINGS_HINT",
-      "CLAUDE_CODE_HOLD_REPORT_PARK_AT_INIT",
-      "CLAUDE_CODE_HOME_SEED_HOLD_TIMEOUT_MS",
-      "CLAUDE_CODE_HOME_SEED_VERDICT_TIMEOUT_MS",
-      "CLAUDE_CODE_HOOKS_SAME_THREAD",
-      "CLAUDE_CODE_HOOK_HEARTBEAT_INTERVAL_MS",
-      "CLAUDE_CODE_HOSTED_DESKTOP",
-      "CLAUDE_CODE_HOST_",
+      "CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS",
       "CLAUDE_CODE_HOST_ALLOW_RESETS_DENIAL_STREAK",
-      "CLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDS",
       "CLAUDE_CODE_HOST_AUTH_ASK_AT_START",
       "CLAUDE_CODE_HOST_AUTH_ENV_VAR",
-      "CLAUDE_CODE_HOST_AUTH_REFRESH_TIMEOUT_MS",
-      "CLAUDE_CODE_HOST_CHECKED_FOLDER",
+      "CLAUDE_CODE_HOST_AUTH_ENV_VARCLAUDE_CODE_USE_GATEWAY",
       "CLAUDE_CODE_HOST_CREDS_FILE",
-      "CLAUDE_CODE_HOST_FIRST_TURN_PLUGIN_FETCH_TIMEOUT_MS",
       "CLAUDE_CODE_HOST_GATEWAY_LINEAGE",
-      "CLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCP",
-      "CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF",
-      "CLAUDE_CODE_HOST_HTTP_PROXY_PORT",
-      "CLAUDE_CODE_HOST_HYBRID_ORGANIZATION_UUID",
-      "CLAUDE_CODE_HOST_KEEPS_ROUTE",
       "CLAUDE_CODE_HOST_KEPT_ENV",
-      "CLAUDE_CODE_HOST_NARROWS_SERVED_SETTINGS",
       "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
-      "CLAUDE_CODE_HOST_OWNED_SPAWN_ENV",
-      "CLAUDE_CODE_HOST_PLATFORM",
-      "CLAUDE_CODE_HOST_PROMPT_SUPERSEDES_RECORD",
-      "CLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFF",
       "CLAUDE_CODE_HOST_SCHEDULED_RUN",
-      "CLAUDE_CODE_HOST_SESSION_ID",
-      "CLAUDE_CODE_HOST_SHORT_SCRATCHPAD",
-      "CLAUDE_CODE_HOST_SHORT_TEMP_DIRS",
-      "CLAUDE_CODE_HOST_SHOWS_CONNECTION_NOTICE",
       "CLAUDE_CODE_HOST_SKILL_CATALOG",
       "CLAUDE_CODE_HOST_SOCKS_PROXY_PORT",
-      "CLAUDE_CODE_HOST_STARTED_AHEAD",
-      "CLAUDE_CODE_HOST_STARTED_TO_SIGN_IN",
       "CLAUDE_CODE_HOST_WORKTREE",
       "CLAUDE_CODE_HOST_WORKTREE_FENCE",
       "CLAUDE_CODE_HOVER_REST",
-      "CLAUDE_CODE_HTTPS_PROXY",
-      "CLAUDE_CODE_HTTP_PROXY",
-      "CLAUDE_CODE_HUMBLE_HAMMOCK",
-      "CLAUDE_CODE_IDLE_THRESHOLD_MINUTES",
-      "CLAUDE_CODE_IDLE_TOKEN_THRESHOLD",
       "CLAUDE_CODE_IGNORE_PERSISTED_TRUST",
-      "CLAUDE_CODE_INCLUDE_PARTIAL_MESSAGES",
       "CLAUDE_CODE_INCREMENTAL_REQUEST_BODY",
-      "CLAUDE_CODE_INDEXED_SALAMANDER",
-      "CLAUDE_CODE_INLINE_TOOLS",
-      "CLAUDE_CODE_INSTALLED_VIA_NPM_WRAPPER",
-      "CLAUDE_CODE_INVOKED_SKILLS",
-      "CLAUDE_CODE_IS_COWORK",
-      "CLAUDE_CODE_I_ACCEPT_CROSS_ORG_DATA_RISK",
-      "CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP",
-      "CLAUDE_CODE_JOYFUL_DOVE",
-      "CLAUDE_CODE_JUNIPER_SUNDIAL",
-      "CLAUDE_CODE_KB_COHESION_FIXES",
-      "CLAUDE_CODE_KEEP_AGENT_MEMORY",
-      "CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN",
-      "CLAUDE_CODE_LANTERN_PRISM",
-      "CLAUDE_CODE_LARCH_CISTERN",
-      "CLAUDE_CODE_LAUNCHED_BY_SESSION_IDS",
-      "CLAUDE_CODE_LAUNCHER_RUNS_API_KEY_HELPER",
       "CLAUDE_CODE_LAUNCH_FOLDER_PLUGINS_TRUSTED",
-      "CLAUDE_CODE_LAZY_WORKTREE",
       "CLAUDE_CODE_LEGACY_BUNDLE",
-      "CLAUDE_CODE_LINKED_SPINDLE",
-      "CLAUDE_CODE_LOOKING_GLASS",
-      "CLAUDE_CODE_LOOP_PERSISTENT",
-      "CLAUDE_CODE_MAIN_REPLY_HOLD_MS",
-      "CLAUDE_CODE_MANAGED_CONFIG_PREFETCH",
       "CLAUDE_CODE_MANAGED_SETTINGS_PATH",
-      "CLAUDE_CODE_MARKETPLACE_NAME",
-      "CLAUDE_CODE_MARKETPLACE_URL",
-      "CLAUDE_CODE_MARL_SORREL",
-      "CLAUDE_CODE_MARL_SORREL_UNTIL",
-      "CLAUDE_CODE_MAX_EFFORT_REMINDER",
-      "CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY",
-      "CLAUDE_CODE_MCP_ALWAYS_LOAD_JOIN_BEFORE_INPUT",
-      "CLAUDE_CODE_MCP_APPS_HOST",
-      "CLAUDE_CODE_MCP_APPS_NO_TOOL_ROUTE",
-      "CLAUDE_CODE_MCP_CONNECTOR_PREWAIT_MS",
-      "CLAUDE_CODE_MCP_MEMORY_CGROUP",
-      "CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL",
       "CLAUDE_CODE_MCP_PREWAIT_SERVERS",
-      "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS",
-      "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS_BY_NAME",
-      "CLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUP",
-      "CLAUDE_CODE_MCP_SERVER_NAME",
-      "CLAUDE_CODE_MCP_SERVER_URL",
-      "CLAUDE_CODE_MCP_SERVE_AUTH_TOKEN",
-      "CLAUDE_CODE_MCP_SERVE_CHILD",
-      "CLAUDE_CODE_MCP_SERVE_ENABLED_PLUGINS",
       "CLAUDE_CODE_MCP_SERVE_GARBAGE_COLLECTIONS",
-      "CLAUDE_CODE_MCP_SERVE_INTERFACE_MIN_VERSION",
-      "CLAUDE_CODE_MCP_SERVE_MACHINE_PLUGINS",
       "CLAUDE_CODE_MCP_SERVE_SETTINGS",
       "CLAUDE_CODE_MCP_SERVE_TOOL_OUTPUT",
       "CLAUDE_CODE_MCP_SERVE_TUNNEL_BINARY_FRAMES",
       "CLAUDE_CODE_MCP_SERVE_WORKSPACE_ROOT",
       "CLAUDE_CODE_MCP_SKIP_UNCHANGED_RELIST",
-      "CLAUDE_CODE_MCP_TOOL_DISCOVERY",
-      "CLAUDE_CODE_MEMORY_API_BASE_URL",
-      "CLAUDE_CODE_MEMORY_API_TOKEN",
-      "CLAUDE_CODE_MEMORY_CONTEXT_NO_WAIT",
-      "CLAUDE_CODE_MEMORY_PUSH_DELETE_MODE",
-      "CLAUDE_CODE_MEMORY_SUBAGENT_APPEND",
-      "CLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTL",
-      "CLAUDE_CODE_MOCK_REMOTE_SETTINGS",
-      "CLAUDE_CODE_MODEL_CAPABILITIES",
       "CLAUDE_CODE_MODEL_CATALOG",
       "CLAUDE_CODE_MODEL_CATALOG_URL",
-      "CLAUDE_CODE_MODEL_NOBODY_CHOSE",
-      "CLAUDE_CODE_NANKEEN_KESTREL",
-      "CLAUDE_CODE_NATIVE_APP_BUNDLE",
-      "CLAUDE_CODE_NEW_RENDERER",
-      "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE",
-      "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFY",
-      "CLAUDE_CODE_NOTIFICATIONS_HOST",
       "CLAUDE_CODE_NO_MODEL_FALLBACK",
-      "CLAUDE_CODE_OAUTH_401_WAIT_MS",
-      "CLAUDE_CODE_OAUTH_CLIENT_ID",
       "CLAUDE_CODE_OAUTH_TOKEN_FILE_DESCRIPTOR",
       "CLAUDE_CODE_OFF_PERSONS_MACHINE",
       "CLAUDE_CODE_ORGANIZATION_UUID",
-      "CLAUDE_CODE_OVERLOADED_RETRY_MAX_WAIT_MS",
-      "CLAUDE_CODE_OVERRIDE_DATE",
-      "CLAUDE_CODE_OWNER_TYPING_WAKE_AT",
-      "CLAUDE_CODE_PARKED_PERMISSION_WAIT_MS",
-      "CLAUDE_CODE_PARKED_RUN_BEFORE_CLEAR",
-      "CLAUDE_CODE_PARKED_STOP_RETIRES",
-      "CLAUDE_CODE_PARSED_WILLOW",
-      "CLAUDE_CODE_PEPPY_STARLIGHT",
-      "CLAUDE_CODE_PERFETTO_TRACE",
-      "CLAUDE_CODE_PERFETTO_WRITE_INTERVAL_S",
-      "CLAUDE_CODE_PERSONAL_CONFIG_FIX",
-      "CLAUDE_CODE_PERSONAL_HOOKS_OFF",
-      "CLAUDE_CODE_PER_TURN_TIMING",
-      "CLAUDE_CODE_PEWTER_OWL",
-      "CLAUDE_CODE_PEWTER_OWL_TOOL",
       "CLAUDE_CODE_PLAIN_DELTA_DIRECT_WRITE",
       "CLAUDE_CODE_PLAIN_DELTA_FAST_PATH",
       "CLAUDE_CODE_PLAIN_DELTA_TAKE_AT_SOURCE",
-      "CLAUDE_CODE_PLAN_MODE_REQUIRED",
-      "CLAUDE_CODE_PLAN_V2_AGENT_COUNT",
-      "CLAUDE_CODE_PLAN_V2_EXPLORE_AGENT_COUNT",
-      "CLAUDE_CODE_PLUGIN_ARCHIVE_URL",
       "CLAUDE_CODE_PLUGIN_ATTRIBUTION",
-      "CLAUDE_CODE_PLUGIN_BINARY_ASSETS",
-      "CLAUDE_CODE_PLUGIN_MCPB_DIR",
-      "CLAUDE_CODE_PLUGIN_NAME",
       "CLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINT",
-      "CLAUDE_CODE_PLUGIN_RULES",
-      "CLAUDE_CODE_PLUGIN_USE_ZIP_CACHE",
       "CLAUDE_CODE_POLICY_HELPER_PS1_PATH",
       "CLAUDE_CODE_POLICY_HELPER_PSMODULEPATH",
-      "CLAUDE_CODE_POLISHED_DEWDROP",
       "CLAUDE_CODE_POLL_EVENTS",
-      "CLAUDE_CODE_POLL_EVENT_DECLARATIONS",
       "CLAUDE_CODE_POST_TURN_MEMORY",
       "CLAUDE_CODE_POST_TURN_MEMORY_CONFIG",
-      "CLAUDE_CODE_POST_TURN_MEMORY_SYNC",
-      "CLAUDE_CODE_POWERUP_ONBOARDING",
-      "CLAUDE_CODE_PROACTIVE",
       "CLAUDE_CODE_PROFILE_QUERY",
-      "CLAUDE_CODE_PROFILE_STARTUP",
-      "CLAUDE_CODE_PROGRAM_USE_CASE_ID",
-      "CLAUDE_CODE_PROGRAM_USE_CASE_STAMPED",
       "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
-      "CLAUDE_CODE_PROJECTS_SESSION",
-      "CLAUDE_CODE_PROXY_AUTHENTICATE",
-      "CLAUDE_CODE_PROXY_AUTH_HELPER_TTL_MS",
-      "CLAUDE_CODE_PROXY_HOST",
-      "CLAUDE_CODE_PROXY_URL",
-      "CLAUDE_CODE_PWSH_PARSE_TIMEOUT_MS",
-      "CLAUDE_CODE_QUESTION_EXTENDED",
-      "CLAUDE_CODE_QUESTION_OPTIONAL_DESCRIPTIONS",
-      "CLAUDE_CODE_QUESTION_PREVIEW_FORMAT",
-      "CLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLL",
-      "CLAUDE_CODE_QUIET_GIRAFFE",
-      "CLAUDE_CODE_RATE_LIMIT_TIER",
-      "CLAUDE_CODE_RC_PERMISSION_NUDGE",
       "CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL",
-      "CLAUDE_CODE_RELAUNCH_",
-      "CLAUDE_CODE_RELAUNCH_BYPASS_SWITCH",
-      "CLAUDE_CODE_RELAUNCH_FOLDERS_LEFT_OUT",
-      "CLAUDE_CODE_RELAUNCH_HOME_TRUST",
-      "CLAUDE_CODE_RELAUNCH_PROACTIVITY_",
-      "CLAUDE_CODE_RELAUNCH_PROACTIVITY_BASELINE",
-      "CLAUDE_CODE_RELAUNCH_PROACTIVITY_DECIDED",
-      "CLAUDE_CODE_RELAUNCH_PROACTIVITY_EVER_ON",
-      "CLAUDE_CODE_RELAUNCH_PROACTIVITY_LEVEL",
-      "CLAUDE_CODE_RELAUNCH_RESUME_HINT_FLAGS",
-      "CLAUDE_CODE_RELAUNCH_SANDBOX_HOLD",
-      "CLAUDE_CODE_RELAUNCH_SEAT_LAUNCH",
-      "CLAUDE_CODE_RELAUNCH_TERMINAL_SIZE",
-      "CLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULES",
       "CLAUDE_CODE_REMOTE_ENVIRONMENT_TYPE",
-      "CLAUDE_CODE_REMOTE_HERMETIC_MODE",
       "CLAUDE_CODE_REMOTE_MCP_CONFIG",
       "CLAUDE_CODE_REMOTE_MEMORY_DIR",
-      "CLAUDE_CODE_REMOTE_RAW_EVENTS_FILE",
-      "CLAUDE_CODE_REMOTE_SDK_URL",
-      "CLAUDE_CODE_REMOTE_SEND_KEEPALIVES",
-      "CLAUDE_CODE_REMOTE_SESSION_ORIGIN",
-      "CLAUDE_CODE_REMOTE_SESSION_UUID",
-      "CLAUDE_CODE_REMOTE_SETTINGS_PATH",
-      "CLAUDE_CODE_REMOTE_SETTINGS_POLL_MS",
       "CLAUDE_CODE_REMOTE_STALL_CHECK_INTERVAL_MS",
-      "CLAUDE_CODE_REMOTE_TOOLS_ADOPT_MCP",
-      "CLAUDE_CODE_REMOTE_TOOLS_ASK_SEATS",
-      "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAX",
-      "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAXE",
-      "CLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOST",
-      "CLAUDE_CODE_REMOTE_TOOLS_FORWARD",
-      "CLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDED",
-      "CLAUDE_CODE_REMOTE_TOOLS_HOST_IDLE_RELEASE_MINUTES",
-      "CLAUDE_CODE_REMOTE_TOOLS_JUMP_QUEUE",
       "CLAUDE_CODE_REMOTE_TOOLS_MCP_ONLY",
-      "CLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGIN",
-      "CLAUDE_CODE_REMOTE_TOOLS_POLICY",
       "CLAUDE_CODE_REMOTE_TOOLS_SERVE",
-      "CLAUDE_CODE_REMOTE_TOOLS_SESSION_CHANNEL",
-      "CLAUDE_CODE_REMOTE_TOOLS_SPECULATIVE_CLASSIFIER",
-      "CLAUDE_CODE_REMOVE_PROMPT_STRINGS",
-      "CLAUDE_CODE_REPL",
-      "CLAUDE_CODE_REPLY_GATE_POLICY",
-      "CLAUDE_CODE_REPORT_FINDINGS",
-      "CLAUDE_CODE_REPORT_REPO_PROVENANCE",
-      "CLAUDE_CODE_REPO_CHECKOUTS",
-      "CLAUDE_CODE_REQUIRED_PLUGINS_HOLD",
-      "CLAUDE_CODE_RESTRICTEDY",
       "CLAUDE_CODE_RESTRICT_PERSONAL_CONFIG",
-      "CLAUDE_CODE_RESULT_NONCE",
-      "CLAUDE_CODE_RESUME_CACHE_WARM",
-      "CLAUDE_CODE_RESUME_FILES_KEPT",
-      "CLAUDE_CODE_RESUME_FROM_SESSION",
-      "CLAUDE_CODE_RESUME_REASON",
-      "CLAUDE_CODE_RESUME_SESSIONSTART_HOOKS_WAIT_MS",
-      "CLAUDE_CODE_RESUME_SOURCE_ALIVE",
-      "CLAUDE_CODE_RESUME_THRESHOLD_MINUTES",
-      "CLAUDE_CODE_RESUME_TOKEN_THRESHOLD",
-      "CLAUDE_CODE_RESUME_TOLERATES_CONTEXT_APPENDS",
-      "CLAUDE_CODE_RESUME_TOLERATES_CONTEXT_SEEDS",
-      "CLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMIT",
-      "CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS",
-      "CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS",
-      "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE",
-      "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE1",
-      "CLAUDE_CODE_RIPPLING_TULIP",
-      "CLAUDE_CODE_RUNNER_MODEL_SOCKET",
-      "CLAUDE_CODE_RUNNER_START_NOTES",
-      "CLAUDE_CODE_RUSTLING_PIXEL",
-      "CLAUDE_CODE_SANDBOXED",
       "CLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WIN",
-      "CLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONE",
-      "CLAUDE_CODE_SCRATCHPAD_DIR",
-      "CLAUDE_CODE_SDK_",
-      "CLAUDE_CODE_SDK_HAS_HOST_AUTH_REFRESH",
-      "CLAUDE_CODE_SDK_HAS_OAUTH_REFRESH",
+      "CLAUDE_CODE_SDK_HAS_QUIET_SESSIONS_ASK",
       "CLAUDE_CODE_SDK_HAS_SESSIONS_OAUTH_REFRESH",
-      "CLAUDE_CODE_SDK_MCP_TOOL_IDLE_TIMEOUT",
-      "CLAUDE_CODE_SDK_READS_SESSION_STATE",
       "CLAUDE_CODE_SDK_READS_STARTUP_MARKS",
-      "CLAUDE_CODE_SENDMESSAGE_HANDBACK",
-      "CLAUDE_CODE_SENDS_VIA_SESSION_SERVICE",
-      "CLAUDE_CODE_SERVED_PATHS",
-      "CLAUDE_CODE_SERVED_SCHEMA_VERSION",
-      "CLAUDE_CODE_SESSIONS_OAUTH_TOKEN",
-      "CLAUDE_CODE_SESSION_",
       "CLAUDE_CODE_SESSION_ACCESS_TOKEN",
-      "CLAUDE_CODE_SESSION_ATTENDED",
       "CLAUDE_CODE_SESSION_BEGAN_AS_COPY",
-      "CLAUDE_CODE_SESSION_CREATED_AT_MS",
       "CLAUDE_CODE_SESSION_IDENTITY_TOKEN",
-      "CLAUDE_CODE_SESSION_KIND",
-      "CLAUDE_CODE_SESSION_LOG",
-      "CLAUDE_CODE_SESSION_NAME",
-      "CLAUDE_CODE_SESSION_ORIGIN",
-      "CLAUDE_CODE_SESSION_START_ANNOUNCEMENTS_BEFORE_PROMPT",
+      "CLAUDE_CODE_SESSION_OWNER",
       "CLAUDE_CODE_SHELL_HANDOVER_KEY",
       "CLAUDE_CODE_SHELL_HANDOVER_PATH",
       "CLAUDE_CODE_SHELL_LAUNCHER_SCRIPT",
-      "CLAUDE_CODE_SHELL_MCP_SERVERS",
-      "CLAUDE_CODE_SHINY_FOUNTAIN",
-      "CLAUDE_CODE_SHOWN_PLUGINS_DIR",
-      "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS",
-      "CLAUDE_CODE_SIDE_CHAT",
-      "CLAUDE_CODE_SILENT_TURN_REMINDER",
-      "CLAUDE_CODE_SILENT_TURN_REMINDER_SECONDS",
-      "CLAUDE_CODE_SILENT_TURN_REMINDER_TEXT",
-      "CLAUDE_CODE_SILENT_TURN_REMINDER_TURNS",
-      "CLAUDE_CODE_SIMULATE_PROXY_USAGE",
       "CLAUDE_CODE_SKILL_ATTRIBUTION",
-      "CLAUDE_CODE_SKILL_PROPOSALS",
       "CLAUDE_CODE_SKIP_",
-      "CLAUDE_CODE_SKIP_HFI_VERSION_CHECK",
-      "CLAUDE_CODE_SKIP_MCP_DEBUG_LOG_FILES",
+      "CLAUDE_CODE_SKIP_GOOGLE_CREDENTIAL_CHECK",
       "CLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERS",
       "CLAUDE_CODE_SKIP_PLUGIN_MCP_BUNDLES",
       "CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS",
-      "CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPT",
-      "CLAUDE_CODE_SKIP_PROJECT_BACKFILL",
-      "CLAUDE_CODE_SKIP_REPO_UPLOAD",
-      "CLAUDE_CODE_SLACK_TAG_TOKEN",
-      "CLAUDE_CODE_SLEEPY_SNOWFLAKE",
-      "CLAUDE_CODE_SLEEP_COMPACT",
-      "CLAUDE_CODE_SLEEP_COMPACT_AFTER_MS",
-      "CLAUDE_CODE_SLOW_OPERATION_THRESHOLD_MS",
-      "CLAUDE_CODE_SNAPPY_PELICAN",
-      "CLAUDE_CODE_SORTED_OTTER",
-      "CLAUDE_CODE_SPARE_DEFER_ALL_MCP",
-      "CLAUDE_CODE_SPAWNED_BY_SERVER",
-      "CLAUDE_CODE_SPAWN_TIMESTAMP_MS",
       "CLAUDE_CODE_SPEND_PROJECT",
       "CLAUDE_CODE_SPEND_TAGS",
-      "CLAUDE_CODE_SSE_PORT",
-      "CLAUDE_CODE_STALL_TIMEOUT_MS_FOR_TESTING",
-      "CLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILE",
-      "CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS",
-      "CLAUDE_CODE_STARTER_SAVES_NOTHING",
-      "CLAUDE_CODE_STELLAR_DRIFT",
-      "CLAUDE_CODE_STOP_HOLD_SECONDS",
-      "CLAUDE_CODE_STOP_ON_UNUSABLE_PROFILE",
-      "CLAUDE_CODE_STREAMED_BUMBLEBEE",
-      "CLAUDE_CODE_STREAMED_BUMBLEBEE_TEXT",
       "CLAUDE_CODE_STREAM_EVENT_HOLD_MS",
       "CLAUDE_CODE_STREAM_EVENT_MAX_LINE_BYTES",
       "CLAUDE_CODE_STREAM_EVENT_NO_SUBSCRIBER_HOLD_MS",
       "CLAUDE_CODE_STREAM_TIMER_SLACK_MS",
-      "CLAUDE_CODE_SUBAGENT_CACHE_EVICT",
-      "CLAUDE_CODE_SUBAGENT_CONFIG_WARNING",
-      "CLAUDE_CODE_SUBAGENT_NO_SMALL_MODELS",
-      "CLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOT",
-      "CLAUDE_CODE_SUBSCRIPTION_TYPE",
-      "CLAUDE_CODE_SUPERVISED",
-      "CLAUDE_CODE_SUPPRESS_SESSION_ATTRIBUTION",
-      "CLAUDE_CODE_SYNC_PLUGINS",
-      "CLAUDE_CODE_SYNC_PLUGINS_BUFFERED_DOWNLOAD",
-      "CLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_CONCURRENCY",
-      "CLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_STALL_MS",
-      "CLAUDE_CODE_SYNC_PLUGINS_INSTALL_TIMEOUT_MS",
-      "CLAUDE_CODE_SYNC_PLUGINS_MCP_TIMEOUT_MS",
-      "CLAUDE_CODE_SYNC_REUSE_WITHIN_MS",
-      "CLAUDE_CODE_SYNC_SESSION_REFS",
       "CLAUDE_CODE_SYSTEM_PROMPT_FEATURE_FLAG",
-      "CLAUDE_CODE_SYSTEM_PROMPT_GB_FEATURE",
-      "CLAUDE_CODE_TAGS",
-      "CLAUDE_CODE_TAG_ISMETA_MESSAGES",
-      "CLAUDE_CODE_TEAMMATE_COMMAND",
-      "CLAUDE_CODE_TEAM_TEARDOWN_PARK_TIMEOUT_MS",
       "CLAUDE_CODE_TEE_SDK_STDOUT",
-      "CLAUDE_CODE_TELEPORT_MOVE",
-      "CLAUDE_CODE_TERMINAL_MCP_TOOLS",
-      "CLAUDE_CODE_TERMINAL_RECORDING",
-      "CLAUDE_CODE_TETHER_LIVE",
-      "CLAUDE_CODE_THINKING_DISPLAY_UPDATES",
-      "CLAUDE_CODE_THINKING_RESUMPTION",
-      "CLAUDE_CODE_THISTLE_GREBE",
       "CLAUDE_CODE_THREAD_CPU_ONE_IN",
-      "CLAUDE_CODE_THRIFTY_SONIC",
-      "CLAUDE_CODE_TICKLISH_WHISPER",
-      "CLAUDE_CODE_TICKLISH_WHISPER_TIMEOUT_MS",
-      "CLAUDE_CODE_TMUX_PREFIX",
-      "CLAUDE_CODE_TMUX_PREFIX_CONFLICTS",
-      "CLAUDE_CODE_TMUX_SESSION",
-      "CLAUDE_CODE_TOASTY_THIMBLE",
-      "CLAUDE_CODE_TODO_REMINDER_MODE",
-      "CLAUDE_CODE_TOOL_PICTURE_SERVERS",
-      "CLAUDE_CODE_TOOL_USE_ID",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER_AFTER_USER_TURN",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGET",
-      "CLAUDE_CODE_TRANSCRIPT_SLIM_TOOL_RESULTS",
-      "CLAUDE_CODE_TRANSCRIPT_TAIL_LOAD",
-      "CLAUDE_CODE_TRIGGER_ID",
-      "CLAUDE_CODE_TUI_ASKED",
-      "CLAUDE_CODE_TUI_JUST_SWITCHED",
-      "CLAUDE_CODE_TUI_TRIAL",
-      "CLAUDE_CODE_TURN_UPDATES",
-      "CLAUDE_CODE_TWO_STAGE_CLASSIFIER",
-      "CLAUDE_CODE_ULTRAREVIEW_LAUNCH_RECORD",
       "CLAUDE_CODE_ULTRAREVIEW_PR_AS_MERGED",
       "CLAUDE_CODE_ULTRAREVIEW_REVIEW_MD_FILE",
       "CLAUDE_CODE_UNWATCHED_REPLY_HOLD_MS",
-      "CLAUDE_CODE_UPFRONT_TOOLS",
-      "CLAUDE_CODE_UPLOADS_KEPT_IN",
       "CLAUDE_CODE_USER_DELEGATED_SESSION",
       "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_CHECK_MODELS",
-      "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_PROVIDERS",
       "CLAUDE_CODE_USER_DELEGATED_SESSION_ANY_CHECK_MODEL",
       "CLAUDE_CODE_USER_DELEGATED_SESSION_DIRECT_API",
       "CLAUDE_CODE_USER_DELEGATED_SESSION_ROUTINE_SERVER_CHECK_PROVIDERS",
       "CLAUDE_CODE_USER_DELEGATED_SESSION_SERVER_CHECK_PROVIDERS",
       "CLAUDE_CODE_USER_EMAIL",
       "CLAUDE_CODE_USE_",
-      "CLAUDE_CODE_USE_CCR_V2",
       "CLAUDE_CODE_USE_COWORK_PLUGINS",
       "CLAUDE_CODE_USE_GATEWAY",
-      "CLAUDE_CODE_USE_NATIVE_FILE_SEARCH",
-      "CLAUDE_CODE_VERSION",
-      "CLAUDE_CODE_VOICE_FORWARD_INTERIMS_TYPED",
       "CLAUDE_CODE_WATCHED_SLEEP",
-      "CLAUDE_CODE_WEBFETCH_MCP_TOOL",
-      "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
       "CLAUDE_CODE_WEBSEARCH_CITATIONS",
-      "CLAUDE_CODE_WEBSEARCH_USE_CCR_PROXY",
       "CLAUDE_CODE_WEBSOCKET_AUTH_FILE_DESCRIPTOR",
-      "CLAUDE_CODE_WEB_FETCH_AGENT",
-      "CLAUDE_CODE_WEB_SEARCH_FAST_ARG",
-      "CLAUDE_CODE_WHIMSICAL_ELEPHANT",
-      "CLAUDE_CODE_WILLOW_TERN",
-      "CLAUDE_CODE_WISE_COMET",
-      "CLAUDE_CODE_WITHHOLD_PRODUCT_EVENTS",
-      "CLAUDE_CODE_WITTY_DEWDROP",
       "CLAUDE_CODE_WOBBLY_TOUCAN",
       "CLAUDE_CODE_WORKER_EPOCH",
-      "CLAUDE_CODE_WORKFLOWS",
-      "CLAUDE_CODE_WORKFLOW_LAUNCH_SHA256",
-      "CLAUDE_CODE_WORKFLOW_PROMPT_PROVENANCE",
-      "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTS",
-      "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENS",
-      "CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL",
-      "CLAUDE_CODE_WORKSPACE_HOST_PATHS",
-      "CLAUDE_CODE_YOU_SHOULD_KNOW_AUTO_SEND"
+      "CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL"
     ],
     "changelogReviewQueue": [
       {
-        "bulletSha256": "32bddf60e26b1c11bdda9a2e9f784135a978aa55e9c822d33556a762890c1c7c",
+        "bulletSha256": "e4af5ff2bb00261d6b5f9eda30a52b1d3db073c6db395b120f3db7f839053430",
         "sourceLine": 5
       },
       {
-        "bulletSha256": "77c7f66ead6783cbb9310784ee676312064154afc9f8c54deb1393e0dffb9718",
+        "bulletSha256": "0fabfa3ca9c8bb45a2418e4a32cf70e73ccce0f542b5c3a7c5f8e62ec14db9f1",
         "sourceLine": 6
       },
       {
-        "bulletSha256": "9af4e883b54450526911b21eeabd45e8522bc8e0ba4e347dadf499aac2ba81a5",
+        "bulletSha256": "a41852637514dfc2502f20e71938cc8243e614acc9ddc58d72295d5c345bc04d",
         "sourceLine": 7
       },
       {
-        "bulletSha256": "d1bb0d4aafb481d48072d6a8e15f3cbe4014c6197118308f5770c1c88f64a6ba",
+        "bulletSha256": "072c6ac3c8c7186f73359e84b0b4adf46f97ed24901ed456cca6b1bd3c0483a4",
         "sourceLine": 8
       },
       {
-        "bulletSha256": "4e488747443a05d6d02e50907e2709f3f75ff9adff4846e15cafbff6066a3b82",
+        "bulletSha256": "61371ecc5e1be5a6820cf459495a357c4b178061f83501bfd4a64936e68dddda",
         "sourceLine": 9
       },
       {
-        "bulletSha256": "aeb9bf5b64c7c76110321fcc16309a9c30f99ac2999f423c998e9c41a93baf11",
+        "bulletSha256": "415c371fea0dd78f750bb0dbb70d5dae9e7c8d3aaaf7e087835ba74c13fe6213",
         "sourceLine": 10
       },
       {
-        "bulletSha256": "697537b9cbe7db5899f39ff8532359b2a83a951f93fe24d414986868bcef899a",
+        "bulletSha256": "0744af8a2bc50506214cfe7d027b69a9a350b869d3156c66aac26a34f7c1f861",
         "sourceLine": 11
       },
       {
-        "bulletSha256": "c210d97a63c720372c39a91cbafdfc611137901bd0d88ade484b6d5ffdd9da68",
+        "bulletSha256": "f560214947078cb8b117d604ea083b2004ef3029413a64577132d74f2d33e1b8",
         "sourceLine": 12
       },
       {
-        "bulletSha256": "b3838d970c0a024bd3ac31ece36c9f6d7793496ef71d4ea4786e4704f64b8880",
+        "bulletSha256": "b156cdf105013049d19e3491e874242aefe68028c435221f4fd38fd44f3f6721",
         "sourceLine": 13
       },
       {
-        "bulletSha256": "1d0f94843176c480d50818ddf2f19592b810acf48010e13f6dc0376ebbc78dce",
+        "bulletSha256": "ec45ab4efedaf01bfa2158532c3a654d944a7ab2c8ee961395b19eb19867ed69",
         "sourceLine": 14
       },
       {
-        "bulletSha256": "1bd3b862f9fa411b3762d1048e691392d7c9f92135d6c1cf913adfb6c19b378d",
+        "bulletSha256": "f7965f311b5fe91801a9bd62c8e97db1be4dae2281073110c2ce0977439ae70b",
         "sourceLine": 15
       },
       {
-        "bulletSha256": "6e67d135a4d7ddf322343ca83ac8439b517b61d242789a1ee07c8ae0e4b95db0",
+        "bulletSha256": "d54754551424167c195707e6ec6a73b553c93060baf039331a4c5f83f857e5e6",
         "sourceLine": 16
       },
       {
-        "bulletSha256": "cf99f10841574c30b8e0aa1854f0c1a277f92c3211bda3d2933ff0a6687f3854",
+        "bulletSha256": "58db360b1446a142a783aad6208bc05ea7e351ca73dfbeef7497c63332848215",
         "sourceLine": 17
       },
       {
-        "bulletSha256": "17fd67e2852f3e2f79d28277bb2c0b3e3b399ac1345585b5782bbe23d416f076",
+        "bulletSha256": "edfa0475596c22f95db6b80f849f99a12c0340dd5054d4dbd24a8579ce8cf277",
         "sourceLine": 18
       },
       {
-        "bulletSha256": "dd2e059501babd638f11e19b1cb52d338d5735a9cba6e1dede0ce18f939e3fd7",
+        "bulletSha256": "368486488200a4c300ed0bb2fc23aa3cd2c3625a7ce624c9049c92939a3a2939",
         "sourceLine": 19
       },
       {
-        "bulletSha256": "d5660af0b9dc69ee505bebeb9e87376560012f6399eaa154d86d36a92533b837",
+        "bulletSha256": "19478c821b7c928b0f156420a2e536925961032a7ebfad875056942a18ac6923",
         "sourceLine": 20
       },
       {
-        "bulletSha256": "83fcc03ec024d78614356f196bdb2371d62d6d69c480db6a2ad8ac17381219c1",
+        "bulletSha256": "6a570f10a8395cbc3e741386f6b66b1e24aca842619803163b3b8aa9acb4cb50",
         "sourceLine": 21
       },
       {
-        "bulletSha256": "a7360b03cb7203a73c07f1def8067a25580632702e4551a7a89fa663730241f6",
+        "bulletSha256": "06c9dda9050ae37c3a9fbed06f6a9ddd60e88d4e36edfb5450bb2f1cbd14f92d",
         "sourceLine": 22
       },
       {
-        "bulletSha256": "fc43faaed8461516c741962283612d616a633b3e90965858b0d12398598ec58f",
+        "bulletSha256": "2d8e25644b4dabc00aad2d3d1605e8ab0b3f68c01309527e5fcafe2db2a6f4b1",
         "sourceLine": 23
       },
       {
-        "bulletSha256": "ef70967c2679c822a0a8016de5ddc3df70aa4709df73d7b2083307fdf27034f1",
+        "bulletSha256": "9358dc1163db752d0e1682da5ad5852642828b705b855ba13ec167e7a0aaef35",
         "sourceLine": 24
       },
       {
-        "bulletSha256": "e45005b722a27e89323501fb08efd8e381353f907ea324308c966b8cbe49073f",
+        "bulletSha256": "0c8d55eedb853cffc5ac8d5dd8febf2f9e4a7b60a671b023b22e8dc33164da89",
         "sourceLine": 25
       },
       {
-        "bulletSha256": "ec8e993456dffa1b8325af6e11328650f6ba2d40ae0f6cf3f481ba1173ba1e80",
+        "bulletSha256": "9703b693e9afe40b7b84ef69e107a97d3d32fdbfe56762018b043c35f1d75194",
         "sourceLine": 26
       },
       {
-        "bulletSha256": "ada5c6f925d8b96a325b80ca47e51149b443f11e4cd590db5aeca62dae06acd1",
+        "bulletSha256": "68bb70ed3677a45b1fe6b9703feb37f06112dae8e4b9eb522f06beb2677341e1",
         "sourceLine": 27
       },
       {
-        "bulletSha256": "01936a0be76f14fbe74f8e08387f0583e87a16ed808ffbb02135e2c01075604f",
+        "bulletSha256": "63cbb8a766c69efee9051aba5c9778a5692855f29ea2afa83e37b8bad78b7450",
         "sourceLine": 28
       },
       {
-        "bulletSha256": "d29451bd7023985a95ddda9480e5eb0ad76edd5c8c5b4bd1074c673b49f31fb1",
+        "bulletSha256": "8efac56a8ceeca4bfbb0b5683678ac1523d9e38a048b3c50b6caf669ec5e72b1",
         "sourceLine": 29
       },
       {
-        "bulletSha256": "0148d2c4a58eb096e2da96a604f4c21b5b177fbf00989020386a42adb3d4f8d7",
+        "bulletSha256": "292d1c3709498e809dccd7eb60488b4e1af4c2c554076f4282ef1941b6536c1c",
         "sourceLine": 30
       },
       {
-        "bulletSha256": "89f8645ec3d08b5794e58564aa4a282d4d713e4b2d8d391fd249099872f9fbb3",
+        "bulletSha256": "b38659eaa5537a223e4932a724730b549d5a67a35faa5cb4da55552e593c8ab1",
         "sourceLine": 31
       },
       {
-        "bulletSha256": "1d5eb709fd28ff0877a2ca63ae6824646ab2df252a099e451d5a383a5dc60b07",
+        "bulletSha256": "61af39abfd2f19387e8ad0414b8bcd806958ff0dffdb1a4f73655b1eb3f69bd0",
         "sourceLine": 32
       },
       {
-        "bulletSha256": "5ee0c6a5810bac7979c4c24eee4d8a664775b421c5e5b6d104dca51e07febb3a",
+        "bulletSha256": "269b994d562e363bc0fb796ef22a9d0701c5c855c1c8c2ca68443b5053c78452",
         "sourceLine": 33
       },
       {
-        "bulletSha256": "5a4ce63639709bfd4885adaaac07f1791200d3131bcb73a48617557b69b5bbab",
+        "bulletSha256": "6af3da481c15b9eb0bbaaecb4ec426138dec84fbe2f496ed09a7e7d43cf31515",
         "sourceLine": 34
       },
       {
-        "bulletSha256": "91e5367c4c639f259fd1989a5838284417e1437a872aeb8b65d01e39338348a9",
+        "bulletSha256": "ad3e529af55d2bfa8941b7081c76e09f70766db647e22979a18f1af3e4997e7a",
         "sourceLine": 35
       },
       {
-        "bulletSha256": "c2efe0ca945bb44548bf43b0ca3f6ee312da21324bb84645c08eaeaedd16cb7f",
+        "bulletSha256": "7a813008e8086f70c2abec9574cc51fe2d72d7f77cac8dc5ead9697ecb315ef9",
         "sourceLine": 36
       },
       {
-        "bulletSha256": "026eb3f002315a694e5cba07117f75c3443d30f3096a18df60ea078844bd1c68",
+        "bulletSha256": "18e5995c0f9b28fef51801e741ae4139607bfc727cebaa29ade4fde6e2b69ab3",
         "sourceLine": 37
       },
       {
-        "bulletSha256": "3ad72b62e652e8f1043cc7cd6d85cdbad8f9de6b8a8d2f805b23d7447c38016b",
+        "bulletSha256": "987bec605e89fd9cdaba502ebc1abf3c7edd2a7d9fb0be76a0c893894ce1597b",
         "sourceLine": 38
       },
       {
-        "bulletSha256": "e5ed24b841b9d6051b6415b3d208bf8bcd2a20d4e329b828234bd37e4d61643d",
+        "bulletSha256": "bf3a57beaff4a3ed63eac29973d0d429a3251d48056800f7ba5aad4b556fdc47",
         "sourceLine": 39
       },
       {
-        "bulletSha256": "0929e825543ab080ce8abe48ac39b04a8185f89b949a98b64a2017a9891c0321",
+        "bulletSha256": "1f53583562643309c2329c5c703c3d01708a07d92ec1b638f012a683e0725ba3",
         "sourceLine": 40
       },
       {
-        "bulletSha256": "c25c8b3e2f33a59a557cc74f2f14532a75ef1ae73fdc39b65a1bb4257a432b4b",
+        "bulletSha256": "137d39509743ac20b544a3592bd275b3fa4aacb0616b886eab1dd89e5527038c",
         "sourceLine": 41
       },
       {
-        "bulletSha256": "219885aaa39c71c04754ca2f3c3c73853c465698e215502800ee4c2369dda44c",
+        "bulletSha256": "1b66eeab2907c62f2a438dcd7c33ceec7c91be8b57f9e7d401ea203ce690f75d",
         "sourceLine": 42
       },
       {
-        "bulletSha256": "f0715aa5f91c41bee508b99bc10d2296633aab8d0170e4991ef7f698ac659645",
+        "bulletSha256": "29873edddb8e80d5254170f1b95c879790bdad91d67d6fb74954d3700e58bb5f",
         "sourceLine": 43
       },
       {
-        "bulletSha256": "ce4ac9cbc9e7a3c309127d7233e2350c5a5be8517db8f949ceda68b062a59cb4",
+        "bulletSha256": "9e586d6020ad734b0dde0419c702445723da5750a9847ba3487eea1618feb64b",
         "sourceLine": 44
       },
       {
-        "bulletSha256": "ef1bd46ffc28631b9bd79eaff54e620b1b667792052243111fb0894c08eb394a",
+        "bulletSha256": "f195d35fc454fcd6229f41cb4dac99caaa494d13430973d68de664ecd86b4898",
         "sourceLine": 45
       },
       {
-        "bulletSha256": "2173a76e4d5c358ee6dd25cd2987aacd287d6b4c2626597c8b78ad9a56020dab",
+        "bulletSha256": "bc52b61ac993d44b4fad05efaa60324c3f4d7fd737cfc4f7a14ee13d6865aa21",
         "sourceLine": 46
       },
       {
-        "bulletSha256": "33ec6e88f72d25f70ade8198844cbd259bdc9b092ba9f3b6fdd06aa7f06f3a77",
+        "bulletSha256": "4e57d8e30c13b76c8d943c1b0b4980dc6a1a8e2892f933da497abc189252aea2",
         "sourceLine": 47
       },
       {
-        "bulletSha256": "434b4f3a7ad8d39f0325d8925ee6e8a693a6e2ca3d3b8a858be18374c16003f6",
+        "bulletSha256": "49e2a210421f4e587a951e6fe3a4056ce2d7f4ce2949c5da2f2dc1219c286c7f",
         "sourceLine": 48
       },
       {
-        "bulletSha256": "6f21ce39cfdc7f40207760f9635dfd56d56e3947451787215212b456e75dc173",
+        "bulletSha256": "1b3282edd4debb50495ef50c41d2c1eea09793035acc893a6284e7fc721f5b7d",
         "sourceLine": 49
       },
       {
-        "bulletSha256": "e1f5d855703cd6b1d7c0900a661f031541b901094af8e76009b8a55ad4795b62",
+        "bulletSha256": "9b9c7643670da35ff9dde83edd18297d50a403a7321484eab9badf08e8576767",
         "sourceLine": 50
       },
       {
-        "bulletSha256": "05456429f777a1db4c738b3ef387b9052b61a91d2cd2e350be826520b70d3db4",
+        "bulletSha256": "80a6ebe75540e323e8d407fc7d8e14982b785dfde92b08504ba9b4136f36e2b9",
         "sourceLine": 51
       },
       {
-        "bulletSha256": "2acc20e7314afc7ee2d145e27c824a47eb67a43e988312a97cb0d8e68e22a0b8",
+        "bulletSha256": "c2610a56b779efd505abc4d5acf4d363ff45509bb4b6f08092d3f3d42d5a4161",
         "sourceLine": 52
       },
       {
-        "bulletSha256": "ee016378a1f2f6254e59825a7e890eaf826a582ba20cd762d4ea82f3a92185ed",
+        "bulletSha256": "6cc40fa3f869f9d03489d52c3f6f78afd02487521236d4781e441e7798e2fc3e",
         "sourceLine": 53
       },
       {
-        "bulletSha256": "e0463752325f1e8586af0bdfa53313f3d7d577cd84536662c9ce4609762d2299",
+        "bulletSha256": "4e6ea5ccfbf24ce5c9a01c1ff08e2e31c3dd575e2d5f006ceb86122ec7d2ea04",
         "sourceLine": 54
       },
       {
-        "bulletSha256": "d44b8c03174e3d0fad05f0e229007edb8f239f0f4921103c90130c5cb29ec410",
+        "bulletSha256": "0186f2eaad76b5e65a7bdc32d481d13a0a1b48b5be8596ed09b67e04b3a68f94",
         "sourceLine": 55
       },
       {
-        "bulletSha256": "58ff250a698a2f8b39efa3c115d7fdb113794b5c0b7397cb14b9f57434b43f81",
+        "bulletSha256": "6c660cd40d933d5937881acdb8200113449b52e99915f4b22514b08ac16da9e8",
         "sourceLine": 56
       },
       {
-        "bulletSha256": "a48c4623ec79db86e32d54e726c99da12cf1feb95c2e77c714c09b2ee8511e15",
+        "bulletSha256": "e743fd2d63b4af46f8b0d12378ec3d406dbbf48c83d97808862b07c2315a7bc5",
         "sourceLine": 57
       },
       {
-        "bulletSha256": "42f4167120f9876f9a1c13171c85dd4b5f409e0a5736c7885e422078e365190e",
+        "bulletSha256": "2c53d688b8b99268fd562198b429b3ad65fb140da1c2f225dbbd62b02300560a",
         "sourceLine": 58
       },
       {
-        "bulletSha256": "e88dca220a9caff6d6b9a5d76659fa60722ad26c06d7ab81ab677d0bac60857a",
+        "bulletSha256": "a76e3b0dd43321b67ad4e767120b318d15704c73394920fcc29d94115b5f6b0f",
         "sourceLine": 59
       },
       {
-        "bulletSha256": "edaeb2e25358ab4657f5ac0c01bf23fda827d9a1ee9520ab44723e6e4b7c330e",
+        "bulletSha256": "1f7bbf035b1360a31d9c6d5945999e8614caba3c083caf4b522c35f5b95ae43c",
         "sourceLine": 60
       },
       {
-        "bulletSha256": "df5939cb55606caff34e2df09673bf625cadc163670fa448864c36e753f06fd3",
+        "bulletSha256": "4010c9e93147bb39bd4cc06e2d31c74eece25f78f40890c10151160bf759f008",
         "sourceLine": 61
       },
       {
-        "bulletSha256": "a435f28eb2769cb5c2cd6d60b4101d4b05ae832a039c97ecb2663100a5356065",
+        "bulletSha256": "19e299dba9a65ed013e69a83d31b3a0c97d8dc00df386db305a271e4c1ce70e6",
         "sourceLine": 62
       },
       {
-        "bulletSha256": "13aae834e67047413cee122cc819a0e53ef906ba8af4ac2cba5ee008e32d13e7",
+        "bulletSha256": "58a609a550ea403d41ab32eb34c0a5f624ea2f3f638b2b2012df7e88a0e23adf",
         "sourceLine": 63
       },
       {
-        "bulletSha256": "2ce18fefd457678df426b4f7c70b00f8ddcaea056378f1aeb66426cb89b9c552",
+        "bulletSha256": "962bf46ece4ad478e7dd9cd2ad97f852d447d0c081c5e0363a8f69bce27bd8f9",
         "sourceLine": 64
       },
       {
-        "bulletSha256": "1b68586f6e64013ef7f201ab0f849caf02f6a377e81d82950205d938750c4bf5",
+        "bulletSha256": "37ead3f879f1857d2257c2ea5a76c8a76ebd3bf72dc970d2cd31f7a31d202583",
         "sourceLine": 65
       },
       {
-        "bulletSha256": "f0e3956d54e3e8116ee511689043325cd55635bc8e137cb1988ce11c0439f7de",
+        "bulletSha256": "c37172b84e3f81cf98ef715a9bb64366e53d30876a2a1260529bb200b93bf67b",
         "sourceLine": 66
       },
       {
-        "bulletSha256": "8b9a79e865ab9dbdc00b4592fb1864505e188d081d8ab36bd48187332adc8fee",
+        "bulletSha256": "fc5a3ad7a1be6aadef0aab2b2190339f826c1277966130f9d12725fc5d5aa6d8",
         "sourceLine": 67
       },
       {
-        "bulletSha256": "08347ce6c427a46be58ae959f4f5d9c5a590c1fc35a14d68559d8bab1b7737dc",
+        "bulletSha256": "bc82046d218a81c849cae247901a33f849d733b4032a5ccb61bd6b209b1822a9",
         "sourceLine": 68
       },
       {
-        "bulletSha256": "d0e64770e69fc7f993457d0f77c40be5dc8039ef7777c04f12457e8b79ea5cf2",
+        "bulletSha256": "3d13b4b1281a07858ea63b02db996420fe4a3b06df0b76d379ab5364d133e688",
         "sourceLine": 69
       },
       {
-        "bulletSha256": "d4d3c27e2591e9d4a92eb2162b43a567b4a4c0c2ca720ce4223190eb592a4d2c",
+        "bulletSha256": "9c2d3b1767e582888452577fad9fef31edd44eb94337fff0e282513b824d6d77",
         "sourceLine": 70
       },
       {
-        "bulletSha256": "91cb15259cc2d93f0f2edda8adf1cd6c83339deab6ea3e74ace1c596e22303d4",
+        "bulletSha256": "d0c31b9fa9887c8c45dc7b3f85bdb4b733eb4d9850bc3cdccd5111e947e59edd",
         "sourceLine": 71
       },
       {
-        "bulletSha256": "1526cf64829990cd93309788588b7555c51550053ab32f3fa282815d6914a200",
+        "bulletSha256": "c77e4542a8459e95bf247ccaf9024931a07df7ba5accc84c5bb7e12d28593272",
         "sourceLine": 72
       },
       {
-        "bulletSha256": "e93588b18acbfaa75e3685bf7b68469a90f1737051e1a7d1e88a808a6b9ae968",
+        "bulletSha256": "849ee1d08a7fa7adb1f5300263411df63c11c9e95455f1237b6384f15d8cff4a",
         "sourceLine": 73
       },
       {
-        "bulletSha256": "cb2ad7a36fe66df89084076d1d9ee26c4bbb3c4d42dbe6638ba53405f2a712fc",
+        "bulletSha256": "2ebbafdef5c44f02bc11584e2c328b2124e1d758345f75a23777fe9c4bb0b4b6",
         "sourceLine": 74
       },
       {
-        "bulletSha256": "7078e3bed096d33c71eff96a0c3c7029f3174d6c0f92c377b5bdd74914c766e2",
+        "bulletSha256": "2a8a1000d9c98f0e0886c7cef0b7ab30541b203b759b8fb61c536e8731e1027f",
         "sourceLine": 75
       },
       {
-        "bulletSha256": "4b23383de5ebc04257effbe117cb6c9b254af495d57466b54906c2f39f243dd7",
+        "bulletSha256": "e951a8cce6b0e6ecbc9b303d30e7e99d788f449aec75782bf68220c340530664",
         "sourceLine": 76
       },
       {
-        "bulletSha256": "e4904652f8f6cdddcc89785daa92f07e9f492b08159c2abf4f797e50f65fc5e2",
+        "bulletSha256": "ec1be72f8e163728063798699828f30c303114cd7f5591371b0436dc008321f3",
         "sourceLine": 77
       },
       {
-        "bulletSha256": "c442793de91f1458213102b1aa95b8ad2cc17651f5e060ca62b8f78b8c137b00",
+        "bulletSha256": "9e875b286ae3565dfb0760a9de54e1745dfc89ec3342ef51cc52cc2b511f23e7",
         "sourceLine": 78
       },
       {
-        "bulletSha256": "07389e1e33c6d8bc0c2f5cbef9a80c62f5adae95dd2b0f4f3635f2425312a2fc",
+        "bulletSha256": "7eee586b75683358d3005e77e9817af1eb5f1ba140a01e92d4954393f89cbfda",
         "sourceLine": 79
       },
       {
-        "bulletSha256": "dafaadd6e1f3667c5821fff25a8bba63c60f86eb2d050a78c1d3e04e6190b0e6",
+        "bulletSha256": "d15a5b31d9956d6826462c6ba24251eaafda215931dec448eff3aa13066ae90e",
         "sourceLine": 80
       },
       {
-        "bulletSha256": "e521b54d06f1fde9c3a6897c044892b9f5713358b7a1dcd68a63a489bdb5a8b6",
+        "bulletSha256": "8c367b98df740c7ddaa867e2a9474395c0ae093b22a201b952be2d3f15a358ba",
         "sourceLine": 81
       },
       {
-        "bulletSha256": "4a9f30e43be23d59fa7176b1f174f3f7cd3290db39256b5db74585cf6a1b5bf7",
+        "bulletSha256": "4dc284abc15e9e77beceb86898d0ad973737a21af78e94e810e2071ac8bdedd2",
         "sourceLine": 82
       },
       {
-        "bulletSha256": "991dc053c74d614cadbe7b852fdf68aed9bea4edb7ffa15c93ad0ae42fe668fc",
+        "bulletSha256": "de31b2f89190ec90c6bea158f2fd33e813295b62048f277a766bfed1c30e1754",
         "sourceLine": 83
       },
       {
-        "bulletSha256": "571b560213ff03b5c41d7c88d0242056b322a63f83c567b790743c7f040934fb",
+        "bulletSha256": "ce2364def9452e64ad7d4ef443e813ce59f84c75824d53e9fc6d845c6f52a98b",
         "sourceLine": 84
       },
       {
-        "bulletSha256": "64a79251dee43181ce36875b3464898ecbaa2ebc689fb8ac0a04dcff4f5b2152",
+        "bulletSha256": "aa61a6b7d8e22fe6291c74bed28b1b71e41ef7665a1a1a9e0429a4bc50da2b18",
         "sourceLine": 85
       },
       {
-        "bulletSha256": "355e5382dfbfcd1820e337914ef279d83a230d86a215467cd5eee4f482f1b68a",
+        "bulletSha256": "ab51a9292ff4b9843d6123679afc1fcdc68de3f9a8c9847d6b0d71141b16224d",
         "sourceLine": 86
       },
       {
-        "bulletSha256": "8a37accf1bec9d292bd0cf5868d06e4131b69feb37647e3d12ff1c8c0edcc7b3",
+        "bulletSha256": "a27db63093183e3a665acba9e7eea3b85a776789d83c21929a32a5376a32daf0",
         "sourceLine": 87
       },
       {
-        "bulletSha256": "fb3fd4a04945f2ecd3f0479b1596c218e29cc987a4e08963a739aaa4a071f470",
+        "bulletSha256": "f51881b5a4b90e9c263ae360f2b6b2726fd777e6ba6bb1432bbd73dec8766534",
         "sourceLine": 88
       },
       {
-        "bulletSha256": "2d2124112b47a7501dde5234f8953b16f635caf2ab09e7fdfd3703992fe1e961",
+        "bulletSha256": "0a23444036d9b5aa99490862fb22ec8f93571ee2748a1f99208f9a87f45eb6f6",
         "sourceLine": 89
       },
       {
-        "bulletSha256": "20774c1f9123b804c48fb00eec7ec1fc0c3c6c09ae4e7ba7febde50e9cd4e9f4",
+        "bulletSha256": "630733521bbc6f905dcb1e72295f085a2da825b1968146606c6896a1e89170e7",
         "sourceLine": 90
       },
       {
-        "bulletSha256": "5e087684a36235580a61ac7efc0273f2a732db89f7d2a9597083eb0040da1041",
+        "bulletSha256": "bbdc1660fbb86a681162427bb8be93e9307b922400dbdaf4c90b3852da922101",
         "sourceLine": 91
       },
       {
-        "bulletSha256": "6a580c99e266ed27525406929f909bde90704c17738ce21fee63df572f40558c",
+        "bulletSha256": "606b5220ea92edc90d55f7b4b14f12b1a4cc117a5de47181cd597c5c93c8cdfa",
         "sourceLine": 92
       },
       {
-        "bulletSha256": "8b1f8befdbe55d4eb698645f66ab076cbd356c7b17845f8617f6931d702939ed",
+        "bulletSha256": "a5b388f9aab647d195dfbf5bccc21789299e49d4b3e8eabfa88c81eac816df51",
         "sourceLine": 93
       },
       {
-        "bulletSha256": "524c281ae1606a37395f1eece4a91505c1f5d10142a6a16627fd8d40d7abd275",
+        "bulletSha256": "c3b6f477c688b5f26d55e02dfe3468f5fb54c34369b53140d1ed06d4a40164ab",
         "sourceLine": 94
-      },
-      {
-        "bulletSha256": "0f35df6e07b2fe6adbfc5fe98aed24f8873b83756a298da32d2a8b811c42c0c4",
-        "sourceLine": 95
-      },
-      {
-        "bulletSha256": "864a5aff7fa832d6d8278e61844b07f5cad4e88a1a9a855c5b25264f83b29dac",
-        "sourceLine": 96
-      },
-      {
-        "bulletSha256": "6f07b5e5b24d850e483cb9011d107d244e56e6b5ad6160acb066a73602574fb9",
-        "sourceLine": 97
-      },
-      {
-        "bulletSha256": "1dde1e6127d2e133ac3ce9a1eeeff3cac7977cc7b4934ee70cd544a0856738a4",
-        "sourceLine": 98
-      },
-      {
-        "bulletSha256": "e4d32adf7403fb307a553488afb0dce0d5c6e3e0265e59118621f8c4557c4f7b",
-        "sourceLine": 99
-      },
-      {
-        "bulletSha256": "ac68bc4c1a22aec95dfcd581bec8a703312e35b714a64f848682a97d3d1d0cf5",
-        "sourceLine": 100
-      },
-      {
-        "bulletSha256": "7cf29f552765536e82b8da0ce336981be0a205b70dc30d7968c7e2f56b8cfd2c",
-        "sourceLine": 101
-      },
-      {
-        "bulletSha256": "411c516aed58b5542b5861246ff336a20ea1defac2a89077a2669ab5bd6a7908",
-        "sourceLine": 102
-      },
-      {
-        "bulletSha256": "5a861cf03459a13ebc57349c85476883e777c795df0c4d512822279366097f67",
-        "sourceLine": 103
-      },
-      {
-        "bulletSha256": "b5540101fc54ecc83dfd7c9ca154ddabe957cc69b659d5412eb6ca7038b96192",
-        "sourceLine": 104
-      },
-      {
-        "bulletSha256": "eba64d167a7dd8b4a3192e1e5b049f2c11c26b50c4c31c9d0ec242256b95f109",
-        "sourceLine": 105
-      },
-      {
-        "bulletSha256": "c7b6959c03150c52a01cd9cc5d7f300e9db4e2f02a76fcbabf12315da65c4113",
-        "sourceLine": 106
-      },
-      {
-        "bulletSha256": "b1d93b2ad351df602cffa356067bc2be3bc5ad142f204b8a161f2fead5cffd8a",
-        "sourceLine": 107
-      },
-      {
-        "bulletSha256": "bda89e497dcace71299d8dcc4ca3019c9160040c2d5fbeb05c58db0ee524fc47",
-        "sourceLine": 108
-      },
-      {
-        "bulletSha256": "a75dfea155ca22b0fe1e48331dd3c0c6109f4962063b9ac88782800120f94efa",
-        "sourceLine": 109
-      },
-      {
-        "bulletSha256": "7bfeb5698283812ce5bc827f6f8103a03fdd2c5f7f7da2775559b4cda0b1ccb5",
-        "sourceLine": 110
-      },
-      {
-        "bulletSha256": "ca679d2b3da39407364ff2c18124bd3603e7532311786f1a0ebe10671f8b3987",
-        "sourceLine": 111
-      },
-      {
-        "bulletSha256": "b1077d2c39e7fef8557ce2744a4d1878e6c9b1cf1d48e5b3380776ffcdfe3544",
-        "sourceLine": 112
-      },
-      {
-        "bulletSha256": "978eeb62d300cb8e9c79307deac799fc7c268dee5224e0dc19e68ef81280f7fc",
-        "sourceLine": 113
-      },
-      {
-        "bulletSha256": "bdbdfed9dd28e9deb6b5efbf7265775773673aa6feb9333766a6c64b4cf70069",
-        "sourceLine": 114
-      },
-      {
-        "bulletSha256": "d1e78ec5f22fc7299246d9381b21fdfc7ec4528a37f9a167eb56a78f68b37614",
-        "sourceLine": 115
-      },
-      {
-        "bulletSha256": "c740410fa46f00880ad4118e2cb56a1138377e056016a2550c67c2080373d8a8",
-        "sourceLine": 116
-      },
-      {
-        "bulletSha256": "d62d132255b1c9575b1b201ce959152480e1d7c8f0f5cc1f6c29cf4106fe400d",
-        "sourceLine": 117
-      },
-      {
-        "bulletSha256": "87cc1f0988216847b77303080d419ea4140295dcbdc6b5cc87776617b1e43aea",
-        "sourceLine": 118
-      },
-      {
-        "bulletSha256": "e29bd1f3fb7b5dc6dbd426877bf6166a8554d00aa2a989ee69530549bf8a42ff",
-        "sourceLine": 119
-      },
-      {
-        "bulletSha256": "138b1ced80d05b9f0ec620683c93a3d8714c960e92ee2bd414caf9a02546e325",
-        "sourceLine": 120
-      },
-      {
-        "bulletSha256": "f66880574d1edc77af77d43bcb4c2d05ccfd36afecb66ef0051b879d5639cd93",
-        "sourceLine": 121
-      },
-      {
-        "bulletSha256": "2438647c33d34b4dbf2999f4e9295200d1b344e451551b971ffe372d2135f00f",
-        "sourceLine": 122
-      },
-      {
-        "bulletSha256": "22d84b68e34b2e15929be362f38e4baa89324da0a441501a677021ef222e0f8f",
-        "sourceLine": 123
-      },
-      {
-        "bulletSha256": "f24b6cb03b68d89407eb01d38f6f19b86779b6d232662282e4caa29e6e5bc1b0",
-        "sourceLine": 124
       }
     ],
     "runtimeAcceptedNullOrUnreported": [
@@ -1737,6 +975,7 @@
       "prependPlugins",
       "appendPlugins",
       "allowManagedMcpServersOnly",
+      "desktopMcpServersListScope",
       "disableDirectMcpSkills",
       "disableClaudeAiConnectors",
       "enableAllProjectMcpServers",
@@ -1837,8 +1076,8 @@
       "networkSuppressionRequested": true,
       "credentialsInherited": false,
       "rawOutputRedistributed": false,
-      "configSha256": "000b66e9f78ceae50450c64278430179d50bf6ec730e6cadab8de416cfaf4330",
-      "diagnosticsSha256": "2c806ecb5a8388add99d57751eb5a562e46b1a30fb8fd3bf5df5295b9d426ec9",
+      "configSha256": "e3b63b2fbe7f079f372e745651ea4511d399c9858d2dbcfe2c2fca4568204532",
+      "diagnosticsSha256": "b935530c9b66c8b02154f2e0f9c041387fa548990ea40773bc21de4084d13043",
       "rawOutputExcludedFromDeterministicArtifacts": true,
       "exitCode": 0
     },

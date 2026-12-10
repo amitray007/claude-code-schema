@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.337",
+  "claudeCodeVersion": "2.1.341",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -112,11 +112,13 @@
     "CLAUDE_CODE_CLIENT_KEY_PASSPHRASE",
     "CLAUDE_CODE_CONFIG_LOCK_WAIT_MS",
     "CLAUDE_CODE_CONNECT_TIMEOUT_MS",
+    "CLAUDE_CODE_CUSTOM_HEADERS_HELPER_TTL_MS",
     "CLAUDE_CODE_DEBUG_LOGS_DIR",
     "CLAUDE_CODE_DEBUG_LOG_LEVEL",
     "CLAUDE_CODE_DISABLE_1M_CONTEXT",
     "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING",
     "CLAUDE_CODE_DISABLE_ADVISOR_TOOL",
+    "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES",
     "CLAUDE_CODE_DISABLE_AGENT_VIEW",
     "CLAUDE_CODE_DISABLE_ALTERNATE_SCREEN",
     "CLAUDE_CODE_DISABLE_ARTIFACT",
@@ -164,12 +166,14 @@
     "CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION",
     "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
     "CLAUDE_CODE_DISABLE_SHIP",
+    "CLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECK",
     "CLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTS",
     "CLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPT",
     "CLAUDE_CODE_DISABLE_TERMINAL_TITLE",
     "CLAUDE_CODE_DISABLE_THINKING",
     "CLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECK",
     "CLAUDE_CODE_DISABLE_ULTRATHINK",
+    "CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR",
     "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT",
     "CLAUDE_CODE_DISABLE_VIRTUAL_SCROLL",
     "CLAUDE_CODE_DISABLE_WEB_FETCH",
@@ -536,28 +540,16 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282",
+    "binarySha256": "7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
-    {
-      "name": "ANTHROPIC_API_HOST",
-      "documented": false
-    },
     {
       "name": "ANTHROPIC_API_KEY",
       "documented": true
     },
     {
-      "name": "ANTHROPIC_ASSETS_HOST",
-      "documented": false
-    },
-    {
       "name": "ANTHROPIC_AUTH_TOKEN",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_AWS_API_KEY",
       "documented": true
     },
     {
@@ -585,10 +577,6 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_BEDROCK_SERVICE_TIER",
-      "documented": true
-    },
-    {
       "name": "ANTHROPIC_BETAS",
       "documented": true
     },
@@ -605,18 +593,6 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_CUSTOM_MODEL_OPTION_NAME",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_CUSTOM_MODEL_OPTION_SUPPORTED_CAPABILITIES",
-      "documented": true
-    },
-    {
       "name": "ANTHROPIC_DEFAULT_",
       "documented": false
     },
@@ -625,43 +601,7 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_DEFAULT_FABLE_MODEL_DESCRIPTION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_FABLE_MODEL_SUPPORTED_CAPABILITIES",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_FABLE_MODEL_SUPPORTED_CAPABILITIES4",
-      "documented": false
-    },
-    {
       "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL_DESCRIPTION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL_SUPPORTED_CAPABILITIES",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_HAIKU_MODEL_SUPPORTED_CAPABILITIES3",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_MODEL",
       "documented": true
     },
     {
@@ -669,35 +609,11 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_OPUS_MODEL_SUPPORTED_CAPABILITIES",
-      "documented": true
-    },
-    {
       "name": "ANTHROPIC_DEFAULT_SONNET_MODEL",
       "documented": true
     },
     {
-      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL_DESCRIPTION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIES",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_ENVIRONMENT_ID",
+      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIESVERTEX_REGION_CLAUDE_4_7_OPUSVERTEX_REGION_CLAUDE_5_OPUS",
       "documented": false
     },
     {
@@ -726,14 +642,6 @@
     },
     {
       "name": "ANTHROPIC_FOUNDRY_RESOURCE",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_GOOGLE_CLOUD_BASE_URL",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_GOOGLE_CLOUD_LOCATION",
       "documented": true
     },
     {
@@ -769,35 +677,7 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_SCOPE",
-      "documented": false
-    },
-    {
       "name": "ANTHROPIC_SECRET_PLACEHOLDER_",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_SERVICE_ACCOUNT_ID",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_SESSION_ID",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_SMALL_FAST_MODEL",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_SMALL_FAST_MODEL_AWS_REGION",
-      "documented": true
-    },
-    {
-      "name": "ANTHROPIC_TELEMETRY_GROUP",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_TIER_NAMES",
       "documented": false
     },
     {
@@ -805,47 +685,19 @@
       "documented": false
     },
     {
-      "name": "ANTHROPIC_VERTEX_BASE_URL",
-      "documented": true
+      "name": "ANTHROPIC_UNIX_SOCKETANTHROPIC_AUTH_TOKEN",
+      "documented": false
     },
     {
       "name": "ANTHROPIC_VERTEX_PROJECT_ID",
       "documented": true
     },
     {
-      "name": "ANTHROPIC_WEBHOOK_SIGNING_KEY",
-      "documented": false
-    },
-    {
       "name": "ANTHROPIC_WORKSPACE_ID",
       "documented": true
     },
     {
-      "name": "ANTHROPIC_WORK_ID",
-      "documented": false
-    },
-    {
-      "name": "ANTHROPIC_WORK_SECRET",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ACCESSIBILITY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ACCOUNT_TAGGED_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ACCOUNT_UUID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ACTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ACT_DONT_REDERIVE",
+      "name": "ANTHROPIC_WORK_IDANTHROPIC_WORK_SECRET",
       "documented": false
     },
     {
@@ -853,63 +705,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ADDITIONAL_PROTECTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENTS_MD_ROWS_EVERY_PROCESS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_PROGRESS_SUMMARIES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_PROXY_GH_SHIM",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_PROXY_GIT_CONFIG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_PROXY_GIT_HOSTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_RULE_DISABLED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AGENT_VIEW_RELAUNCH",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ALLOW_OTHER_MODELS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ALTGR_AS_TEXT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ALT_SCREEN_FULL_REPAINT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ALWAYS_ENABLE_EFFORT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_AMBER_ASTROLABE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_API_BASE_URL",
       "documented": false
     },
     {
@@ -921,11 +717,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_APPEND_PROMPT_HEAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARG_KEY_SHAPE",
+      "name": "CLAUDE_CODE_ARGS_FROM_ENV",
       "documented": false
     },
     {
@@ -933,143 +725,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ARTIFACTS_API_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACTS_API_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_ASK_FIRST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_ASSETS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_ASSET_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_AUTO_OPEN",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_COMMENTS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_COMMENTS_AUTOREACT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK_FIXED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_COMMENT_RESPONDER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_DB",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_DB_STR_REPLACE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_DELETE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_FD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_FRESH_READ",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_HOT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_INHERITED_TYPE_GRANT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_LIVE_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_LIVE_WATCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_MCP",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ARTIFACT_MULTI_FILE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_OPENING_PREFETCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_OPEN_ACTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_PATH_PIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_PIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_PRESENCE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_PUBLISH_EDITS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_QUICKSTART",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_REPL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_SHARE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_SHARE_PROBE_REUSE_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_START_KIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_SYNC_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_TOOLSET",
       "documented": false
     },
     {
@@ -1081,38 +737,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ARTIFACT_TYPE_CLOUD_CREATE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_VERIFY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_VERSIONS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ARTIFACT_VIEWER_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ASKED_BY_CODE_TAB",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ATTACHMENTS_BY_PATH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ATTACHMENTS_IN_USER_DATA",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ATTRIBUTION_ANNOUNCEMENT",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ATTRIBUTION_HEADER",
       "documented": true
     },
@@ -1121,140 +745,16 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ATTRIBUTION_STATUS_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTH_FAIL_EXIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTOMOUNT_ROOTS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_AUTOUPDATER_DISABLED_BY_HOST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_BACKGROUND_TIMEOUT_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_AUTO_COMPACT_WINDOW",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_CONNECT_IDE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_ARTIFACT_CONSENT_RULE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_OVERLAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFIER_TOOL_CALLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFY_ASK_USER_QUESTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_CLASSIFY_EDITS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_COMPACT_THREAD_RULE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_EDIT_REMOVAL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_EDIT_REMOVAL_CAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_REPLY_TURN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_EMAIL_SENDER_TURN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_EXTERNAL_PERMISSIONS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_FULL_CONTEXT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_LIMIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_TOOL_CALL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_GIT_STATUS_UPLOADS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_HEARTH_MEMBER_RELAY_ROWS",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_AUTO_MODE_MODEL",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_AUTO_MODE_OUTCOME_CODES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_PRIOR_ASSISTANT_CONTEXT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_REMOTE_BROWSER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_REPO_VISIBILITY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_SEGMENTED_TRANSCRIPT",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_AUTO_MODE_SERVER",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_TEMPERATURE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_HELD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_AUTO_MODE_THREAD_ASK_OWN_WORK",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_AUTO_MODE_TIER",
@@ -1269,167 +769,11 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_BASALT_COVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BASE_REF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BASE_REFS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BASH_EDIT_DIFF",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_BASH_OUTPUT_AUDIENCE_NOTE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BASH_SANDBOX_SHOW_INDICATOR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BENCH_LIVE_COUNTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BG_CLASSIFIER_MODEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BG_TASKS_REPORT_RUNNING",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_BISON_CAIRN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BLOCKING_LIMIT_OVERRIDE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BREEZY_HORIZON",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_ARTIFACT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_AUTO_DEFAULT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_CLI_ENTRYPOINT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_HELD_TO_AUTO",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_MACHINE_SETTINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_PROJECTS_ENTRYPOINT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_CHILD_START_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_MCP_CARRIER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_OWNER_ACCOUNT_UUID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_OWNER_ORG_UUID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_PROMPT_SHA256",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_SESSION_ID",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_SETTINGS_BINDING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIDGE_SOURCE_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIEF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BRIEF_UPLOAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BS_AS_CTRL_BACKSPACE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_BUBBLEWRAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_BYOC_ENABLE_DATADOG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CALM_MOCHI",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_AFFINITY_KEY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EARLY_PLUGINS_SYNC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EARLY_REMOTE_CONNECT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EARLY_SKILLS_SYNC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EARLY_SYNC_AFTER_SETTINGS_REFUSAL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_EVENT_FLUSH_POLICY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_CCR_FOLD_FIRST_TURN_RESCAN",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_CCR_LONG_POLL",
+      "name": "CLAUDE_CODE_CCR_FOLD_FIRST_TURN_RESCANMONO_PATHC",
       "documented": false
     },
     {
@@ -1437,15 +781,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_CCR_OWN_CONNECTION_POOL",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_CCR_REQUESTS_BY_FETCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONS",
       "documented": false
     },
     {
@@ -1457,48 +793,16 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_CCR_SURFACE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CCR_WORKER_SOCKET",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_CERT_STORE",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_CFC_REFUSED",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_CHILD_ENV_",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_CHILD_NOTES_DIR",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_CHILD_SESSION",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_CHROME_LATE_MCP_SERVER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CHROME_MCP_ORG_DENIED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CHROME_SIDE_PANEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CLASSIFIER_SUMMARY",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_CLIENT_",
@@ -1517,26 +821,6 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_CLIENT_KEY_PASSPHRASE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_CLOUD_SESSION_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COLD_COMPACT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COLD_COMPACT2",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COMPILED_ACORN",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_CONFIG_LOCK_WAIT_MS",
       "documented": true
     },
@@ -1545,155 +829,19 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_CONFIG_WATCH_EVENTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CONNECT_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_CONTAINER_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COORDINATOR_EXTRA_TOOLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COORDINATOR_FORCE_WORKER_INHERIT_MODEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COORDINATOR_MODE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COORDINATOR_PROPAGATE_NESTED_MEMORY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COORDINATOR_SKILL_GUIDANCE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_COUNT_GARBAGE_COLLECTIONS",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_COWORK_FRAME_ARTIFACTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COWORK_GUEST_WRITES_CONFIG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COWORK_PLUGIN_SKILL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COWORK_SAVE_CARDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COWORK_SHELL_CHECK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_COZY_TEAPOT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CRYPTIC_HORIZON",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_CURRIED_TRINKET",
-      "documented": false
+      "name": "CLAUDE_CODE_CUSTOM_HEADERS_HELPER_TTL_MS",
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_CUSTOM_OAUTH_URL",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_DAEMON_COLD_START",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DAPPER_CUPCAKE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DATADOG_FLUSH_INTERVAL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DD_ERROR_TRACKING_FLUSH_INTERVAL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DEBUG_LOGS_DIR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DEBUG_LOG_LEVEL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DEBUG_REPAINTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DEEP_TWILIGHT",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DESIGN_OAUTH_CLIENT_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_APP_VERSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_CONNECTOR_NAMES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_MESSAGE_CARD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_MODE_FROM_RECORD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_RESULT_FIRST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_SKILLS_PLUGIN_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_SKILL_SWITCHES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DEV_RAW_CHANGELOG_URL",
       "documented": false
     },
     {
@@ -1709,24 +857,8 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ADMIN_ENV_UNION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ADVISOR_TOOL",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_DISABLE_AGENT_VIEW",
@@ -1741,47 +873,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_ATTACHMENTS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ATTRIBUTION_BASELINE_REUSE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ATTRIBUTION_CROSS_REPO",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_AUTH_REFRESH_LOCK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_AUTO_MEMORY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_AWAITING_USER_IDLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS0",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_DEFAULT",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_GUARD",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_BG_EXIT_HANDOFF",
       "documented": true
     },
     {
@@ -1789,139 +881,15 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_BG_STABLE_PATH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_BOOT_IDLE_REPORT",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_BUNDLED_SKILLS",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_CFC_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_CLAUDE_API_SKILL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_CLAUDE_CODE_SKILL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_CLAUDE_MDS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_CRON",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_DANGEROUS_RM_TIMEOUT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_DESKTOP_SHIP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_DIR_",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_EARLY_KEY_GUARD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_EMPTY_CLASSIC_DISPATCH_SKIP",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_EXPLORE_INHERIT_CAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_FAST_MODE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_FEATURE_FLAGS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_FILE_CHECKPOINTING",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_FILE_MENTIONS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_HELD_MESSAGE_RECOGNITION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_HOME_SETTINGS_SEED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_HOOK_FORWARDING",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_HTTPS_AGENT_KEEPING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_INLINE_SHELL_RM_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_IN_PLACE_DELTAS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_LAUNCHER_SIGN_IN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_LAUNCH_COMPOSER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_LAYOUT_CHECK",
       "documented": false
     },
     {
@@ -1929,75 +897,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MCP_TASKS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MEMORY_BULK_INFLATE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MEMORY_MASS_DELETE_HOLD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MEMORY_PERIODIC_RESYNC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MEMORY_RO_UNSAVED_NOTICE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MEMORY_STREAM_LIST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MODEL_ACCESS_FALLBACK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MOUNTED_DRIVE_RM_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MOUSE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MOUSE_CLICKS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_MTLS_RELOAD_ON_STALE_CONNECTION",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_NESTED_CHAIN_IDLE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_NESTED_SESSION_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_NESTED_USER_REPAIR",
       "documented": false
     },
     {
@@ -2005,247 +905,39 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_NONSTREAMING_FALLBACK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_NOTIFICATION_PRESENCE_CHECK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ORG_MEMORY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_OTEL_EVENT_SKIP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_PERMISSION_PROMPT_NOTIFY_HOOKS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_PLUGIN_FORWARDING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POLICY_SKILLS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POOLED_CONNECTION_IDLE_LIMIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_PROACTIVITY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_PROXY_SCHEME_REPAIR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_QUIET_BACKGROUND_WAIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_REDIRECT_CHECK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_REFUSAL_FALLBACK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_REFUSAL_RETRY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_RESPONSE_COMPARISON",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIP",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_DISABLE_SHIP",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_STARTUP_WORK_GATE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_STOP_OF_HELD_MESSAGES",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTS",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_SUBAGENT_HANDBACK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_SUBAGENT_NAMES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_TERMINAL_TITLE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_THINKING",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_TURN_HANDOFF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_ULTRATHINK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_VIRTUAL_SCROLL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_VITALS_EMITTER",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DISABLE_WEB_FETCH",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_WINDOWS_SHELL_LAUNCHER",
-      "documented": true
+      "name": "CLAUDE_CODE_DISABLE_WEB_FETCHCLAUDE_CODE_DISABLE_WINDOWS_SHELL_LAUNCHERCLAUDE_CODE_DISABLE_WORKFLOWSCLAUDE_CODE_EDITOR_CODELIVERYCLAUDE_CODE_ELEGANT_MEADOWCLAUDE_CODE_ELEGANT_MISTCLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPTCLAUDE_CODE_ENABLE_AWAY_SUMMARYCLAUDE_CODE_ENABLE_BACKGROUND_PLUGIN_REFRESHCLAUDE_CODE_ENABLE_BG_SHELL_PRESSURE_REAPCLAUDE_CODE_ENABLE_CFCCLAUDE_CODE_ENABLE_DESIGN_SYNCCLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOLCLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTELCLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMINGCLAUDE_CODE_ENABLE_LAUNCH_COMPOSERCLAUDE_CODE_ENABLE_MENU_KIND_LANESCLAUDE_CODE_ENABLE_PROMPT_SUGGESTIONCLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLSCLAUDE_CODE_ENABLE_REMOTE_RECAPCLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTINGCLAUDE_CODE_ENABLE_SHARE_BUNDLECLAUDE_CODE_ENABLE_TASKSCLAUDE_CODE_ENABLE_TODO_TOOLSCLAUDE_CODE_ENABLE_TOKEN_USAGE_ATTACHMENTCLAUDE_CODE_ENABLE_WRAP_UPCLAUDE_CODE_ENABLE_XAACLAUDE_CODE_EVAL_INTERVIEW_SESSIONCLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONSCLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMSCLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTSCLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INITCLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHECLAUDE_CODE_FIZZY_GROVECLAUDE_CODE_FLEETVIEW_SIMPLECLAUDE_CODE_FORCE_MID_CONVERSATION_SYSTEMCLAUDE_CODE_FORCE_SESSION_PERSISTENCECLAUDE_CODE_FORCE_STRIKETHROUGHCLAUDE_CODE_FORCE_TERMINAL_IMAGESCLAUDE_CODE_FORCE_WINDOWS_CREDMANCLAUDE_CODE_FORK_EACH_MESSAGECLAUDE_CODE_FORK_SUBAGENTCLAUDE_CODE_FORWARD_SUBAGENT_TEXTCLAUDE_CODE_FORWARD_USER_INTENTCLAUDE_CODE_GATEWAY_HINT_HEADERSCLAUDE_CODE_GB_DISK_CACHE_WHEN_TELEMETRY_OFFCLAUDE_CODE_GENTLE_PARASOLCLAUDE_CODE_GLOB_HIDDENCLAUDE_CODE_GLOB_NO_IGNORECLAUDE_CODE_GROWTHBOOK_KICK_FROM_INITCLAUDE_CODE_GROWTHBOOK_KICK_ON_WARM_CACHECLAUDE_CODE_HARBOR_KITE_PACING_OFFCLAUDE_CODE_HARBOR_KITE_CLOUDCLAUDE_CODE_HARMONIC_RIDDLECLAUDE_CODE_HIDE_CWDCLAUDE_CODE_HOOKS_SAME_THREADCLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDSCLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCPCLAUDE_CODE_HOST_GUARDS_SETUP_TERMINALCLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFFCLAUDE_CODE_HOST_KEEPS_PROJECT_CONFIGCLAUDE_CODE_HOST_KEPT_ENVCLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFFCLAUDE_CODE_HOST_SCHEDULED_RUNCLAUDE_CODE_HUMBLE_HAMMOCKCLAUDE_CODE_IDE_SKIP_AUTO_INSTALLCLAUDE_CODE_IDE_SKIP_VALID_CHECKCLAUDE_CODE_INCLUDE_PARTIAL_MESSAGESCLAUDE_CODE_INDEXED_SALAMANDERCLAUDE_CODE_INLINE_TOOLSCLAUDE_CODE_JOYFUL_DOVECLAUDE_CODE_JUNIPER_SUNDIALCLAUDE_CODE_KB_COHESION_FIXESCLAUDE_CODE_LANTERN_PRISMCLAUDE_CODE_LARCH_CISTERNCLAUDE_CODE_LINKED_SPINDLECLAUDE_CODE_LOOKING_GLASSCLAUDE_CODE_MANAGED_CONFIG_PREFETCHCLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUPCLAUDE_CODE_MEMORY_PUSH_DELETE_MODECLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTLCLAUDE_CODE_MODEL_CAPABILITIESCLAUDE_CODE_NANKEEN_KESTRELCLAUDE_CODE_NATIVE_APP_BUNDLECLAUDE_CODE_NATIVE_CURSORCLAUDE_CODE_NEW_INITCLAUDE_CODE_NEW_PAINTERCLAUDE_CODE_NEW_RENDERERCLAUDE_CODE_NEW_VIRTUAL_LISTCLAUDE_CODE_NONBLOCKING_STDOUTCLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFYCLAUDE_CODE_NO_FLICKERCLAUDE_CODE_OWNER_TYPING_WAKE_ATCLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATECLAUDE_CODE_PARSED_WILLOWCLAUDE_CODE_PEPPY_STARLIGHTCLAUDE_CODE_PEWTER_OWL_TOOLCLAUDE_CODE_PLAN_MODE_REQUIREDCLAUDE_CODE_PLUGIN_BINARY_ASSETSCLAUDE_CODE_PLUGIN_DIR_WATCHCLAUDE_CODE_PLUGIN_KEEP_MARKETPLACE_ON_FAILURECLAUDE_CODE_PLUGIN_PREFER_HTTPSCLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINTCLAUDE_CODE_PLUGIN_USE_ZIP_CACHECLAUDE_CODE_POLISHED_DEWDROPCLAUDE_CODE_POLL_EVENTSCLAUDE_CODE_POLL_EVENT_DECLARATIONSCLAUDE_CODE_POWERSHELL_RESPECT_EXECUTION_POLICYCLAUDE_CODE_PROACTIVECLAUDE_CODE_PROJECTS_FEATURE_FLAGSCLAUDE_CODE_PROJECTS_SESSIONCLAUDE_CODE_PROMPT_CACHE_TTLCLAUDE_CODE_PROPAGATE_TRACEPARENTCLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLLCLAUDE_CODE_QUIET_GIRAFFECLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALLCLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULESCLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOSTCLAUDE_CODE_REMOTE_TOOLS_FORWARDCLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDEDCLAUDE_CODE_REMOTE_TOOLS_LINKED_MACHINECLAUDE_CODE_REMOTE_TOOLS_MCP_ONLYCLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGINCLAUDE_CODE_REMOVE_PROMPT_STRINGSCLAUDE_CODE_REPLY_GATE_POLICYCLAUDE_CODE_REPORT_FINDINGSCLAUDE_CODE_RIPPLING_TULIPCLAUDE_CODE_RUSTLING_PIXELCLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WINCLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONECLAUDE_CODE_SENDS_VIA_SESSION_SERVICECLAUDE_CODE_SEND_FEEDBACKCLAUDE_CODE_SESSION_ATTENDEDCLAUDE_CODE_SHINY_FOUNTAINCLAUDE_CODE_SHOW_HIDDEN_CHARACTERSCLAUDE_CODE_SILENT_TURN_REMINDER_SECONDSCLAUDE_CODE_SILENT_TURN_REMINDER_TEXTCLAUDE_CODE_SILENT_TURN_REMINDER_TURNSCLAUDE_CODE_SKILL_PROPOSALSCLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERSCLAUDE_CODE_SKIP_PLUGIN_MCP_BUNDLESCLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPTCLAUDE_CODE_SKIP_PROJECT_BACKFILLCLAUDE_CODE_SKIP_PROMPT_HISTORYCLAUDE_CODE_SKIP_REPO_UPLOADCLAUDE_CODE_SNAPPY_PELICANCLAUDE_CODE_SORTED_OTTERCLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILECLAUDE_CODE_STARTER_READS_FOLDER_SETTINGSCLAUDE_CODE_STARTER_SAVES_NOTHINGCLAUDE_CODE_STELLAR_DRIFTCLAUDE_CODE_STOP_ON_UNUSABLE_PROFILECLAUDE_CODE_STREAMED_BUMBLEBEE_TEXTCLAUDE_CODE_STREAM_SUBAGENT_TOOL_INPUTCLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPTCLAUDE_CODE_SUBAGENT_CONFIG_WARNINGCLAUDE_CODE_SUBAGENT_HISTORYCLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTLCLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOTCLAUDE_CODE_SUPPRESS_SESSION_ATTRIBUTIONCLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_CONCURRENCYCLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MSCLAUDE_CODE_SYNC_SKILLS_INSTALL_TIMEOUT_MSCLAUDE_CODE_TAG_ISMETA_MESSAGESCLAUDE_CODE_THINKING_DISPLAY_UPDATESCLAUDE_CODE_THINKING_RESUMPTIONCLAUDE_CODE_THISTLE_GREBECLAUDE_CODE_THRIFTY_SONICCLAUDE_CODE_TOASTY_THIMBLECLAUDE_CODE_TODO_REMINDER_MODECLAUDE_CODE_TOTAL_TOKENS_REMINDER_AFTER_USER_TURNCLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGETCLAUDE_CODE_TRANSCRIPT_LOCAL_GCCLAUDE_CODE_TURN_UPDATESCLAUDE_CODE_TWO_STAGE_CLASSIFIERCLAUDE_CODE_UPLOADS_KEPT_INCLAUDE_CODE_USE_COWORK_PLUGINSCLAUDE_CODE_USE_NATIVE_FILE_SEARCHCLAUDE_CODE_USE_POWERSHELL_TOOLCLAUDE_CODE_WEBFETCH_CACHE_TTL_MSCLAUDE_CODE_WEBFETCH_DEADLINE_MSCLAUDE_CODE_WEBFETCH_MCP_TOOLCLAUDE_CODE_WEBFETCH_SILENCE_MSCLAUDE_CODE_WEBFETCH_USE_CCR_PROXYCLAUDE_CODE_WEBSEARCH_CITATIONSCLAUDE_CODE_WEBSEARCH_USE_CCR_PROXYCLAUDE_CODE_WEB_FETCH_AGENTCLAUDE_CODE_WEB_SEARCH_FAST_ARGCLAUDE_CODE_WHIMSICAL_ELEPHANTCLAUDE_CODE_WILLOW_TERNCLAUDE_CODE_WISE_COMETCLAUDE_CODE_WITTY_DEWDROPCLAUDE_CODE_WOBBLY_TOUCANCLAUDE_CODE_WORKFLOWSCLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTSCLAUDE_CODE_WORKFLOW_PREFIX_STAGGER_MSCLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTSCLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENSCLAUDE_DISABLE_ADOPTCLAUDE_IMPORT_CONVERSATIONSCLAUDE_RUNNER_DISABLE_AWAITING_ACTION_OVERRIDECLAUDE_RUNNER_DISABLE_RENEWAL_WARNINGCLAUDE_RUNNER_DISABLE_START_HEARTBEATSCLAUDE_RUNNER_DISABLE_TURN_BEGAN_BEFORE_INITCLAUDE_WORKFLOW_NAME_ONLYDISABLE_AUTOUPDATERDISABLE_AUTO_COMPACTDISABLE_BRIEF_MODE_STOP_HOOKDISABLE_BUG_COMMANDDISABLE_COST_WARNINGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISABLE_LOGOUT_COMMANDDISABLE_PROMPT_CACHING_SONNETDISABLE_PROMPT_CACHING_FABLEDISABLE_PROMPT_CACHING_HAIKUDISABLE_PROMPT_CACHING_MYTHOSDISABLE_PROMPT_CACHING_OPUSDISABLE_UPDATESDISABLE_UPGRADE_COMMANDEMBEDDED_SEARCH_TOOLSENABLE_BETA_TRACING_DETAILEDENABLE_CLAUDEAI_MCP_SERVERSENABLE_ENHANCED_TELEMETRY_BETAENABLE_LOCKLESS_UPDATESENABLE_LSP_TOOLENABLE_MCP_LARGE_OUTPUT_FILESENABLE_PID_BASED_VERSION_LOCKINGENABLE_PROMPT_CACHING_1H_BEDROCKENABLE_SESSION_BACKGROUNDINGENABLE_SESSION_PERSISTENCEENABLE_TOOL_SEARCHFORCE_AUTOUPDATE_PLUGINSFORCE_CODE_TERMINALFORCE_PROMPT_CACHING_5MINK_SCREEN_READERALL_PROXYANTHROPIC_BETASANTHROPIC_CUSTOM_HEADERSAPI_FORCE_IDLE_TIMEOUTAPI_TIMEOUT_MS",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_DISABLE_WORKFLOWS",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_DISABLE_WORKING_SYNC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISABLE_WORKING_SYNC_WATCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISPATCH_V2D",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DISPATCH_V2S",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DONT_INHERIT_ENV",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_DOWNLOAD_DEADLINE_MS_FOR_TESTING",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_DROP_UNAVAILABLE_DEFERRED_TOOL",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_EAGER_FLUSH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EDITOR_CODELIVERY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_EFFORT_LEVEL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ELEGANT_MEADOW",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ELEGANT_MIST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EMIT_SESSION_STATE_EVENTS",
       "documented": true
     },
     {
@@ -2253,55 +945,15 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_EMIT_STOP_HOOK_EVENTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EMIT_TOOL_USE_SUMMARIES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EMIT_USER_PROMPT_SUBMIT_HOOK_EVENTS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPT",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_AUTO_MODE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_AWAY_SUMMARY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_BACKGROUND_PLUGIN_REFRESH",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_ENABLE_CFC",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ENABLE_DESIGN_SYNC",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTEL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_FUNCTION_HOOKS",
       "documented": false
     },
     {
@@ -2309,67 +961,19 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ENABLE_LAUNCH_COMPOSER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_MENU_KIND_LANES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_OPUS_4_7_FAST_MODE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_PROMPT_SUGGESTION",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_ENABLE_PROXY_AUTH_HELPER",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_REFRESH_MCP_TOOLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_REMOTE_RECAP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_SHARE_BUNDLE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_TASKS",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_ENABLE_TELEMETRY",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ENABLE_TODO_TOOLS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_TOKEN_USAGE_ATTACHMENT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENABLE_WRAP_UP",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ENABLE_XAA",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCH",
+      "name": "CLAUDE_CODE_ENDPOINT_SERVES_WEB_SEARCHCLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MSCLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MSCLAUDE_CODE_GB_BASE_URLCLAUDE_CODE_HOST_GATEWAY_LINEAGECLAUDE_CODE_PROVIDER_MANAGED_BY_HOSTCLAUDE_CODE_PROXY_RESOLVES_HOSTSCLAUDE_CODE_SIMULATE_PROXY_USAGECLAUDE_CODE_SKIP_HFI_VERSION_CHECKCLAUDE_CODE_USE_ANTHROPIC_AWSCLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUDCLAUDE_CODE_USE_BEDROCKCLAUDE_CODE_USE_FOUNDRYCLAUDE_CODE_USE_GATEWAYCLAUDE_CODE_USE_MANTLECLAUDE_CODE_USE_VERTEXCLAUDE_GATEWAY_ALLOW_LOOPBACKCLAUDE_GATEWAY_DRAIN_TIMEOUT_MSCLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAMECLAUDE_GATEWAY_LOG_FORMATCLAUDE_GATEWAY_LOG_LEVELCLAUDE_GATEWAY_PROXY_IS_EGRESS_BOUNDARYCLOUD_ML_REGIONDPKG_ADMINDIRDPKG_MAINTSCRIPT_PACKAGEDPKG_ROOTSELF_HOSTED_RUNNER_DEFAULT_BRANCH_COPY_SECONDSSELF_HOSTED_RUNNER_HOOKS_IN_CHECKOUTSELF_HOSTED_RUNNER_KEEP_CHECKOUT_SETTINGSSELF_HOSTED_RUNNER_NO_AGENT_PROXY_SESSION_TOKENSSELF_HOSTED_RUNNER_REQUIRE_DEFAULT_BRANCH_SETTINGSSELF_HOSTED_RUNNER_SESSION_IDENTITY_TOKEN_CLAUDE_CODE_ASSUME_FIRST_PARTY_BASE_URLANTHROPIC_CUSTOM_MODEL_OPTION_DESCRIPTIONANTHROPIC_CUSTOM_MODEL_OPTION_NAMEANTHROPIC_DEFAULT_FABLE_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_FABLE_MODEL_NAMEANTHROPIC_DEFAULT_HAIKU_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_HAIKU_MODEL_NAMEANTHROPIC_DEFAULT_MODELANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_OPUS_MODEL_NAMEANTHROPIC_DEFAULT_SONNET_MODEL_DESCRIPTIONANTHROPIC_DEFAULT_SONNET_MODEL_NAMEANTHROPIC_MODELCLAUDE_CODE_3P_PROBE_WROTE_HAIKU_DEFAULTCLAUDE_CODE_3P_PROBE_WROTE_OPUS_DEFAULTCLAUDE_CODE_3P_PROBE_WROTE_SONNET_DEFAULTCLAUDE_CODE_3P_SEEDED_OPUS_DEFAULTCLAUDE_CODE_3P_SEEDED_SONNET_DEFAULTCLAUDE_CODE_ALLOW_OTHER_MODELSCLAUDE_CODE_ALWAYS_ENABLE_EFFORTCLAUDE_CODE_AUTO_MODE_MODELCLAUDE_CODE_BG_CLASSIFIER_MODELCLAUDE_CODE_CLIENT_DATA_URLCLAUDE_CODE_DISABLE_1M_CONTEXTCLAUDE_CODE_DISABLE_EXPLORE_INHERIT_CAPCLAUDE_CODE_DISABLE_FAST_MODECLAUDE_CODE_DISABLE_LEGACY_MODEL_REMAPCLAUDE_CODE_DISABLE_MODEL_ACCESS_FALLBACKCLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENTCLAUDE_CODE_EFFORT_LEVELCLAUDE_CODE_MAX_EFFORT_REMINDERCLAUDE_CODE_MODEL_CATALOG_URLCLAUDE_CODE_NO_MODEL_FALLBACKCLAUDE_CODE_SKIP_FAST_MODE_NETWORK_ERRORSCLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECKCLAUDE_CODE_SKIP_MODEL_ACCESS_MEMORYCLAUDE_CODE_SUBAGENT_EFFORTCLAUDE_CODE_SUBAGENT_MODEL_FORCECLAUDE_CODE_SUBAGENT_NO_SMALL_MODELSCLAUDE_CODE_WORKFLOW_SUBAGENT_MODELFALLBACK_FOR_ALL_PRIMARY_MODELSCLAUDE_AX_ANNOUNCEMENT_HOLD_MSCLAUDE_AX_PREPARK_MSCLAUDE_AX_REWRITE_HELD_ANNOUNCEMENTCLAUDE_AX_SCREEN_READER_FROM_EDITORCLAUDE_AX_STARTUP_QUIET_MSCLAUDE_CHROME_CLASSIFIER_FLOORCLAUDE_CODE_ACCESSIBILITYCLAUDE_CODE_ACT_DONT_REDERIVECLAUDE_CODE_ALT_SCREEN_FULL_REPAINTCLAUDE_CODE_ARTIFACT_ASK_FIRSTCLAUDE_CODE_ARTIFACT_ASSETSCLAUDE_CODE_ARTIFACT_COMMENTS_AUTOREACTCLAUDE_CODE_ARTIFACT_COMMENT_FAST_ACK_FIXEDCLAUDE_CODE_ARTIFACT_COMMENT_RESPONDERCLAUDE_CODE_ARTIFACT_DB_STR_REPLACECLAUDE_CODE_ARTIFACT_DELETECLAUDE_CODE_ARTIFACT_FRESH_READCLAUDE_CODE_ARTIFACT_HOTCLAUDE_CODE_ARTIFACT_LIVE_WATCHCLAUDE_CODE_ARTIFACT_MULTI_FILECLAUDE_CODE_ARTIFACT_OPENING_PREFETCHCLAUDE_CODE_ARTIFACT_OPEN_ACTIONCLAUDE_CODE_ARTIFACT_PATH_PINCLAUDE_CODE_ARTIFACT_PINCLAUDE_CODE_ARTIFACT_PRESENCECLAUDE_CODE_ARTIFACT_PUBLISH_EDITSCLAUDE_CODE_ARTIFACT_QUICKSTARTCLAUDE_CODE_ARTIFACT_SHARE_PROBE_REUSE_MSCLAUDE_CODE_ARTIFACT_START_KITCLAUDE_CODE_ARTIFACT_TOOLSETCLAUDE_CODE_ARTIFACT_TYPESCLAUDE_CODE_ARTIFACT_TYPE_CATALOGCLAUDE_CODE_ARTIFACT_TYPE_CLOUD_CREATECLAUDE_CODE_ARTIFACT_VERIFYCLAUDE_CODE_ARTIFACT_VERSIONSCLAUDE_CODE_ATTACHMENTS_IN_USER_DATACLAUDE_CODE_ATTRIBUTION_ANNOUNCEMENTCLAUDE_CODE_AUTOUPDATER_DISABLED_BY_HOSTCLAUDE_CODE_AUTO_CONNECT_IDECLAUDE_CODE_AUTO_MODE_FULL_CONTEXTCLAUDE_CODE_AUTO_MODE_SERVERCLAUDE_CODE_BASH_EDIT_DIFFCLAUDE_CODE_BASH_OUTPUT_AUDIENCE_NOTECLAUDE_CODE_BASH_SANDBOX_SHOW_INDICATORCLAUDE_CODE_BG_TASKS_REPORT_RUNNINGCLAUDE_CODE_BISON_CAIRNCLAUDE_CODE_BREEZY_HORIZONCLAUDE_CODE_BUBBLEWRAPCLAUDE_CODE_CALM_MOCHICLAUDE_CODE_CCR_EARLY_HYDRATE_PREFETCHCLAUDE_CODE_CCR_EARLY_PLUGINS_SYNCCLAUDE_CODE_CCR_EARLY_REMOTE_CONNECTCLAUDE_CODE_CCR_EARLY_SKILLS_SYNCCLAUDE_CODE_CCR_EARLY_SYNC_AFTER_SETTINGS_REFUSALCLAUDE_CODE_CCR_LONG_POLLCLAUDE_CODE_CCR_ONE_PLUGIN_LOAD_PER_RELOADCLAUDE_CODE_CCR_OWN_CONNECTION_POOLCLAUDE_CODE_CCR_SKIP_FRESH_MIGRATIONSCLAUDE_CODE_CFC_REFUSEDCLAUDE_CODE_CHROME_MCP_ORG_DENIEDCLAUDE_CODE_COORDINATOR_FORCE_WORKER_INHERIT_MODELCLAUDE_CODE_COWORK_FRAME_ARTIFACTSCLAUDE_CODE_COWORK_GUEST_WRITES_CONFIGCLAUDE_CODE_COWORK_MARKS_DISPATCH_SENDSCLAUDE_CODE_COWORK_PLUGIN_SKILLCLAUDE_CODE_COWORK_SAVE_CARDSCLAUDE_CODE_COWORK_SHELL_CHECKCLAUDE_CODE_COZY_TEAPOTCLAUDE_CODE_CRYPTIC_HORIZONCLAUDE_CODE_CURRIED_TRINKETCLAUDE_CODE_DAPPER_CUPCAKECLAUDE_CODE_DEEP_TWILIGHTCLAUDE_CODE_DESKTOP_CONNECTOR_NAMESCLAUDE_CODE_DESKTOP_MESSAGE_CARDCLAUDE_CODE_DESKTOP_MODE_FROM_RECORDCLAUDE_CODE_DESKTOP_PLUGIN_INSTALL_FRAMESCLAUDE_CODE_DESKTOP_RESULT_FIRSTCLAUDE_CODE_DESKTOP_SKILL_SWITCHESCLAUDE_CODE_DESKTOP_WORKFLOW_LIMIT_WAITCLAUDE_CODE_DISABLE_ACCOUNT_DIALOGCLAUDE_CODE_DISABLE_ADAPTIVE_THINKINGCLAUDE_CODE_DISABLE_ADMIN_ENV_UNIONCLAUDE_CODE_DISABLE_ADVISOR_TOOLCLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIESCLAUDE_CODE_DISABLE_AGENT_VIEWCLAUDE_CODE_DISABLE_ALTERNATE_SCREENCLAUDE_CODE_DISABLE_ARTIFACTCLAUDE_CODE_DISABLE_ATTACHMENTSCLAUDE_CODE_DISABLE_ATTRIBUTION_CROSS_REPOCLAUDE_CODE_DISABLE_AUTH_REFRESH_LOCKCLAUDE_CODE_DISABLE_AUTO_MEMORYCLAUDE_CODE_DISABLE_AWAITING_USER_IDLECLAUDE_CODE_DISABLE_BACKGROUND_TASKSCLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_DEFAULTCLAUDE_CODE_DISABLE_BEDROCK_CONTENT_TYPE_GUARDCLAUDE_CODE_DISABLE_BG_EXIT_HANDOFFCLAUDE_CODE_DISABLE_BG_STABLE_PATHCLAUDE_CODE_DISABLE_BOOT_IDLE_REPORTCLAUDE_CODE_DISABLE_BUNDLED_SKILLSCLAUDE_CODE_DISABLE_CFC_PROMPTCLAUDE_CODE_DISABLE_CLAUDE_API_SKILLCLAUDE_CODE_DISABLE_CLAUDE_CODE_SKILLCLAUDE_CODE_DISABLE_CLAUDE_MDSCLAUDE_CODE_DISABLE_CRONCLAUDE_CODE_DISABLE_DANGEROUS_RM_TIMEOUTCLAUDE_CODE_DISABLE_DESKTOP_SHIPCLAUDE_CODE_DISABLE_EARLY_KEY_GUARDCLAUDE_CODE_DISABLE_EMPTY_CLASSIC_DISPATCH_SKIPCLAUDE_CODE_DISABLE_EXPERIMENTAL_BETASCLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTSCLAUDE_CODE_DISABLE_EXPORTED_VARIABLE_PROMPTCLAUDE_CODE_DISABLE_FEATURE_FLAGSCLAUDE_CODE_DISABLE_FEEDBACK_SURVEYCLAUDE_CODE_DISABLE_FILE_CHECKPOINTINGCLAUDE_CODE_DISABLE_FILE_MENTIONSCLAUDE_CODE_DISABLE_GIT_INSTRUCTIONSCLAUDE_CODE_DISABLE_INLINE_SHELL_RM_PROMPTCLAUDE_CODE_DISABLE_IN_PLACE_DELTASCLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READSCLAUDE_CODE_DISABLE_LAUNCH_COMPOSERCLAUDE_CODE_DISABLE_LAYOUT_CHECKCLAUDE_CODE_DISABLE_LONE_SEC_DEFAULT_SHORTCUTCLAUDE_CODE_DISABLE_MCP_INDEX_ROOM_COUNTCLAUDE_CODE_DISABLE_MCP_TASKSCLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUNDCLAUDE_CODE_DISABLE_MEMORY_BULK_INFLATECLAUDE_CODE_DISABLE_MEMORY_MASS_DELETE_HOLDCLAUDE_CODE_DISABLE_MEMORY_PERIODIC_RESYNCCLAUDE_CODE_DISABLE_MEMORY_RO_UNSAVED_NOTICECLAUDE_CODE_DISABLE_MEMORY_STREAM_LISTCLAUDE_CODE_DISABLE_MOUNTED_DRIVE_RM_PROMPTCLAUDE_CODE_DISABLE_MOUSE_CLICKSCLAUDE_CODE_DISABLE_NESTED_CHAIN_IDLECLAUDE_CODE_DISABLE_NESTED_USER_REPAIRCLAUDE_CODE_DISABLE_NONSTREAMING_FALLBACKCLAUDE_CODE_DISABLE_NOTIFICATION_PRESENCE_CHECKCLAUDE_CODE_DISABLE_OFFICIAL_MARKETPLACE_AUTOINSTALLCLAUDE_CODE_DISABLE_ORG_MEMORYCLAUDE_CODE_DISABLE_OTEL_EVENT_SKIPCLAUDE_CODE_DISABLE_PERMISSION_PROMPT_NOTIFY_HOOKSCLAUDE_CODE_DISABLE_POLICY_SKILLSCLAUDE_CODE_DISABLE_POWERSHELL_ALIAS_SHADOW_CHECKCLAUDE_CODE_DISABLE_POWERSHELL_CMD_RM_DENYCLAUDE_CODE_DISABLE_POWERSHELL_LIBRARY_LOAD_GUARDCLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAPCLAUDE_CODE_DISABLE_PRECOMPACT_SKIPCLAUDE_CODE_DISABLE_PROACTIVITYCLAUDE_CODE_DISABLE_REDIRECT_CHECKCLAUDE_CODE_DISABLE_REDIRECT_DENY_RECHECKCLAUDE_CODE_DISABLE_REFUSAL_FALLBACKCLAUDE_CODE_DISABLE_REFUSAL_RETRYCLAUDE_CODE_DISABLE_REPLAYED_THINKING_PROBECLAUDE_CODE_DISABLE_RESPONSE_COMPARISONCLAUDE_CODE_DISABLE_RESUME_LOAD_GOODBYE_SKIPCLAUDE_CODE_DISABLE_SHELL_HEAD_STARTCLAUDE_CODE_DISABLE_SHIPCLAUDE_CODE_DISABLE_STARTUP_WORK_GATECLAUDE_CODE_DISABLE_STREAM_DAMAGE_CHECKCLAUDE_CODE_DISABLE_STRUCTURED_OUTPUTSCLAUDE_CODE_DISABLE_SUBAGENT_HANDBACKCLAUDE_CODE_DISABLE_SUBAGENT_NAMESCLAUDE_CODE_DISABLE_SUBSTITUTION_RM_PROMPTCLAUDE_CODE_DISABLE_TERMINAL_TITLECLAUDE_CODE_DISABLE_THINKINGCLAUDE_CODE_DISABLE_TRANSCRIPT_READ_AHEADCLAUDE_CODE_DISABLE_ULTRAREVIEW_TRUST_CHECKCLAUDE_CODE_DISABLE_ULTRATHINKCLAUDE_CODE_DISABLE_VIRTUAL_SCROLL",
       "documented": false
     },
     {
@@ -2385,43 +989,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_ENTRYPOINT_ON_REQUESTS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ENVIRONMENT_KIND",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ENVIRONMENT_RUNNER_VERSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_ALLOW_ARTIFACT_PUBLISH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_ALLOW_FLAG_OVERRIDES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_ARTIFACT_STUB_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_AWAIT_SETTINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_CONFINED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_INTERVIEW_SESSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EVAL_MOCKED_TOOLS",
       "documented": false
     },
     {
@@ -2429,32 +997,8 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_EXECPATH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EXIT_AFTER_FIRST_RENDER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EXIT_AFTER_STOP_DELAY",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTART",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE_RESTARTED_FROM",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTS",
@@ -2469,95 +1013,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_EXTRA_METADATA",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FEATURE_FLAGS_KICK_FROM_INIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FEATURE_FLAGS_KICK_ON_WARM_CACHE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FEATURE_FLAGS_REFRESH_INTERVAL_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_FEDERATION_CACHE_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FETCH_PERSONAL_CLOUD_CONFIGURATION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_MESSAGE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_TURN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FIRST_CALL_THINKING_TITLES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FIZZY_GROVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FLAG_FETCH_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FLAG_SURFACE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FLEETVIEW_SIMPLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FLEET_PAST_SESSIONS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FOOTER_INDICATOR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_BRIDGE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_EVALUATE_MEMORY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_FIRST_LAUNCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_FULLSCREEN_UPSELL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_MEMORY_SURVEY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_MID_CONVERSATION_SYSTEM",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_RC_LONG_TURN_NUDGE",
       "documented": false
     },
     {
@@ -2565,215 +1021,19 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_FORCE_STRIKETHROUGH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_SYNC_OUTPUT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_TERMINAL_IMAGES",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_TIP_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FORCE_WINDOWS_CREDMAN",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_FORK_SUBAGENT",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FORWARD_SUBAGENT_TEXT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_FORWARD_USER_INTENT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FOUND_REPOSITORY_GIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FOUND_REPOSITORY_GITD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FRAME_TIMING_LOG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FRAME_TIMING_SAMPLE_EVERY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_FULL_SIGN_IN_LINK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GATEWAY_HINT_HEADERS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GATEWAY_MODEL_DISCOVERY_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GATEWAY_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GATEWAY_TOKEN_FILE_DESCRIPTOR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GB_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GB_DISK_CACHE_WHEN_TELEMETRY_OFF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GC_TIMER_FOR_THIS_PROCESS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GENTLE_PARASOL",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_GIT_BASH_PATH",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_GIT_CHECK_ONLY_IN_REPOSITORY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GLOB_HIDDEN",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GLOB_NO_IGNORE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GLOB_TIMEOUT_SECONDS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GOAL_CHECKIN_MINUTES",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GORSE_PLOVER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GROWTHBOOK_KICK_FROM_INIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GROWTHBOOK_KICK_ON_WARM_CACHE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GZIP_CCR_REQUEST_BODIES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GZIP_DATADOG_LOGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GZIP_REQUEST_BODIES",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_GZIP_REQUEST_BODY_BLOCKS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_GZIP_REQUEST_BODY_LEVEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HANDBACK_PROVENANCE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HARBOR_KITE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HARBOR_KITE_CLOUD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HARBOR_KITE_PACING_OFF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HARMONIC_RIDDLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HFI_BEARER_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HIDE_CWD",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_HIDE_REPLY_SERVER_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HIDE_SETTINGS_HINT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOLD_REPORT_PARK_AT_INIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOME_SEED_HOLD_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOME_SEED_VERDICT_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOOKS_SAME_THREAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOOK_HEARTBEAT_INTERVAL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOSTED_DESKTOP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_",
+      "name": "CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_HOST_ALLOW_RESETS_DENIAL_STREAK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_ARTIFACT_TYPE_COMMANDS",
       "documented": false
     },
     {
@@ -2785,11 +1045,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_HOST_AUTH_REFRESH_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_CHECKED_FOLDER",
+      "name": "CLAUDE_CODE_HOST_AUTH_ENV_VARCLAUDE_CODE_USE_GATEWAY",
       "documented": false
     },
     {
@@ -2797,31 +1053,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_HOST_FIRST_TURN_PLUGIN_FETCH_TIMEOUT_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_HOST_GATEWAY_LINEAGE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_GUARDS_ARTIFACTS_MCP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_HONORS_DEFAULT_TO_NO_IN_DIFF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_HTTP_PROXY_PORT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_HYBRID_ORGANIZATION_UUID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_KEEPS_ROUTE",
       "documented": false
     },
     {
@@ -2829,47 +1061,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_HOST_NARROWS_SERVED_SETTINGS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_HOST_OWNED_SPAWN_ENV",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_PLATFORM",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_PROMPT_SUPERSEDES_RECORD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFF",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_HOST_SCHEDULED_RUN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_SESSION_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_SHORT_SCRATCHPAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_SHORT_TEMP_DIRS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_SHOWS_CONNECTION_NOTICE",
       "documented": false
     },
     {
@@ -2878,14 +1074,6 @@
     },
     {
       "name": "CLAUDE_CODE_HOST_SOCKS_PROXY_PORT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_STARTED_AHEAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HOST_STARTED_TO_SIGN_IN",
       "documented": false
     },
     {
@@ -2901,47 +1089,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_HTTPS_PROXY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HTTP_PROXY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_HUMBLE_HAMMOCK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_IDE_HOST_OVERRIDE",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_IDE_SKIP_AUTO_INSTALL",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_IDE_SKIP_VALID_CHECK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_IDLE_THRESHOLD_MINUTES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_IDLE_TOKEN_THRESHOLD",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_IGNORE_PERSISTED_TRUST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_INCLUDE_PARTIAL_MESSAGES",
       "documented": false
     },
     {
@@ -2949,75 +1101,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_INDEXED_SALAMANDER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_INLINE_TOOLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_INSTALLED_VIA_NPM_WRAPPER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_INVOKED_SKILLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_IS_COWORK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_I_ACCEPT_CROSS_ORG_DATA_RISK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_JIT_POLICY_AFTER_STARTUP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_JOYFUL_DOVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_JUNIPER_SUNDIAL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_KB_COHESION_FIXES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_KEEP_AGENT_MEMORY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LANTERN_PRISM",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LARCH_CISTERN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LAUNCHED_BY_SESSION_IDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LAUNCHER_RUNS_API_KEY_HELPER",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_LAUNCH_FOLDER_PLUGINS_TRUSTED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LAZY_WORKTREE",
       "documented": false
     },
     {
@@ -3025,47 +1109,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_LINKED_SPINDLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LOOKING_GLASS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_LOOP_KEEPALIVE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_LOOP_PERSISTENT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MAIN_REPLY_HOLD_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MANAGED_CONFIG_PREFETCH",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_MANAGED_SETTINGS_PATH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MARKETPLACE_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MARKETPLACE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MARL_SORREL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MARL_SORREL_UNTIL",
       "documented": false
     },
     {
@@ -3077,23 +1121,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_MAX_EFFORT_REMINDER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MAX_MCP_DESCRIPTION_LENGTH",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_MAX_OUTPUT_TOKENS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MAX_RETRIES",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MAX_SUBAGENTS_PER_SESSION",
       "documented": true
     },
     {
@@ -3101,95 +1129,15 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_MAX_TOOL_USE_CONCURRENCY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MAX_TURNS",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_ALLOWLIST_ENV",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_ALWAYS_LOAD_JOIN_BEFORE_INPUT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_APPS_HOST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_APPS_NO_TOOL_ROUTE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_AUTO_BACKGROUND_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_CONNECTOR_PREWAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_MEMORY_CGROUP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_NO_REDIAL_AFTER_POLICY_REFUSAL",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS_MS_BY_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVER_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVER_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVE_AUTH_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVE_CHILD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVE_ENABLED_PLUGINS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_MCP_SERVE_GARBAGE_COLLECTIONS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVE_INTERFACE_MIN_VERSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_SERVE_MACHINE_PLUGINS",
       "documented": false
     },
     {
@@ -3213,43 +1161,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_MCP_STARTUP_WAIT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MCP_TOOL_DISCOVERY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_MCP_TOOL_IDLE_TIMEOUT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_MEMORY_API_BASE_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MEMORY_API_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MEMORY_CONTEXT_NO_WAIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MEMORY_PUSH_DELETE_MODE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MEMORY_SUBAGENT_APPEND",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MESSAGING_SOCKET",
       "documented": true
     },
     {
@@ -3257,63 +1169,11 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_MOCK_REMOTE_SETTINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MODEL_CAPABILITIES",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_MODEL_CATALOG",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_MODEL_CATALOG_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_MODEL_NOBODY_CHOSE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NANKEEN_KESTREL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NATIVE_APP_BUNDLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NATIVE_CURSOR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_NEW_INIT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_NEW_RENDERER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NONBLOCKING_STDOUT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_NONSTREAMING_TIMEOUT_RETRIES",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_NOTIFICATIONS_HOST",
       "documented": false
     },
     {
@@ -3325,19 +1185,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_OAUTH_401_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_OAUTH_CLIENT_ID",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_OAUTH_REFRESH_TOKEN",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_OAUTH_SCOPES",
       "documented": true
     },
     {
@@ -3353,27 +1201,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_OPUS_4_6_FAST_MODE_OVERRIDE",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_ORGANIZATION_UUID",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_OTEL_CONTENT_MAX_LENGTH",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_OTEL_DIAG_STDERR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_OTEL_FLUSH_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_OTEL_HEADERS_HELPER_DEBOUNCE_MS",
       "documented": true
     },
     {
@@ -3381,80 +1213,8 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_OVERLOADED_RETRY_BASE_DELAY_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_OVERLOADED_RETRY_MAX_DELAY_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_OVERLOADED_RETRY_MAX_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_OVERRIDE_DATE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_OWNER_TYPING_WAKE_AT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PARKED_PERMISSION_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PARKED_RUN_BEFORE_CLEAR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PARKED_STOP_RETIRES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PARSED_WILLOW",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PEPPY_STARLIGHT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PERFETTO_TRACE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PERFETTO_WRITE_INTERVAL_S",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_PERFORCE_MODE",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PERSONAL_CONFIG_FIX",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PERSONAL_HOOKS_OFF",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PER_TURN_TIMING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PEWTER_OWL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PEWTER_OWL_TOOL",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PLAIN_DELTA_DIRECT_WRITE",
@@ -3469,27 +1229,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_PLAN_MODE_REQUIRED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLAN_V2_AGENT_COUNT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLAN_V2_EXPLORE_AGENT_COUNT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_ARCHIVE_URL",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_PLUGIN_ATTRIBUTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_BINARY_ASSETS",
       "documented": false
     },
     {
@@ -3501,10 +1241,6 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_PLUGIN_DIR_WATCH",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_PLUGIN_GIT_TIMEOUT_MS",
       "documented": true
     },
@@ -3513,32 +1249,12 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_PLUGIN_MCPB_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_PREFER_HTTPS",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_RULES",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_PLUGIN_SEED_DIR",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PLUGIN_USE_ZIP_CACHE",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_POLICY_HELPER_PS1_PATH",
@@ -3549,15 +1265,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_POLISHED_DEWDROP",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_POLL_EVENTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_POLL_EVENT_DECLARATIONS",
       "documented": false
     },
     {
@@ -3569,24 +1277,8 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_POST_TURN_MEMORY_SYNC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_POWERSHELL_RESPECT_EXECUTION_POLICY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_POWERUP_ONBOARDING",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PROACTIVE",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PROCESS_WRAPPER",
@@ -3597,23 +1289,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_PROFILE_STARTUP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROGRAM_USE_CASE_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROGRAM_USE_CASE_STAMPED",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROJECTS_SESSION",
       "documented": false
     },
     {
@@ -3625,123 +1301,11 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_PROPAGATE_TRACEPARENT",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_PROXY_AUTHENTICATE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROXY_AUTH_HELPER_TTL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROXY_HOST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PROXY_RESOLVES_HOSTS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PROXY_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_PWSH_PARSE_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_QUESTION_EXTENDED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_QUESTION_OPTIONAL_DESCRIPTIONS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_QUESTION_PREVIEW_FORMAT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_QUIET_GIRAFFE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RATE_LIMIT_TIER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RC_PERMISSION_NUDGE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_BYPASS_SWITCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_FOLDERS_LEFT_OUT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_HOME_TRUST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_BASELINE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_DECIDED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_EVER_ON",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_PROACTIVITY_LEVEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_RESUME_HINT_FLAGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_SANDBOX_HOLD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_SEAT_LAUNCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELAUNCH_TERMINAL_SIZE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULES",
       "documented": false
     },
     {
@@ -3753,10 +1317,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_REMOTE_HERMETIC_MODE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_REMOTE_MCP_CONFIG",
       "documented": false
     },
@@ -3765,75 +1325,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_REMOTE_RAW_EVENTS_FILE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_SDK_URL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_SEND_KEEPALIVES",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_REMOTE_SESSION_ID",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_REMOTE_SESSION_ORIGIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_SESSION_UUID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_SETTINGS_PATH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_SETTINGS_POLL_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_REMOTE_STALL_CHECK_INTERVAL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_ADOPT_MCP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_ASK_SEATS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAX",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_CALLER_SESSIONS_MAXE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOST",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_FORWARD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_HOST_IDLE_RELEASE_MINUTES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_JUMP_QUEUE",
       "documented": false
     },
     {
@@ -3841,51 +1337,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_POLICY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_REMOTE_TOOLS_SERVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_SESSION_CHANNEL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOTE_TOOLS_SPECULATIVE_CLASSIFIER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REMOVE_PROMPT_STRINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REPL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REPLY_GATE_POLICY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REPORT_FINDINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REPORT_REPO_PROVENANCE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REPO_CHECKOUTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_REQUIRED_PLUGINS_HOLD",
       "documented": false
     },
     {
@@ -3893,163 +1345,23 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_RESTRICTEDY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_RESTRICT_PERSONAL_CONFIG",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESULT_NONCE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_CACHE_WARM",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_FILES_KEPT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_FROM_SESSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_HINT_COMMAND",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_RESUME_INTERRUPTED_TURN",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_RESUME_INTERRUPTED_TURN_MAX_AGE_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_REASON",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_SESSIONSTART_HOOKS_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_SHOWS_CUT_OFF_CALLS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_SOURCE_ALIVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_THRESHOLD_MINUTES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_TOKEN_THRESHOLD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_TOLERATES_CONTEXT_APPENDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RESUME_TOLERATES_CONTEXT_SEEDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMIT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_SCOPE1",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_RIPPLING_TULIP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RUNNER_MODEL_SOCKET",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RUNNER_START_NOTES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_RUSTLING_PIXEL",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SAFE_MODE",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SANDBOXED",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WIN",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SCRATCHPAD_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SCRIPT_CAPS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SCROLL_SPEED",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SDK_",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SDK_HAS_HOST_AUTH_REFRESH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SDK_HAS_OAUTH_REFRESH",
+      "name": "CLAUDE_CODE_SDK_HAS_QUIET_SESSIONS_ASK",
       "documented": false
     },
     {
@@ -4057,47 +1369,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SDK_MCP_TOOL_IDLE_TIMEOUT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SDK_READS_SESSION_STATE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SDK_READS_STARTUP_MARKS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SENDMESSAGE_HANDBACK",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SENDS_VIA_SESSION_SERVICE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SEND_FEEDBACK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SERVED_PATHS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SERVED_SCHEMA_VERSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSIONEND_HOOKS_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SESSIONS_OAUTH_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_",
       "documented": false
     },
     {
@@ -4105,43 +1377,15 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SESSION_ATTENDED",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SESSION_BEGAN_AS_COPY",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_CREATED_AT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_ID",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_SESSION_IDENTITY_TOKEN",
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SESSION_KIND",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_LOG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_NAME",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_ORIGIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SESSION_START_ANNOUNCEMENTS_BEFORE_PROMPT",
+      "name": "CLAUDE_CODE_SESSION_OWNER",
       "documented": false
     },
     {
@@ -4161,63 +1405,15 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SHELL_MCP_SERVERS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SHELL_PREFIX",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SHINY_FOUNTAIN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SHOWN_PLUGINS_DIR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SHOW_HIDDEN_CHARACTERS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SIDE_CHAT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SILENT_TURN_REMINDER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SILENT_TURN_REMINDER_SECONDS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SILENT_TURN_REMINDER_TEXT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SILENT_TURN_REMINDER_TURNS",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SIMPLE",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SIMULATE_PROXY_USAGE",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SKILL_ATTRIBUTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKILL_PROPOSALS",
       "documented": false
     },
     {
@@ -4225,48 +1421,8 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SKIP_ANTHROPIC_AWS_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_ANTHROPIC_GOOGLE_CLOUD_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_AWS_CRED_CACHE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_BEDROCK_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_FAST_MODE_NETWORK_ERRORS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_FAST_MODE_ORG_CHECK",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_FOUNDRY_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_HFI_VERSION_CHECK",
+      "name": "CLAUDE_CODE_SKIP_GOOGLE_CREDENTIAL_CHECK",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_MANTLE_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_MCP_DEBUG_LOG_FILES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_MODEL_ACCESS_MEMORY",
-      "documented": true
     },
     {
       "name": "CLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERS",
@@ -4281,66 +1437,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_PROJECT_BACKFILL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_PROMPT_HISTORY",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_REPO_UPLOAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SKIP_VERTEX_AUTH",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SLACK_TAG_TOKEN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SLEEPY_SNOWFLAKE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SLEEP_COMPACT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SLEEP_COMPACT_AFTER_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SLOW_OPERATION_THRESHOLD_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SNAPPY_PELICAN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SORTED_OTTER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SPARE_DEFER_ALL_MCP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SPAWNED_BY_SERVER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SPAWN_TIMESTAMP_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SPEND_PROJECT",
       "documented": false
     },
@@ -4349,52 +1445,12 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SSE_PORT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STALL_TIMEOUT_MS_FOR_TESTING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STARTER_READS_FOLDER_SETTINGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STARTER_SAVES_NOTHING",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_STARTUP_FAILURE_RESULTS",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_STELLAR_DRIFT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STOP_HOLD_SECONDS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_STOP_HOOK_BLOCK_CAP",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_STOP_ON_UNUSABLE_PROFILE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STREAMED_BUMBLEBEE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_STREAMED_BUMBLEBEE_TEXT",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_STREAM_EVENT_HOLD_MS",
@@ -4413,26 +1469,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SUBAGENT_CACHE_EVICT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SUBAGENT_CONFIG_WARNING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SUBAGENT_EFFORT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SUBAGENT_HISTORY",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_SUBAGENT_MODEL",
       "documented": true
     },
@@ -4441,83 +1477,15 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_SUBAGENT_NO_SMALL_MODELS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTL",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOT",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_SUBSCRIPTION_TYPE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SUPERVISED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SUPPRESS_SESSION_ATTRIBUTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS_BUFFERED_DOWNLOAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_CONCURRENCY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_STALL_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS_INSTALL_TIMEOUT_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGINS_MCP_TIMEOUT_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_SYNC_PLUGIN_INSTALL",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_REUSE_WITHIN_MS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_SESSION_REFS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_SKILLS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_SKILLS_INSTALL_TIMEOUT_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_SYNC_SKILLS_WAIT_TIMEOUT_MS",
       "documented": true
     },
     {
@@ -4529,59 +1497,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_SYSTEM_PROMPT_GB_FEATURE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TAGS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TAG_ISMETA_MESSAGES",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_TASK_LIST_ID",
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_TEAMMATE_COMMAND",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TEAM_TEARDOWN_PARK_TIMEOUT_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_TEE_SDK_STDOUT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TELEPORT_MOVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TERMINAL_MCP_TOOLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TERMINAL_RECORDING",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TETHER_LIVE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_THINKING_DISPLAY_UPDATES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_THINKING_RESUMPTION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_THISTLE_GREBE",
       "documented": false
     },
     {
@@ -4589,60 +1509,8 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_THRIFTY_SONIC",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TICKLISH_WHISPER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TICKLISH_WHISPER_TIMEOUT_MS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_TMPDIR",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_TMUX_PREFIX",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TMUX_PREFIX_CONFLICTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TMUX_SESSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TMUX_TRUECOLOR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_TOASTY_THIMBLE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TODO_REMINDER_MODE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TOOL_MEMORY_CGROUP_EXCLUDE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_TOOL_MEMORY_LIMIT",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_TOOL_PICTURE_SERVERS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TOOL_USE_ID",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_TOTAL_TOKENS_REMINDER",
@@ -4654,46 +1522,6 @@
     },
     {
       "name": "CLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGET",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TRANSCRIPT_LOCAL_GC",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_TRANSCRIPT_SLIM_TOOL_RESULTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TRANSCRIPT_TAIL_LOAD",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TRIGGER_ID",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TUI_ASKED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TUI_JUST_SWITCHED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TUI_TRIAL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TURN_UPDATES",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_TWO_STAGE_CLASSIFIER",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_ULTRAREVIEW_LAUNCH_RECORD",
       "documented": false
     },
     {
@@ -4709,23 +1537,11 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_UPFRONT_TOOLS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_UPLOADS_KEPT_IN",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_USER_DELEGATED_SESSION",
       "documented": false
     },
     {
       "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_CHECK_MODELS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_USER_DELEGATED_SESSION_ALLOWED_PROVIDERS",
       "documented": false
     },
     {
@@ -4761,16 +1577,8 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_USE_BEDROCK",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_USE_CCR_V2",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_USE_COWORK_PLUGINS",
@@ -4785,14 +1593,6 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_USE_MANTLE",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_USE_NATIVE_FILE_SEARCH",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_USE_POWERSHELL_TOOL",
       "documented": true
     },
@@ -4801,43 +1601,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_VERSION",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_VOICE_FORWARD_INTERIMS_TYPED",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WARN_DISK_FREE_GIB",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WARN_MEMORY_FREE_GIB",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_WATCHED_SLEEP",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WEBFETCH_CACHE_TTL_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WEBFETCH_DEADLINE_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WEBFETCH_MCP_TOOL",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WEBFETCH_SILENCE_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WEBFETCH_USE_CCR_PROXY",
       "documented": false
     },
     {
@@ -4845,43 +1609,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_WEBSEARCH_USE_CCR_PROXY",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_WEBSOCKET_AUTH_FILE_DESCRIPTOR",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WEB_FETCH_AGENT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WEB_SEARCH_FAST_ARG",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WEB_SEARCH_REFILLS_PER_HOUR",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WHIMSICAL_ELEPHANT",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WILLOW_TERN",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WISE_COMET",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WITHHOLD_PRODUCT_EVENTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WITTY_DEWDROP",
       "documented": false
     },
     {
@@ -4889,19 +1617,7 @@
       "documented": false
     },
     {
-      "name": "CLAUDE_CODE_WORKER_CHECKIN_SCHEDULE",
-      "documented": true
-    },
-    {
       "name": "CLAUDE_CODE_WORKER_EPOCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOWS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOW_LAUNCH_SHA256",
       "documented": false
     },
     {
@@ -4909,36 +1625,8 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_WORKFLOW_PREFIX_STAGGER_MS",
-      "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOW_PROMPT_PROVENANCE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENS",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL",
       "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKSPACE_HOST_PATHS",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_YOU_SHOULD_KNOW_AUTO_SEND",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_YOU_SHOULD_KNOW_DEBUG",
-      "documented": true
     }
   ]
 }
