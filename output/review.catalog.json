@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "release-review-catalog",
-  "claudeCodeVersion": "2.1.341",
+  "claudeCodeVersion": "2.1.346",
   "surface": {
     "product": "Claude Code",
     "interface": "release-review-evidence",
@@ -14,28 +14,11 @@
   "releaseHints": [
     {
       "sourceLine": 5,
-      "bulletSha256": "e4af5ff2bb00261d6b5f9eda30a52b1d3db073c6db395b120f3db7f839053430",
+      "bulletSha256": "1d8f4cf89a287aad17c80a99ea417e31c589c3711324f66d15570d47ee05fce8",
       "changeKind": "added",
-      "facts": [
-        {
-          "kind": "setting",
-          "identifier": "customHeadersHelper",
-          "confidence": "high"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "possible-schema-or-catalog-impact"
-      ]
-    },
-    {
-      "sourceLine": 6,
-      "bulletSha256": "0fabfa3ca9c8bb45a2418e4a32cf70e73ccce0f542b5c3a7c5f8e62ec14db9f1",
-      "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "\"defaultMode\": \"default\""
+        "sandbox.allowNewRepositories"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -44,13 +27,31 @@
       ]
     },
     {
+      "sourceLine": 6,
+      "bulletSha256": "24af4b8379e6fe5e16c779135686cbd0afccd4a9d50760084ce513f0c802a67d",
+      "changeKind": "added",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/plugin",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "claude plugin uninstall"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
+      ]
+    },
+    {
       "sourceLine": 7,
-      "bulletSha256": "a41852637514dfc2502f20e71938cc8243e614acc9ddc58d72295d5c345bc04d",
-      "changeKind": "fixed",
+      "bulletSha256": "084849155ba077ef7289952b350e522448be5450810412c0b0a54c6cd012ab25",
+      "changeKind": "added",
       "facts": [],
       "ambiguousCodeTokens": [
-        "DISABLE_TELEMETRY",
-        "DO_NOT_TRACK"
+        "OTEL_LOG_SYSTEM_PROMPTS"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -60,62 +61,95 @@
     },
     {
       "sourceLine": 8,
-      "bulletSha256": "072c6ac3c8c7186f73359e84b0b4adf46f97ed24901ed456cca6b1bd3c0483a4",
-      "changeKind": "fixed",
+      "bulletSha256": "cc319acbc1b0dc00d7c76bd65236b7cc8b478ee5f7c722342790e083d32bacc0",
+      "changeKind": "added",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "error.type"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 9,
-      "bulletSha256": "61371ecc5e1be5a6820cf459495a357c4b178061f83501bfd4a64936e68dddda",
-      "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
+      "bulletSha256": "d841c22eba2a0e2970ade75150d905da0dc5995d83bd8fe570c0f6dd7add79b1",
+      "changeKind": "added",
+      "facts": [
+        {
+          "kind": "environment-variable",
+          "identifier": "CLAUDE_CODE_ATTRIBUTION_HEADER",
+          "confidence": "high"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "cc_entrypoint",
+        "metadata.user_id"
+      ],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "possible-schema-or-catalog-impact",
+        "ambiguous-code-token"
       ]
     },
     {
       "sourceLine": 10,
-      "bulletSha256": "415c371fea0dd78f750bb0dbb70d5dae9e7c8d3aaaf7e087835ba74c13fe6213",
+      "bulletSha256": "1704492bc0498e3d5a38c6ed346e4a55deab761277696a731db50d1f0dc5ac84",
       "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/compact",
+          "confidence": "medium"
+        },
+        {
+          "kind": "slash-command",
+          "identifier": "/rewind",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "!"
+      ],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "ambiguous-code-token"
       ]
     },
     {
       "sourceLine": 11,
-      "bulletSha256": "0744af8a2bc50506214cfe7d027b69a9a350b869d3156c66aac26a34f7c1f861",
+      "bulletSha256": "491699ad8d303566dd5667af243b14cacbe3110a7ce3ff111311c3b66a7e0759",
       "changeKind": "fixed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/rewind",
+          "confidence": "medium"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
+      "reviewReasons": []
     },
     {
       "sourceLine": 12,
-      "bulletSha256": "f560214947078cb8b117d604ea083b2004ef3029413a64577132d74f2d33e1b8",
+      "bulletSha256": "8c944f8306d0cf3e5cb378b3ad5eecc754a2d5e94f18cdd823ab3e66063a97d1",
       "changeKind": "fixed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "CLAUDE.md"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 13,
-      "bulletSha256": "b156cdf105013049d19e3491e874242aefe68028c435221f4fd38fd44f3f6721",
+      "bulletSha256": "5763562edd85684035f9eedbda5448bfb7622c5b4d224d98e8f270d6c73a750a",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [
@@ -129,18 +163,22 @@
     },
     {
       "sourceLine": 14,
-      "bulletSha256": "ec45ab4efedaf01bfa2158532c3a654d944a7ab2c8ee961395b19eb19867ed69",
+      "bulletSha256": "1817d4c9e7a8051d36a58dea479499fc85f2a3ffe58d020b456feefd86e593a5",
       "changeKind": "fixed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/loop",
+          "confidence": "medium"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
+      "reviewReasons": []
     },
     {
       "sourceLine": 15,
-      "bulletSha256": "f7965f311b5fe91801a9bd62c8e97db1be4dae2281073110c2ce0977439ae70b",
+      "bulletSha256": "4e33cc087308d97a3975e75559b0f04fff45f34b6f2d7848c953801dec1f0ea8",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -151,7 +189,7 @@
     },
     {
       "sourceLine": 16,
-      "bulletSha256": "d54754551424167c195707e6ec6a73b553c93060baf039331a4c5f83f857e5e6",
+      "bulletSha256": "307fbdd44867f08126247b668059680cda1f6056afd200e0aa5d691e6352eb82",
       "changeKind": "fixed",
       "facts": [
         {
@@ -160,74 +198,54 @@
           "confidence": "high"
         }
       ],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "timeout"
+      ],
       "needsReview": true,
       "reviewReasons": [
-        "possible-schema-or-catalog-impact"
+        "possible-schema-or-catalog-impact",
+        "ambiguous-code-token"
       ]
     },
     {
       "sourceLine": 17,
-      "bulletSha256": "58db360b1446a142a783aad6208bc05ea7e351ca73dfbeef7497c63332848215",
+      "bulletSha256": "85acfa4bc37ab4d62831aa80c768e71abd74e2595ae3052818df092e67260fbc",
       "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "cli-option",
-          "identifier": "-p",
-          "confidence": "high"
-        },
-        {
-          "kind": "slash-command",
-          "identifier": "/compact",
-          "confidence": "medium"
-        }
-      ],
+      "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "possible-schema-or-catalog-impact"
+        "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 18,
-      "bulletSha256": "edfa0475596c22f95db6b80f849f99a12c0340dd5054d4dbd24a8579ce8cf277",
+      "bulletSha256": "4a67afef6fcdd7a38cb16e9a5419a41eed4abe5f2f3f1ac4c492d841c6fa00da",
       "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "slash-command",
-          "identifier": "/model",
-          "confidence": "medium"
-        },
-        {
-          "kind": "slash-command",
-          "identifier": "/fast",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": []
-    },
-    {
-      "sourceLine": 19,
-      "bulletSha256": "368486488200a4c300ed0bb2fc23aa3cd2c3625a7ce624c9049c92939a3a2939",
-      "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "cli-option",
-          "identifier": "-p",
-          "confidence": "high"
-        }
-      ],
+      "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "possible-schema-or-catalog-impact"
+        "no-typed-identifier-extracted"
+      ]
+    },
+    {
+      "sourceLine": 19,
+      "bulletSha256": "2726368605d6c47993462fe6779e8662ca332123d68603069fc5d221fa0749df",
+      "changeKind": "fixed",
+      "facts": [],
+      "ambiguousCodeTokens": [
+        "@"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token",
+        "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 20,
-      "bulletSha256": "19478c821b7c928b0f156420a2e536925961032a7ebfad875056942a18ac6923",
+      "bulletSha256": "e68d6d45d20a1f7169fe7410462d1dfdc7e82d2f0bb1c39d56377a6870740980",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -238,55 +256,7 @@
     },
     {
       "sourceLine": 21,
-      "bulletSha256": "6a570f10a8395cbc3e741386f6b66b1e24aca842619803163b3b8aa9acb4cb50",
-      "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [
-        "pkill"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token",
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 22,
-      "bulletSha256": "06c9dda9050ae37c3a9fbed06f6a9ddd60e88d4e36edfb5450bb2f1cbd14f92d",
-      "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "slash-command",
-          "identifier": "/status",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [
-        "claude doctor",
-        "claude update"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token"
-      ]
-    },
-    {
-      "sourceLine": 23,
-      "bulletSha256": "2d8e25644b4dabc00aad2d3d1605e8ab0b3f68c01309527e5fcafe2db2a6f4b1",
-      "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [
-        "FileChanged"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token",
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 24,
-      "bulletSha256": "9358dc1163db752d0e1682da5ad5852642828b705b855ba13ec167e7a0aaef35",
+      "bulletSha256": "10c22295349876eb897180ec46346ac0e0d75d309f69fef9faa339d481fbdf0e",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -296,23 +266,18 @@
       ]
     },
     {
-      "sourceLine": 25,
-      "bulletSha256": "0c8d55eedb853cffc5ac8d5dd8febf2f9e4a7b60a671b023b22e8dc33164da89",
+      "sourceLine": 22,
+      "bulletSha256": "2893ce084a6ec98a04f02ee8a4972a99f1e8da431182839de2646a4ed0d1aca4",
       "changeKind": "fixed",
       "facts": [
         {
           "kind": "slash-command",
-          "identifier": "/model",
+          "identifier": "/login",
           "confidence": "medium"
         },
         {
-          "kind": "slash-command",
-          "identifier": "/effort",
-          "confidence": "medium"
-        },
-        {
-          "kind": "slash-command",
-          "identifier": "/fast",
+          "kind": "path-or-config-key",
+          "identifier": "/",
           "confidence": "medium"
         }
       ],
@@ -321,8 +286,83 @@
       "reviewReasons": []
     },
     {
+      "sourceLine": 23,
+      "bulletSha256": "652a218194755d480759b7833e02d7bf6a4595664b923a3293f0c1ae2c6a9edd",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/plan",
+          "confidence": "medium"
+        },
+        {
+          "kind": "slash-command",
+          "identifier": "/goal",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "UserPromptSubmit"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
+      ]
+    },
+    {
+      "sourceLine": 24,
+      "bulletSha256": "7ef9d48811cca009f0fb440641bd243224676069f906a1971e5239e175e4fe4c",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/cd",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "AGENTS.md",
+        "InstructionsLoaded"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
+      ]
+    },
+    {
+      "sourceLine": 25,
+      "bulletSha256": "ec6136f90e6e953178a6240c061646f08218db8eecb0b78b3d4f47c068b98edd",
+      "changeKind": "fixed",
+      "facts": [],
+      "ambiguousCodeTokens": [
+        "context: fork",
+        "maxTurns",
+        "general-purpose"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token",
+        "no-typed-identifier-extracted"
+      ]
+    },
+    {
       "sourceLine": 26,
-      "bulletSha256": "9703b693e9afe40b7b84ef69e107a97d3d32fdbfe56762018b043c35f1d75194",
+      "bulletSha256": "1f2df13651adf001fb9841974448a0792f48e25e8564ceffca4d01d811a39585",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/login",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [],
+      "needsReview": true,
+      "reviewReasons": []
+    },
+    {
+      "sourceLine": 27,
+      "bulletSha256": "2550ad8d9e24b798f34fbff409de07e38bea4d6c8b8578754647936c53dd78ca",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -332,12 +372,12 @@
       ]
     },
     {
-      "sourceLine": 27,
-      "bulletSha256": "68bb70ed3677a45b1fe6b9703feb37f06112dae8e4b9eb522f06beb2677341e1",
+      "sourceLine": 28,
+      "bulletSha256": "2f200aa1b9b99c965ef7fa4aedfe1feec474ad41ff14bede729a419047cb4f08",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "settings.json"
+        "tools.listChanged"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -346,39 +386,21 @@
       ]
     },
     {
-      "sourceLine": 28,
-      "bulletSha256": "63cbb8a766c69efee9051aba5c9778a5692855f29ea2afa83e37b8bad78b7450",
-      "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "setting",
-          "identifier": "cleanupPeriodDays",
-          "confidence": "high"
-        }
-      ],
-      "ambiguousCodeTokens": [
-        "managed-settings.json",
-        "sandbox.failIfUnavailable"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "possible-schema-or-catalog-impact",
-        "ambiguous-code-token"
-      ]
-    },
-    {
       "sourceLine": 29,
-      "bulletSha256": "8efac56a8ceeca4bfbb0b5683678ac1523d9e38a048b3c50b6caf669ec5e72b1",
+      "bulletSha256": "5e3004e2310e8992a0815c747bcb20c9a3ab066f86acdb5d19cd321187e56dcd",
       "changeKind": "fixed",
       "facts": [
         {
-          "kind": "setting",
-          "identifier": "cleanupPeriodDays",
+          "kind": "environment-variable",
+          "identifier": "CLAUDE_CODE_EFFORT_LEVEL",
           "confidence": "high"
         }
       ],
       "ambiguousCodeTokens": [
-        "Settings"
+        "low",
+        "medium",
+        "auto",
+        "unset"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -388,24 +410,7 @@
     },
     {
       "sourceLine": 30,
-      "bulletSha256": "292d1c3709498e809dccd7eb60488b4e1af4c2c554076f4282ef1941b6536c1c",
-      "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "environment-variable",
-          "identifier": "CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS",
-          "confidence": "high"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "possible-schema-or-catalog-impact"
-      ]
-    },
-    {
-      "sourceLine": 31,
-      "bulletSha256": "b38659eaa5537a223e4932a724730b549d5a67a35faa5cb4da55552e593c8ab1",
+      "bulletSha256": "e2953e60a695e206b2a4381526165d870f52cb058a66f16ef6973e32f9d5afdf",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -415,30 +420,8 @@
       ]
     },
     {
-      "sourceLine": 32,
-      "bulletSha256": "61af39abfd2f19387e8ad0414b8bcd806958ff0dffdb1a4f73655b1eb3f69bd0",
-      "changeKind": "fixed",
-      "facts": [
-        {
-          "kind": "cli-option",
-          "identifier": "--teleport",
-          "confidence": "high"
-        },
-        {
-          "kind": "slash-command",
-          "identifier": "/teleport",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "possible-schema-or-catalog-impact"
-      ]
-    },
-    {
-      "sourceLine": 33,
-      "bulletSha256": "269b994d562e363bc0fb796ef22a9d0701c5c855c1c8c2ca68443b5053c78452",
+      "sourceLine": 31,
+      "bulletSha256": "d6b9f0159fbfaceb3161b8dc44556899a6b5dde4c3e40e0e16e9069b9669bc74",
       "changeKind": "fixed",
       "facts": [
         {
@@ -452,34 +435,105 @@
       "reviewReasons": []
     },
     {
-      "sourceLine": 34,
-      "bulletSha256": "6af3da481c15b9eb0bbaaecb4ec426138dec84fbe2f496ed09a7e7d43cf31515",
+      "sourceLine": 32,
+      "bulletSha256": "c9b3adb516cd2f2a505cce09b704e078aecfde36d461941276fe24eea6908797",
       "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
+      "facts": [
+        {
+          "kind": "environment-variable",
+          "identifier": "ANTHROPIC_API_KEY",
+          "confidence": "high"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "claude plugin eval"
+      ],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "possible-schema-or-catalog-impact",
+        "ambiguous-code-token"
       ]
     },
     {
-      "sourceLine": 35,
-      "bulletSha256": "ad3e529af55d2bfa8941b7081c76e09f70766db647e22979a18f1af3e4997e7a",
+      "sourceLine": 33,
+      "bulletSha256": "9248fd43bd1fbb95325f5381a48433d8c8d3a7034669f26d629be577f848f6f7",
       "changeKind": "fixed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "environment-variable",
+          "identifier": "ANTHROPIC_AUTH_TOKEN",
+          "confidence": "high"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "possible-schema-or-catalog-impact"
+      ]
+    },
+    {
+      "sourceLine": 34,
+      "bulletSha256": "8314a52732d9b37e50edaed0dac725413020fae59e53a6390eba56e0a03032bb",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/desktop",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [],
+      "needsReview": true,
+      "reviewReasons": []
+    },
+    {
+      "sourceLine": 35,
+      "bulletSha256": "48e84ed149288c6df87cd9e11a67cca55d093b9b5f5ca5bd3a7facf61b25a512",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/btw",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "f"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
       ]
     },
     {
       "sourceLine": 36,
-      "bulletSha256": "7a813008e8086f70c2abec9574cc51fe2d72d7f77cac8dc5ead9697ecb315ef9",
+      "bulletSha256": "e418f217053e23c3e759c070c5fc189fdb72c792c5a19d1d37bf3b3bec76e1ec",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "cli-option",
+          "identifier": "--plugin-dir",
+          "confidence": "high"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "cp",
+        "sed"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "possible-schema-or-catalog-impact",
+        "ambiguous-code-token"
+      ]
+    },
+    {
+      "sourceLine": 37,
+      "bulletSha256": "86ae0c4d9f8322feb7e7e0130291c6796ccffaeabf3cb085428d108a57cc407d",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "claude attach"
+        "claude agents",
+        "claude respawn"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -488,30 +542,22 @@
       ]
     },
     {
-      "sourceLine": 37,
-      "bulletSha256": "18e5995c0f9b28fef51801e741ae4139607bfc727cebaa29ade4fde6e2b69ab3",
-      "changeKind": "fixed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
       "sourceLine": 38,
-      "bulletSha256": "987bec605e89fd9cdaba502ebc1abf3c7edd2a7d9fb0be76a0c893894ce1597b",
+      "bulletSha256": "8f555757e9923eb21255da071f33d52e59031ab61dca70df913240121248b097",
       "changeKind": "fixed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "claude purge"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 39,
-      "bulletSha256": "bf3a57beaff4a3ed63eac29973d0d429a3251d48056800f7ba5aad4b556fdc47",
+      "bulletSha256": "4998f9cf318f8ce96c9e02a2fe6f195a3939f317d4041ac356f2817c5e5a25bd",
       "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -522,8 +568,8 @@
     },
     {
       "sourceLine": 40,
-      "bulletSha256": "1f53583562643309c2329c5c703c3d01708a07d92ec1b638f012a683e0725ba3",
-      "changeKind": "changed",
+      "bulletSha256": "60240e85742285d9b9a84e958a868b9e48b5c5c4e69959176a1d7ed4b2b48c0c",
+      "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
@@ -533,8 +579,8 @@
     },
     {
       "sourceLine": 41,
-      "bulletSha256": "137d39509743ac20b544a3592bd275b3fa4aacb0616b886eab1dd89e5527038c",
-      "changeKind": "changed",
+      "bulletSha256": "66025164ad29ab308dc7fdbfe168aeb3e0c78b4b599f5f4a174f61bdba796f50",
+      "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
@@ -544,8 +590,8 @@
     },
     {
       "sourceLine": 42,
-      "bulletSha256": "1b66eeab2907c62f2a438dcd7c33ceec7c91be8b57f9e7d401ea203ce690f75d",
-      "changeKind": "changed",
+      "bulletSha256": "baadd55b92d0c8514423d7e6cff101fa846d702249a944bb8365ca4757c8e740",
+      "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
@@ -555,50 +601,37 @@
     },
     {
       "sourceLine": 43,
-      "bulletSha256": "29873edddb8e80d5254170f1b95c879790bdad91d67d6fb74954d3700e58bb5f",
-      "changeKind": "changed",
+      "bulletSha256": "e700d0e203dd3085d8b0a461bab4dca025963381d27c201c04b17571845a4cc9",
+      "changeKind": "fixed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "eager_input_streaming"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 44,
-      "bulletSha256": "9e586d6020ad734b0dde0419c702445723da5750a9847ba3487eea1618feb64b",
-      "changeKind": "changed",
+      "bulletSha256": "319409276e7dd2b1ebf62a57c826a9d677d8e6456e82cc7b598517c62d119d19",
+      "changeKind": "fixed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "bitbucket.org",
+        "ssh.bitbucket.org"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 45,
-      "bulletSha256": "f195d35fc454fcd6229f41cb4dac99caaa494d13430973d68de664ecd86b4898",
-      "changeKind": "changed",
-      "facts": [
-        {
-          "kind": "slash-command",
-          "identifier": "/compact",
-          "confidence": "medium"
-        },
-        {
-          "kind": "slash-command",
-          "identifier": "/rewind",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": []
-    },
-    {
-      "sourceLine": 46,
-      "bulletSha256": "bc52b61ac993d44b4fad05efaa60324c3f4d7fd737cfc4f7a14ee13d6865aa21",
-      "changeKind": "changed",
+      "bulletSha256": "d9e479452a2718d8385fdb6e2d062c260438255df2cf3b9fa235538aec75bb5a",
+      "changeKind": "fixed",
       "facts": [],
       "ambiguousCodeTokens": [],
       "needsReview": true,
@@ -607,8 +640,28 @@
       ]
     },
     {
+      "sourceLine": 46,
+      "bulletSha256": "da72882c4c5f39dc811df8521ea96fd2f5995cecf35f2ec9423ef7967f2e65fe",
+      "changeKind": "fixed",
+      "facts": [
+        {
+          "kind": "path-or-config-key",
+          "identifier": "~/.ssh",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "allowRead",
+        "~"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
+      ]
+    },
+    {
       "sourceLine": 47,
-      "bulletSha256": "4e57d8e30c13b76c8d943c1b0b4980dc6a1a8e2892f933da497abc189252aea2",
+      "bulletSha256": "23422ca1b7d9ab038fc6b478188029d48b82a30c50ee6f313f0bc7c7b29f8da8",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -619,29 +672,47 @@
     },
     {
       "sourceLine": 48,
-      "bulletSha256": "49e2a210421f4e587a951e6fe3a4056ce2d7f4ce2949c5da2f2dc1219c286c7f",
+      "bulletSha256": "bbafded964953fa138e6a07d41138dd79b105b5966daf9b0ab060d1cf4a9948b",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "sysctl",
+        "hw.ncpu"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 49,
-      "bulletSha256": "1b3282edd4debb50495ef50c41d2c1eea09793035acc893a6284e7fc721f5b7d",
+      "bulletSha256": "d736106708176feb098bdb99a5e02cac4856a359db78e21643e2eabf434e7254",
       "changeKind": "changed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "path-or-config-key",
+          "identifier": "~/.ssh",
+          "confidence": "medium"
+        },
+        {
+          "kind": "path-or-config-key",
+          "identifier": "~/.aws",
+          "confidence": "medium"
+        },
+        {
+          "kind": "path-or-config-key",
+          "identifier": "~/.okta",
+          "confidence": "medium"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
+      "reviewReasons": []
     },
     {
       "sourceLine": 50,
-      "bulletSha256": "9b9c7643670da35ff9dde83edd18297d50a403a7321484eab9badf08e8576767",
+      "bulletSha256": "9f3180a108fdaa25382002ab7d781563ff30ee41f391e104e85bc00b91ee696d",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -652,7 +723,24 @@
     },
     {
       "sourceLine": 51,
-      "bulletSha256": "80a6ebe75540e323e8d407fc7d8e14982b785dfde92b08504ba9b4136f36e2b9",
+      "bulletSha256": "0f7de496ccfe096e2834c54398afeb20fd8fcd9d65202b6a46d08850a1ba9742",
+      "changeKind": "changed",
+      "facts": [
+        {
+          "kind": "cli-option",
+          "identifier": "-p",
+          "confidence": "high"
+        }
+      ],
+      "ambiguousCodeTokens": [],
+      "needsReview": true,
+      "reviewReasons": [
+        "possible-schema-or-catalog-impact"
+      ]
+    },
+    {
+      "sourceLine": 52,
+      "bulletSha256": "795e3466a979ef87ae336998e8c1aa6e3e395127319c24c723c4533c00a5567e",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -662,24 +750,8 @@
       ]
     },
     {
-      "sourceLine": 52,
-      "bulletSha256": "c2610a56b779efd505abc4d5acf4d363ff45509bb4b6f08092d3f3d42d5a4161",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [
-        "sandbox.filesystem.allowRead",
-        "sandbox.credentials.preset",
-        "\"none\""
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token",
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
       "sourceLine": 53,
-      "bulletSha256": "6cc40fa3f869f9d03489d52c3f6f78afd02487521236d4781e441e7798e2fc3e",
+      "bulletSha256": "608dda8ddf603792658c03b7c635434e76a558c188d8652c3ebeea626b73035d",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -690,13 +762,11 @@
     },
     {
       "sourceLine": 54,
-      "bulletSha256": "4e6ea5ccfbf24ce5c9a01c1ff08e2e31c3dd575e2d5f006ceb86122ec7d2ea04",
+      "bulletSha256": "60153408d9f4713a90352927a7924edf7a106c6719b59268198920f5ba36db0e",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "sandbox.credentials.preset",
-        "\"none\"",
-        "parentSettingsBehavior: \"merge\""
+        "claude"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -706,33 +776,7 @@
     },
     {
       "sourceLine": 55,
-      "bulletSha256": "0186f2eaad76b5e65a7bdc32d481d13a0a1b48b5be8596ed09b67e04b3a68f94",
-      "changeKind": "changed",
-      "facts": [
-        {
-          "kind": "path-or-config-key",
-          "identifier": "~/.claude.json",
-          "confidence": "medium"
-        },
-        {
-          "kind": "path-or-config-key",
-          "identifier": "/",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [
-        "IS_DEMO",
-        "projects[\"<path>\"].hasTrustDialogAccepted",
-        "true"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token"
-      ]
-    },
-    {
-      "sourceLine": 56,
-      "bulletSha256": "6c660cd40d933d5937881acdb8200113449b52e99915f4b22514b08ac16da9e8",
+      "bulletSha256": "86962b760fe585832588431fab4b345c522f2e7bfb1561a9830571303716e9d9",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -742,23 +786,37 @@
       ]
     },
     {
-      "sourceLine": 57,
-      "bulletSha256": "e743fd2d63b4af46f8b0d12378ec3d406dbbf48c83d97808862b07c2315a7bc5",
+      "sourceLine": 56,
+      "bulletSha256": "dd0a54dff5a61cf095aa62d8fd1a4831cdaadd151b4cd8cbffd4b000ce733e73",
       "changeKind": "changed",
       "facts": [
         {
-          "kind": "cli-option",
-          "identifier": "-p",
-          "confidence": "high"
+          "kind": "path-or-config-key",
+          "identifier": "~/Library/Containers",
+          "confidence": "medium"
         },
         {
-          "kind": "cli-option",
-          "identifier": "--allow-account-switch",
-          "confidence": "high"
-        },
+          "kind": "path-or-config-key",
+          "identifier": "~/Library/Group Containers",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "rg"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token"
+      ]
+    },
+    {
+      "sourceLine": 57,
+      "bulletSha256": "7cb918e2d59a7e7b6dc125b32a83e4b1bb0c8b5811c2388bf9e1911a5bb07da3",
+      "changeKind": "changed",
+      "facts": [
         {
           "kind": "environment-variable",
-          "identifier": "CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG",
+          "identifier": "CLAUDE_CODE_DISABLE_SHELL_HEAD_START",
           "confidence": "high"
         }
       ],
@@ -770,34 +828,27 @@
     },
     {
       "sourceLine": 58,
-      "bulletSha256": "2c53d688b8b99268fd562198b429b3ad65fb140da1c2f225dbbd62b02300560a",
+      "bulletSha256": "0cf22bf19a38fc685c137e0b0b673d025959ec6b348ce0d9987ae385d5f287c9",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "PreToolUse",
+        "PermissionRequest"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 59,
-      "bulletSha256": "a76e3b0dd43321b67ad4e767120b318d15704c73394920fcc29d94115b5f6b0f",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 60,
-      "bulletSha256": "1f7bbf035b1360a31d9c6d5945999e8614caba3c083caf4b522c35f5b95ae43c",
+      "bulletSha256": "9cd3e247232279b9382798c80a773a68ba754c0e979ab6ecf0ca483164aa186b",
       "changeKind": "changed",
       "facts": [
         {
           "kind": "cli-option",
-          "identifier": "--callback-port",
+          "identifier": "-p",
           "confidence": "high"
         }
       ],
@@ -808,23 +859,42 @@
       ]
     },
     {
-      "sourceLine": 61,
-      "bulletSha256": "4010c9e93147bb39bd4cc06e2d31c74eece25f78f40890c10151160bf759f008",
+      "sourceLine": 60,
+      "bulletSha256": "5bb774dc40ea1c6f5dcc035a58d48fbf2d76c2d549f005fa77458e070ad83037",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "claude mcp get",
+        "Authorization",
+        "[REDACTED]"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
+        "no-typed-identifier-extracted"
+      ]
+    },
+    {
+      "sourceLine": 61,
+      "bulletSha256": "c315ba56e4f7c3ddce2de69631ef652020494e7e5a9676e8b03d59c76888b4b9",
+      "changeKind": "changed",
+      "facts": [],
+      "ambiguousCodeTokens": [
+        "anthropic/maxResultSizeChars"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 62,
-      "bulletSha256": "19e299dba9a65ed013e69a83d31b3a0c97d8dc00df386db305a271e4c1ce70e6",
+      "bulletSha256": "94c8a533fc60f5143dd3a44f24a6f100e86e1e5da3b87e6d5e075bac85e586fe",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "enter to confirm"
+        "npm ci"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -834,11 +904,11 @@
     },
     {
       "sourceLine": 63,
-      "bulletSha256": "58a609a550ea403d41ab32eb34c0a5f624ea2f3f638b2b2012df7e88a0e23adf",
+      "bulletSha256": "27de9c02c5fc09debe817bf794decb202563ee7de862a4d7d18daec5dd1eb8d4",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [
-        "desktop"
+        "OTEL_LOG_TOOL_DETAILS"
       ],
       "needsReview": true,
       "reviewReasons": [
@@ -848,48 +918,39 @@
     },
     {
       "sourceLine": 64,
-      "bulletSha256": "962bf46ece4ad478e7dd9cd2ad97f852d447d0c081c5e0363a8f69bce27bd8f9",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [
-        "PreToolUse",
-        "rm"
-      ],
-      "needsReview": true,
-      "reviewReasons": [
-        "ambiguous-code-token",
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 65,
-      "bulletSha256": "37ead3f879f1857d2257c2ea5a76c8a76ebd3bf72dc970d2cd31f7a31d202583",
-      "changeKind": "changed",
-      "facts": [
-        {
-          "kind": "path-or-config-key",
-          "identifier": ".lnk",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": []
-    },
-    {
-      "sourceLine": 66,
-      "bulletSha256": "c37172b84e3f81cf98ef715a9bb64366e53d30876a2a1260529bb200b93bf67b",
+      "bulletSha256": "628de8bee2754d34f9fc5fc924090c9491ff232aa4442a6032fd8bdfa2148d43",
       "changeKind": "changed",
       "facts": [
         {
           "kind": "cli-option",
-          "identifier": "--health-host",
-          "confidence": "medium"
+          "identifier": "--strict",
+          "confidence": "high"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "claude plugin validate",
+        "bin/"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "possible-schema-or-catalog-impact",
+        "ambiguous-code-token"
+      ]
+    },
+    {
+      "sourceLine": 65,
+      "bulletSha256": "0d3e46a7795f8189540ccfdfbe150520aa02c5dc66e3956e95e246c1c1e08a47",
+      "changeKind": "changed",
+      "facts": [
+        {
+          "kind": "environment-variable",
+          "identifier": "ANTHROPIC_BEDROCK_BASE_URL",
+          "confidence": "high"
         },
         {
-          "kind": "slash-command",
-          "identifier": "/readyz",
-          "confidence": "medium"
+          "kind": "environment-variable",
+          "identifier": "CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING",
+          "confidence": "high"
         }
       ],
       "ambiguousCodeTokens": [],
@@ -899,8 +960,26 @@
       ]
     },
     {
+      "sourceLine": 66,
+      "bulletSha256": "7f0915283bea7e51989c3ae0491293159df0ecf040bcad2e0324734df755a202",
+      "changeKind": "changed",
+      "facts": [],
+      "ambiguousCodeTokens": [
+        "bwrap",
+        "socat",
+        "PATH",
+        "sandbox.bwrapPath",
+        "sandbox.socatPath"
+      ],
+      "needsReview": true,
+      "reviewReasons": [
+        "ambiguous-code-token",
+        "no-typed-identifier-extracted"
+      ]
+    },
+    {
       "sourceLine": 67,
-      "bulletSha256": "fc5a3ad7a1be6aadef0aab2b2190339f826c1277966130f9d12725fc5d5aa6d8",
+      "bulletSha256": "8fa4d1975eeedf079c313ad5e460966f66b08927bb9f8a15e8905035fad8b976",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -911,18 +990,26 @@
     },
     {
       "sourceLine": 68,
-      "bulletSha256": "bc82046d218a81c849cae247901a33f849d733b4032a5ccb61bd6b209b1822a9",
+      "bulletSha256": "569d9f3abcb65150523460e0055329857455f2d2d4ff0450a5339ab0dd47868e",
       "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/metrics",
+          "confidence": "medium"
+        }
+      ],
+      "ambiguousCodeTokens": [
+        "claude_code_self_hosted_runner_session_queue_wait_seconds"
+      ],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "ambiguous-code-token"
       ]
     },
     {
       "sourceLine": 69,
-      "bulletSha256": "3d13b4b1281a07858ea63b02db996420fe4a3b06df0b76d379ab5364d133e688",
+      "bulletSha256": "27538932a0a3386c8ae4dd3bd4ae51694f9f759de14d9cfa7cef3738b8645105",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -933,7 +1020,7 @@
     },
     {
       "sourceLine": 70,
-      "bulletSha256": "9c2d3b1767e582888452577fad9fef31edd44eb94337fff0e282513b824d6d77",
+      "bulletSha256": "1c6f1041f7bd20fe57ad9ee3d266ed06ca6c7b3532d1c719ec777febddfd17ea",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -944,7 +1031,7 @@
     },
     {
       "sourceLine": 71,
-      "bulletSha256": "d0c31b9fa9887c8c45dc7b3f85bdb4b733eb4d9850bc3cdccd5111e947e59edd",
+      "bulletSha256": "39f96fa7b0687b69f49897d78dcc1816fb4472fa4a5637561a04823132d15615",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -955,50 +1042,29 @@
     },
     {
       "sourceLine": 72,
-      "bulletSha256": "c77e4542a8459e95bf247ccaf9024931a07df7ba5accc84c5bb7e12d28593272",
+      "bulletSha256": "aef9b123f1096e3963766db87a8bac1f6fcee57c4d9b7b31a2a06df3df67e2f1",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [
-        "git",
-        "symbolic-ref",
-        "for-each-ref",
-        "version",
-        "refs/worktree/"
-      ],
+      "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 73,
-      "bulletSha256": "849ee1d08a7fa7adb1f5300263411df63c11c9e95455f1237b6384f15d8cff4a",
+      "bulletSha256": "b65c9030194637319c8bea1608958f4e7ee27d0048785570c31ab3c8a21df957",
       "changeKind": "changed",
-      "facts": [
-        {
-          "kind": "cli-option",
-          "identifier": "--session-args-file",
-          "confidence": "medium"
-        },
-        {
-          "kind": "cli-option",
-          "identifier": "--sdk-url",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [
-        "CLAUDE_CONFIG_DIR"
-      ],
+      "facts": [],
+      "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "possible-schema-or-catalog-impact",
-        "ambiguous-code-token"
+        "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 74,
-      "bulletSha256": "2ebbafdef5c44f02bc11584e2c328b2124e1d758345f75a23777fe9c4bb0b4b6",
+      "bulletSha256": "072ec914f666e356e4d7beff19415ed24ed023b96723a5a2dcd64b66fcad54f8",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1009,18 +1075,21 @@
     },
     {
       "sourceLine": 75,
-      "bulletSha256": "2a8a1000d9c98f0e0886c7cef0b7ab30541b203b759b8fb61c536e8731e1027f",
+      "bulletSha256": "4aad50e131533c13e0423ef970b6ddf941555b40fcb0ad1ffd8b6805c8983ae6",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "<task>"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 76,
-      "bulletSha256": "e951a8cce6b0e6ecbc9b303d30e7e99d788f449aec75782bf68220c340530664",
+      "bulletSha256": "e31864d5e2ce47291d16f0fb497c8762ceba8d39a9bc6ed0227223f03b0d3f36",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1031,18 +1100,27 @@
     },
     {
       "sourceLine": 77,
-      "bulletSha256": "ec1be72f8e163728063798699828f30c303114cd7f5591371b0436dc008321f3",
+      "bulletSha256": "710191aa20eeed556a0f9b237b8041678f485522339bc95d861ff618b8417bf4",
       "changeKind": "changed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "slash-command",
+          "identifier": "/review",
+          "confidence": "medium"
+        },
+        {
+          "kind": "slash-command",
+          "identifier": "/new",
+          "confidence": "medium"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
+      "reviewReasons": []
     },
     {
       "sourceLine": 78,
-      "bulletSha256": "9e875b286ae3565dfb0760a9de54e1745dfc89ec3342ef51cc52cc2b511f23e7",
+      "bulletSha256": "689288a2529f199cbe1a4bd5d84e43946c6eca6342e9bc0081d08dc66ad10da9",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1053,7 +1131,7 @@
     },
     {
       "sourceLine": 79,
-      "bulletSha256": "7eee586b75683358d3005e77e9817af1eb5f1ba140a01e92d4954393f89cbfda",
+      "bulletSha256": "083ace1d20bb81e4d093e71ad8c2302ac2bbae490ad7d0d7475cfc984157db4d",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1064,21 +1142,18 @@
     },
     {
       "sourceLine": 80,
-      "bulletSha256": "d15a5b31d9956d6826462c6ba24251eaafda215931dec448eff3aa13066ae90e",
+      "bulletSha256": "5b25fe7f2d6e92839a50c579d8fb43e43b803376853a511455f893a9dae1fbcf",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [
-        "@terminal"
-      ],
+      "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 81,
-      "bulletSha256": "8c367b98df740c7ddaa867e2a9474395c0ae093b22a201b952be2d3f15a358ba",
+      "bulletSha256": "59e015231e6e7675a12c9ff4823ff3fc8bc1ad0f03f98b0be7a51d37c1f9a197",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1089,18 +1164,24 @@
     },
     {
       "sourceLine": 82,
-      "bulletSha256": "4dc284abc15e9e77beceb86898d0ad973737a21af78e94e810e2071ac8bdedd2",
+      "bulletSha256": "163213f7a824518ea09ac6a60403a4e6c69c0084dece7bfa33e36600b405a560",
       "changeKind": "changed",
-      "facts": [],
+      "facts": [
+        {
+          "kind": "environment-variable",
+          "identifier": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+          "confidence": "high"
+        }
+      ],
       "ambiguousCodeTokens": [],
       "needsReview": true,
       "reviewReasons": [
-        "no-typed-identifier-extracted"
+        "possible-schema-or-catalog-impact"
       ]
     },
     {
       "sourceLine": 83,
-      "bulletSha256": "de31b2f89190ec90c6bea158f2fd33e813295b62048f277a766bfed1c30e1754",
+      "bulletSha256": "97c60d8733f659b1d4671fb0398a9bf6093ad28921c0182b9f20f179413d3cd8",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1111,18 +1192,21 @@
     },
     {
       "sourceLine": 84,
-      "bulletSha256": "ce2364def9452e64ad7d4ef443e813ce59f84c75824d53e9fc6d845c6f52a98b",
+      "bulletSha256": "70e4a7c4cdb5b7bbfe24a6cb7106f8e4e4396190003a5ddc91796d82547b44c7",
       "changeKind": "changed",
       "facts": [],
-      "ambiguousCodeTokens": [],
+      "ambiguousCodeTokens": [
+        "__init__.py"
+      ],
       "needsReview": true,
       "reviewReasons": [
+        "ambiguous-code-token",
         "no-typed-identifier-extracted"
       ]
     },
     {
       "sourceLine": 85,
-      "bulletSha256": "aa61a6b7d8e22fe6291c74bed28b1b71e41ef7665a1a1a9e0429a4bc50da2b18",
+      "bulletSha256": "7668ac250362d5a4d55ddb73ab1b7d3277b48c6963c57a9bdfcb036e22d80c33",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1133,7 +1217,7 @@
     },
     {
       "sourceLine": 86,
-      "bulletSha256": "ab51a9292ff4b9843d6123679afc1fcdc68de3f9a8c9847d6b0d71141b16224d",
+      "bulletSha256": "297636005c8cc72c96ff780baadb2d9bf5161060d2f30b68e6c2b70d6ac3f4da",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1144,88 +1228,7 @@
     },
     {
       "sourceLine": 87,
-      "bulletSha256": "a27db63093183e3a665acba9e7eea3b85a776789d83c21929a32a5376a32daf0",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 88,
-      "bulletSha256": "f51881b5a4b90e9c263ae360f2b6b2726fd777e6ba6bb1432bbd73dec8766534",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 89,
-      "bulletSha256": "0a23444036d9b5aa99490862fb22ec8f93571ee2748a1f99208f9a87f45eb6f6",
-      "changeKind": "changed",
-      "facts": [
-        {
-          "kind": "slash-command",
-          "identifier": "/goal",
-          "confidence": "medium"
-        }
-      ],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": []
-    },
-    {
-      "sourceLine": 90,
-      "bulletSha256": "630733521bbc6f905dcb1e72295f085a2da825b1968146606c6896a1e89170e7",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 91,
-      "bulletSha256": "bbdc1660fbb86a681162427bb8be93e9307b922400dbdaf4c90b3852da922101",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 92,
-      "bulletSha256": "606b5220ea92edc90d55f7b4b14f12b1a4cc117a5de47181cd597c5c93c8cdfa",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 93,
-      "bulletSha256": "a5b388f9aab647d195dfbf5bccc21789299e49d4b3e8eabfa88c81eac816df51",
-      "changeKind": "changed",
-      "facts": [],
-      "ambiguousCodeTokens": [],
-      "needsReview": true,
-      "reviewReasons": [
-        "no-typed-identifier-extracted"
-      ]
-    },
-    {
-      "sourceLine": 94,
-      "bulletSha256": "c3b6f477c688b5f26d55e02dfe3468f5fb54c34369b53140d1ed06d4a40164ab",
+      "bulletSha256": "e6329e5c0969418348fea8e88f7c5aac2bd8ec6d363515e040f014a32fde722d",
       "changeKind": "changed",
       "facts": [],
       "ambiguousCodeTokens": [],
@@ -1238,7 +1241,7 @@
   "releaseHintSource": {
     "changelog": "matchingTagChangelog",
     "githubReleaseNotes": "githubReleaseNotes",
-    "publishedAt": "2026-12-09T20:25:55Z"
+    "publishedAt": "2026-12-11T19:54:56Z"
   },
   "releaseHintPolicy": "Hints never mutate schemas or catalogs automatically. Deterministic evidence and validation are required; ambiguous entries enter human review.",
   "rawProseRedistributed": false,
@@ -1275,7 +1278,7 @@
     "x-status": "exact-release-binary-validator-corroborated",
     "x-binary": {
       "source": "platformBinary",
-      "sha256": "7ed575937424744e244f16560d71438c1f4e77f3d1487b24d153d2750eb4baaa",
+      "sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
       "pathInPackage": "package/claude",
       "commandBindingPatternCorroborated": true,
       "commandBindingValidatorMessageCorroborated": true
