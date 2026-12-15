@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "artifactKind": "cli-surface-catalog",
-  "claudeCodeVersion": "2.1.346",
+  "claudeCodeVersion": "2.1.348",
   "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-  "binarySha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+  "binarySha256": "4b9d91c439fe61367d06c797a894a59838b82b8b381425660361cf04cfcc5257",
   "probePolicy": {
     "allowedOperations": [
       "--version",
@@ -19,7 +19,7 @@
     "maximumCommands": 80,
     "rawHelpRedistributed": false
   },
-  "versionOutput": "2.1.346 (Claude Code)",
+  "versionOutput": "2.1.348 (Claude Code)",
   "commands": [
     {
       "commandPath": [
@@ -33,8 +33,8 @@
       "signal": null,
       "timedOut": false,
       "outputExceeded": false,
-      "helpSha256": "fdfe80512f8f22c730456ea50883ea311d0c1f9b6a24a3506bc0f0de02203e00",
-      "helpBytes": 22771,
+      "helpSha256": "6da37b83327834b7634c4cb2078d8bc53b4a18679eefaa41f8412e0ce4ac8de5",
+      "helpBytes": 22769,
       "usage": "claude [options] [command] [prompt]",
       "arguments": [
         {
@@ -7507,6 +7507,11 @@
       "exposedByHelpProbe": true
     },
     {
+      "name": "--description",
+      "documentedTopLevel": false,
+      "exposedByHelpProbe": true
+    },
+    {
       "name": "--desktop",
       "documentedTopLevel": true,
       "exposedByHelpProbe": true
@@ -8102,5 +8107,5 @@
       "exposedByHelpProbe": true
     }
   ],
-  "unclassifiedStaticCandidateCount": 3342
+  "unclassifiedStaticCandidateCount": 3416
 }

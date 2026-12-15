@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "keybindings-surface-catalog",
-  "claudeCodeVersion": "2.1.346",
+  "claudeCodeVersion": "2.1.348",
   "surface": {
     "product": "Claude Code CLI terminal UI",
     "interface": "keybindings",
@@ -23,6 +23,10 @@
     },
     {
       "action": "agents:desktop",
+      "status": "exact-binary-token-candidate"
+    },
+    {
+      "action": "agents:findagents",
       "status": "exact-binary-token-candidate"
     },
     {
@@ -75,10 +79,6 @@
     },
     {
       "action": "chat:increaseEffort",
-      "status": "exact-binary-token-candidate"
-    },
-    {
-      "action": "chat:sendNowHintPresschoose",
       "status": "exact-binary-token-candidate"
     },
     {
@@ -2424,7 +2424,7 @@
     "x-status": "exact-release-binary-validator-corroborated",
     "x-binary": {
       "source": "platformBinary",
-      "sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+      "sha256": "4b9d91c439fe61367d06c797a894a59838b82b8b381425660361cf04cfcc5257",
       "pathInPackage": "package/claude",
       "commandBindingPatternCorroborated": true,
       "commandBindingValidatorMessageCorroborated": true
@@ -2432,7 +2432,7 @@
   },
   "binary": {
     "source": "platformBinary",
-    "sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+    "sha256": "4b9d91c439fe61367d06c797a894a59838b82b8b381425660361cf04cfcc5257",
     "pathInPackage": "package/claude",
     "commandBindingPatternCorroborated": true,
     "commandBindingValidatorMessageCorroborated": true
