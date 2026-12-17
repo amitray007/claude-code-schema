@@ -286,6 +286,10 @@ function referenceSections(markdown, startHeading) {
       const scopeLink = /\[`?([^\]`]+)`?\]\(#scopes\)/.exec(scopeText)?.[1];
       const scopeLabel = (scopeLink ?? scopeText.split(/\.(?:\s|$)/)[0]).trim();
       const removedIn = /Removed in v([0-9]+(?:\.[0-9]+)*)/.exec(section)?.[1] ?? null;
+      // Upstream also retires server-side features by date ("Removed on
+      // December 7, 2026"). Live docs describe only the latest release, so a
+      // dated removal means the key is gone from it.
+      const removedOn = /Removed on ([A-Z][a-z]+ [0-9]{1,2}, [0-9]{4})/.exec(section)?.[1] ?? null;
       const bounds = {};
       if (removedIn) {
         const parts = removedIn.split(".").map(Number);
@@ -296,6 +300,7 @@ function referenceSections(markdown, startHeading) {
         key,
         scopeLabel,
         scopes: SCOPE_LABELS[scopeLabel] ?? null,
+        removedOn,
         description: section,
         type: bullet("Type"),
         default: bullet("Default"),
@@ -312,7 +317,7 @@ if (!settingsSections.length) {
 // version before requiring a scope. Otherwise a key removed from a release
 // blocks generation for the very release that excludes it.
 const settingsRecords = settingsSections
-  .filter((section) => isActiveForVersion(section.bounds, version))
+  .filter((section) => !section.removedOn && isActiveForVersion(section.bounds, version))
   .map((section) => {
     if (!section.scopes) {
       throw new Error(`Unknown settings scope "${section.scopeLabel}" for ${section.key}`);

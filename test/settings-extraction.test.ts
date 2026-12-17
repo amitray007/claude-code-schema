@@ -250,3 +250,49 @@ test("the V2 base parser accepts the same live user-only fixture", async () => {
   assert.deepEqual(section.scopes, ["user"]);
   assert.equal(section.key, "worktree.location");
 });
+
+// Upstream retired `feedbackDrafts` by date, not release, and dropped its
+// bullets. The unknown empty scope blocked every live generation.
+const dateRemovedReference = `## All settings
+
+### \`feedbackDrafts\`
+
+> [!WARNING]
+>
+> Removed on December 7, 2026, together with [Claude-drafted feedback](https://code.claude.com/docs/en/tools-reference.md#sendfeedback-tool-behavior).
+
+### \`feedbackSurveyRate\`
+
+* **Scope**: [\`Any file\`](#scopes)
+* **Type**: number between \`0\` and \`1\`
+* **Default**: unset
+`;
+
+test("a key removed on a date is excluded from the live release", async () => {
+  const [removed, active] = referenceSections(
+    dateRemovedReference,
+    "## All settings",
+  );
+  assert.equal(removed.key, "feedbackDrafts");
+  assert.equal(removed.removedOn, "December 7, 2026");
+  assert.equal(settingRecord(removed, source, "2.1.346"), null);
+  assert.deepEqual(settingRecord(active, source, "2.1.346").scopes, [
+    "user",
+    "project",
+    "local",
+    "managed",
+    "cli-settings",
+  ]);
+
+  const script = await readFile(
+    resolve(repositoryRoot, "experiments/version-2/generate.mjs"),
+    "utf8",
+  );
+  const start = script.indexOf("const SCOPE_LABELS =");
+  const end = script.indexOf("const settingsSections =", start);
+  const parse = new Function(
+    `${script.slice(start, end)}; return referenceSections;`,
+  )();
+  const [v2Removed] = parse(dateRemovedReference, "## All settings");
+  assert.equal(v2Removed.removedOn, "December 7, 2026");
+});
