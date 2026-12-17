@@ -2,100 +2,100 @@
   "schemaVersion": 1,
   "sourcePolicy": "current official documentation, release-tagged first-party examples, integrity-verified platform package, bounded CLI probes, and isolated runtime validation; SchemaStore is not a generation source",
   "artifactKind": "claude-code-surface-manifest",
-  "claudeCodeVersion": "2.1.346",
+  "claudeCodeVersion": "2.1.351",
   "release": {
     "npmPackage": "@anthropic-ai/claude-code",
-    "npmIntegrity": "sha512-V43QT4ASZlnSE5Jo0gUkg/JDWcjUS2OhQNuNp5d2ULYUj+NuvWg5LRCc4jizUSTnt63Pci6E+4aZOMDSX5whVA==",
-    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.346.tgz",
+    "npmIntegrity": "sha512-zYExm0jknt9dseKfx9Mt39uy7iZq31lchxP1Vxh4sIk0ZOV0qaCCdqA8UNN9zRZ9NA8YpntVtbevpgMrxbismQ==",
+    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.351.tgz",
     "platformPackages": {
-      "@anthropic-ai/claude-code-linux-x64": "2.1.346",
-      "@anthropic-ai/claude-code-win32-x64": "2.1.346",
-      "@anthropic-ai/claude-code-darwin-x64": "2.1.346",
-      "@anthropic-ai/claude-code-linux-arm64": "2.1.346",
-      "@anthropic-ai/claude-code-win32-arm64": "2.1.346",
-      "@anthropic-ai/claude-code-darwin-arm64": "2.1.346",
-      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.346",
-      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.346"
+      "@anthropic-ai/claude-code-linux-x64": "2.1.351",
+      "@anthropic-ai/claude-code-win32-x64": "2.1.351",
+      "@anthropic-ai/claude-code-darwin-x64": "2.1.351",
+      "@anthropic-ai/claude-code-linux-arm64": "2.1.351",
+      "@anthropic-ai/claude-code-win32-arm64": "2.1.351",
+      "@anthropic-ai/claude-code-darwin-arm64": "2.1.351",
+      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.351",
+      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.351"
     },
-    "expectedGitTag": "v2.1.346",
+    "expectedGitTag": "v2.1.351",
     "selectedPlatformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "platformNpmIntegrity": "sha512-Q6rFxBhRL4snF1iEsAVkDXGYQbSEDjgkbDmmtCBhFHYt1N3v0k7AB0R6MZFbqkUBvRclX5RD9lDNfYMqrPrM8w==",
+    "platformNpmIntegrity": "sha512-/P3ZLAFSDDfeEs2Uo3HSZ/g1RPOdNJ4Jl5n+aGNiFbvDyazzBlUj7AP+CX876oRwCgfTugSvRz5AG74gL7JdYg==",
     "platformIntegrityVerified": true,
-    "binarySha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06"
+    "binarySha256": "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850"
   },
   "sources": [
     {
       "id": "npmRelease",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.346",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.346",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.351",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.351",
       "role": "release identity and platform matrix",
-      "sha256": "67f6a1dfaed0c6fe78cbda65f15d4fa2b12ec8d1f25f32279b2c4782fafc5528",
-      "bytes": 3509
+      "sha256": "f7af2bfbed1093f12bd570ce25b5ea49a4eddb1a3f71da67303022ad1858ce4d",
+      "bytes": 3508
     },
     {
       "id": "npmLatest",
       "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "role": "guard that mutable docs are paired with the current release",
-      "sha256": "67f6a1dfaed0c6fe78cbda65f15d4fa2b12ec8d1f25f32279b2c4782fafc5528",
-      "bytes": 3509
+      "sha256": "f7af2bfbed1093f12bd570ce25b5ea49a4eddb1a3f71da67303022ad1858ce4d",
+      "bytes": 3508
     },
     {
       "id": "settingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "public per-key settings entries: scope, type, default, example",
-      "sha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
-      "bytes": 485412
+      "sha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
+      "bytes": 493687
     },
     {
       "id": "envDocs",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "public environment-variable existence and prose",
-      "sha256": "6813c69ceae844287388add7025cce792989084f2fc93807ea11d1f98cdc31b3",
-      "bytes": 196429
+      "sha256": "7cfb8b0776a32c95f28012c807cdf81b7df7ec883f2294f2a1d316ac52d8f83f",
+      "bytes": 201061
     },
     {
       "id": "cliDocs",
       "requestedUrl": "https://code.claude.com/docs/en/cli-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/cli-reference.md",
       "role": "public top-level flags and prose",
-      "sha256": "d2085dccb7837cbd82b859204517c956389978afbd0a3123b6aa24c15cecefcc",
-      "bytes": 53663
+      "sha256": "604dd9c68c61d4598e47a5bae0ba730a721ccb74b258ff22c5e97c4c9b2e1e75",
+      "bytes": 53599
     },
     {
       "id": "keybindingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "public actions, contexts, and default shortcuts",
-      "sha256": "933220e09c6bab2827e27dcf856e1c1a96eb897fa4a2034ea5f386f066f07ff1",
-      "bytes": 42171
+      "sha256": "90ebb97b049fff161a322a4e6f83d206330786427137df538da0cd733cf0bcf8",
+      "bytes": 43206
     },
     {
       "id": "docsIndex",
       "requestedUrl": "https://code.claude.com/docs/llms.txt",
       "resolvedUrl": "https://code.claude.com/docs/llms.txt",
       "role": "documentation route discovery",
-      "sha256": "1bbcb8ba22604bc582011fbd48dd580957bef03a0a4935efeb783be0ae85f4f4",
-      "bytes": 55050
+      "sha256": "0da3ea61aadd031e1bddd610d0ab8003b7d4230d03ab93c9728a0b8669ff59c1",
+      "bytes": 55494
     },
     {
       "id": "platformPackageMetadata",
-      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.346",
-      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.346",
+      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.351",
+      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.351",
       "role": "exact platform tarball identity and integrity",
-      "sha256": "fbe785a672abdbba0077d4b029c77957ec2186fcb2cb874ad65d5f04b1139f34",
+      "sha256": "48362665de225e4c36edb44eb0559b091f13ceb64ede3b6c5d9cfc198d67f5ac",
       "bytes": 2537
     },
     {
       "id": "platformTarball",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.346.tgz",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.346.tgz",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.351.tgz",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.351.tgz",
       "role": "integrity-verified package used for static inspection and safe probing",
-      "sha256": "99130257232466f5f88f078959bf61c7e337e3200c3cc1b7552f70802a17bd9a",
-      "bytes": 155155597,
-      "npmIntegrity": "sha512-Q6rFxBhRL4snF1iEsAVkDXGYQbSEDjgkbDmmtCBhFHYt1N3v0k7AB0R6MZFbqkUBvRclX5RD9lDNfYMqrPrM8w==",
+      "sha256": "cd0db30fadf476d6503c0d0adeadd91bb2134b55c4ced9889f605410dba38fae",
+      "bytes": 160965667,
+      "npmIntegrity": "sha512-/P3ZLAFSDDfeEs2Uo3HSZ/g1RPOdNJ4Jl5n+aGNiFbvDyazzBlUj7AP+CX876oRwCgfTugSvRz5AG74gL7JdYg==",
       "integrityVerified": true
     },
     {
@@ -103,8 +103,8 @@
       "role": "extracted executable used only for static strings and bounded help/version probes",
       "extractedFrom": "platformTarball",
       "pathInPackage": "package/claude",
-      "sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
-      "bytes": 305488744,
+      "sha256": "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850",
+      "bytes": 316924672,
       "executedOperations": [
         "--version",
         "--help",
@@ -113,43 +113,43 @@
     },
     {
       "id": "matchingTagChangelog",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/CHANGELOG.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/CHANGELOG.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/CHANGELOG.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/CHANGELOG.md",
       "role": "release-scoped change hints",
-      "sha256": "dd62e42013f31dff726b3b2ffd9bda05f70c9ffd497df4fecd83dee6eae202c7",
-      "bytes": 1624041
+      "sha256": "5c4992c8ef47c4075d9abef75ed2fd8e79183cc8d22696c8226fb6811dbaea4c",
+      "bytes": 1669036
     },
     {
       "id": "githubReleaseNotes",
-      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.346",
-      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.346",
+      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.351",
+      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.351",
       "role": "matching GitHub release metadata and notes",
-      "sha256": "62801c8b98d1d8020e235cff0938194b6763ebad7e675fe90179a1b6638c0253",
-      "bytes": 31165
+      "sha256": "ad204c2352cb81e9a94b464ffbae908007507df37a38a22a9558704eeb7a2783",
+      "bytes": 19669
     },
     {
       "id": "settingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "per-key settings entries: scope, type, default, and official example",
-      "sha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
-      "bytes": 485412
+      "sha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
+      "bytes": 493687
     },
     {
       "id": "envDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "primary configurable environment-variable reference and cross-references",
-      "sha256": "6813c69ceae844287388add7025cce792989084f2fc93807ea11d1f98cdc31b3",
-      "bytes": 196429
+      "sha256": "7cfb8b0776a32c95f28012c807cdf81b7df7ec883f2294f2a1d316ac52d8f83f",
+      "bytes": 201061
     },
     {
       "id": "keybindingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/keybindings.md",
       "role": "contexts, actions, version bounds, keystroke syntax, unbinding, validation behavior",
-      "sha256": "933220e09c6bab2827e27dcf856e1c1a96eb897fa4a2034ea5f386f066f07ff1",
-      "bytes": 42171
+      "sha256": "90ebb97b049fff161a322a4e6f83d206330786427137df538da0cd733cf0bcf8",
+      "bytes": 43206
     },
     {
       "id": "pluginReferenceDocs",
@@ -164,32 +164,32 @@
       "requestedUrl": "https://code.claude.com/docs/en/statusline.md",
       "resolvedUrl": "https://code.claude.com/docs/en/statusline.md",
       "role": "statusLine and subagentStatusLine structures",
-      "sha256": "38a4cddd20897937fd4a5c96f192b04d537c8f8dec441a52e729b177de75c919",
-      "bytes": 63154
+      "sha256": "523cc34c16cd34617c2177e1f85f8bacebb9c796164fe862fb0c7e64c0dca410",
+      "bytes": 63259
     },
     {
       "id": "desktopDocs",
       "requestedUrl": "https://code.claude.com/docs/en/desktop.md",
       "resolvedUrl": "https://code.claude.com/docs/en/desktop.md",
       "role": "Desktop-only managed settings",
-      "sha256": "81f074ad3921f67459db8c3aa19ee37324c3a2e04aa8c174d6552fc95e38bd2e",
-      "bytes": 274390
+      "sha256": "a5e3c149283747c7992aa1f7f97aa4044bb750f4be0e4dfa4ed6555a9d9a8c37",
+      "bytes": 153739
     },
     {
       "id": "hooksDocs",
       "requestedUrl": "https://code.claude.com/docs/en/hooks.md",
       "resolvedUrl": "https://code.claude.com/docs/en/hooks.md",
       "role": "hook configuration structure",
-      "sha256": "3613bb776d16289125699c39a1b14dd82db3195d391432aa186bd0fcebf06928",
-      "bytes": 305055
+      "sha256": "0edad4472e513e90681a9e11228f9bc0e38060dcee22a281f928d066868ae028",
+      "bytes": 306127
     },
     {
       "id": "monitoringDocs",
       "requestedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "resolvedUrl": "https://code.claude.com/docs/en/monitoring-usage.md",
       "role": "standard OpenTelemetry environment configuration",
-      "sha256": "a73c6e8b6042f94f0ea0abc34ac5a9013a9eb48904bd81e54307a37df8361aaa",
-      "bytes": 189472
+      "sha256": "9ea7bf5339bbbe3f3a047bd51980aac96e42755d236be9567bc22fce8e49e724",
+      "bytes": 192459
     },
     {
       "id": "autoModeConfigDocs",
@@ -212,7 +212,7 @@
       "requestedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "resolvedUrl": "https://code.claude.com/docs/en/sandboxing.md",
       "role": "sandbox behavior and nested configuration",
-      "sha256": "ccacf06155dac96047c842dfd6e344c72f3b85c2dd6ae36d3bdee3e99b67b606",
+      "sha256": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4",
       "bytes": 8550
     },
     {
@@ -220,45 +220,45 @@
       "requestedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "resolvedUrl": "https://code.claude.com/docs/en/managed-mcp.md",
       "role": "managed MCP policy structures",
-      "sha256": "259453bf815f874e34fbf810916d52307c6ca863d9075c7b47934c45eaeef336",
-      "bytes": 48885
+      "sha256": "78f27fe606b015241750f39718a6bed4cd1059f7e64a55a2a139845fe074d959",
+      "bytes": 49371
     },
     {
       "id": "serverManagedSettingsDocs",
       "requestedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "resolvedUrl": "https://code.claude.com/docs/en/server-managed-settings.md",
       "role": "server-managed settings delivery and scope",
-      "sha256": "ff0a20eddd578529afe116fb2dd16fb0265d01b45785f2dc99b11b93b33c0ac8",
-      "bytes": 59791
+      "sha256": "2473dc372bcd519a9f4231993bf287733b7c0c5f4b2a96474523325402a2a2c0",
+      "bytes": 59711
     },
     {
       "id": "officialSettingsExamplesReadme",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/README.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/README.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/README.md",
       "role": "tag-pinned official settings examples",
       "sha256": "07ce243f3fb58b45b4505bd813624ac041a3d101c4de2777379aadce27b106d2",
       "bytes": 2468
     },
     {
       "id": "officialStrictSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/settings-strict.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/settings-strict.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/settings-strict.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/settings-strict.json",
       "role": "tag-pinned strict settings example",
       "sha256": "24434853701e419d030668ca1f045f115cb66cca6edc3748dc90c0d3fa558843",
       "bytes": 608
     },
     {
       "id": "officialSandboxSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/settings-bash-sandbox.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/settings/settings-bash-sandbox.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/settings-bash-sandbox.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/settings/settings-bash-sandbox.json",
       "role": "tag-pinned sandbox settings example",
       "sha256": "d3b8f709f9b783b38fac3c10f4c15fa28a8eedb44cd644f1140a788115de5d15",
       "bytes": 442
     },
     {
       "id": "officialManagedSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/mdm/managed-settings.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.346/examples/mdm/managed-settings.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/mdm/managed-settings.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.351/examples/mdm/managed-settings.json",
       "role": "tag-pinned managed settings example",
       "sha256": "61592cdc3d8983265ea33becbb59162c75b5cd9e26af7204b09b02c1488b6ad6",
       "bytes": 73
@@ -275,86 +275,86 @@
   "artifacts": {
     "settings.schema.json": {
       "artifactKind": "settings-json-schema",
-      "sha256": "ad1c018f5fad8452cdf199008a420cd605744b1d3c895acb05497bdd6f20bdaf"
+      "sha256": "2db0087350a36cfadd1da9efa014ea79f1b46bebab71c674cebd1b409a1ac32c"
     },
     "global-config.schema.json": {
       "artifactKind": "global-config-json-schema",
-      "sha256": "bbbb64212c1f4dee39d77a8c24d17706fb80260e19d6f41b6ad06a96c1a66752"
+      "sha256": "678a93ee4a8c405d4364990cda23b12c155c7bff47816191f1032df11a527e00"
     },
     "desktop-managed-settings.schema.json": {
       "artifactKind": "desktop-managed-settings-json-schema",
-      "sha256": "8cfd18f90f73f39dd546a41ad1b03387bab7723438268ea04ed32554a6e84e8e"
+      "sha256": "c2fa9b64b4ea274a7f80c06b988c7094fd08d61917820477de0424ac86e32eb4"
     },
     "environment.schema.json": {
       "artifactKind": "environment-object-json-schema",
-      "sha256": "7d74c5e6c3a8544e3e4d581fb852d3e75362ed19874a2583dda2afa90d806259"
+      "sha256": "9f92b5c906da27c90111a7da401763e41ea5913c0e9affac31a9643258fc4520"
     },
     "keybindings.schema.json": {
       "artifactKind": "keybindings-json-schema",
-      "sha256": "c95e70d94ef5fa0603d20c9411cd19bd95858f1a13c0785315b545adad70af54"
+      "sha256": "fa3bd542794d01300f445a38190262b9c39bd71512cab455736a899e395e4a7b"
     },
     "keybindings.compat.schema.json": {
       "artifactKind": "keybindings-runtime-compat-json-schema",
-      "sha256": "b7e1a96c923e48d668ebff49dd364383e3306f7480af963c9911f45fde42262e"
+      "sha256": "b222b55fadd989b454bd720dc25f62706b8b4d98cf4453ac96fddcc49414f758"
     },
     "settings.catalog.json": {
       "artifactKind": "settings-surface-catalog",
-      "sha256": "88de70dd0c5553c822f4618859720b01f3a16a883a097f5e75fa4d469481a4d2"
+      "sha256": "58b147b76b2d55d08e3d6b162eb7ae810a1327cb29aeb2fe0e4f8725c85f644d"
     },
     "environment.catalog.json": {
       "artifactKind": "environment-surface-catalog",
-      "sha256": "26e1c5d521311e23acdd85c09da312ed86770ad035f4a3abfe962e7da39bafa8"
+      "sha256": "8d5505cdbddfccefcbf01e7d607cde2628ca185570c849f72e4a8a559aeed783"
     },
     "cli.catalog.json": {
       "artifactKind": "cli-surface-catalog",
-      "sha256": "6a24a8ac688eab66b0aef2aefa6b70399b41665f9423089ec2be3194977f5eee"
+      "sha256": "6e1ded2d28575cf897d4099579f7568fb475a526bb26114af8247d44d15e0a0b"
     },
     "keybindings.catalog.json": {
       "artifactKind": "keybindings-surface-catalog",
-      "sha256": "94da5096d5af48e57a10b8a0bcdeeb9e096c651c17d4f5a30b25e197aa03631b"
+      "sha256": "2bc8f4632148ee6650aa1127f91f0e3032899583d935b4504b9ebee7c2e0a467"
     },
     "review.catalog.json": {
       "artifactKind": "release-review-catalog",
-      "sha256": "71c9286b7c95e1f970991c2cd6ebf742ba77528ab711343c9ab3f50f6cd02db9"
+      "sha256": "cf748f1dbbd31cb071531492bf9509d7a87a42522b803fa16918a4123c14e87a"
     },
     "claude-code.schema.json": {
       "artifactKind": "combined-configuration-envelope-json-schema",
-      "sha256": "864c0d2d33f7a9745bdc71759207e86c3576e72e43a5341e2e6d33f503c5af1b"
+      "sha256": "d7968a6fb1f49418c1cea2bf401982f3361ff1610cd7c4862182e0e1d17c5684"
     },
     "catalog.json": {
       "artifactKind": "claude-code-release-catalog",
-      "sha256": "a8df4046687a9dcbcf28932c8fae2690a9b7bda93cd2b5391c8fb1024fa1db80"
+      "sha256": "42684d507d99b404ff922aafa602d9afdb6b7e68d70cc6f9fe3af5d88a494269"
     }
   },
   "counts": {
-    "documentedSettingsRows": 257,
-    "settingsSchemaProperties": 194,
+    "documentedSettingsRows": 259,
+    "settingsSchemaProperties": 196,
     "untypedSettingsProperties": 0,
-    "documentedEnvironmentVariables": 431,
+    "documentedEnvironmentVariables": 449,
     "documentedTopLevelFlags": 83,
-    "documentedKeybindingActions": 150,
+    "documentedKeybindingActions": 157,
     "documentedKeybindingContexts": 28,
-    "keybindingSchemaActions": 142,
+    "keybindingSchemaActions": 149,
     "probedCommands": 58,
     "probedOptionsAcrossCommands": 250,
     "probedArgumentsAcrossCommands": 39,
     "uniqueProbedOptionNames": 155,
-    "staticEnvironmentCandidates": 273,
-    "staticCliOptionStringCandidates": 3504,
-    "retainedStaticCliOptionCandidates": 162,
-    "binaryCorroboratedDocumentedSettings": 124,
+    "staticEnvironmentCandidates": 275,
+    "staticCliOptionStringCandidates": 3599,
+    "retainedStaticCliOptionCandidates": 163,
+    "binaryCorroboratedDocumentedSettings": 125,
     "binaryCorroboratedDocumentedKeybindingActions": 7,
-    "changelogBullets": 83,
-    "changelogEntriesNeedingReview": 83,
-    "typedSettingsProperties": 194,
-    "settingsFacts": 270,
-    "runtimeSettingsDiagnostics": 110,
-    "environmentSchemaProperties": 458,
-    "globalConfigProperties": 10,
+    "changelogBullets": 1,
+    "changelogEntriesNeedingReview": 1,
+    "typedSettingsProperties": 196,
+    "settingsFacts": 272,
+    "runtimeSettingsDiagnostics": 111,
+    "environmentSchemaProperties": 476,
+    "globalConfigProperties": 11,
     "desktopManagedProperties": 2,
     "legacyCandidatesAccounted": 7,
     "retiredKeybindingActions": 0,
-    "runtimeKeybindingActionCandidates": 37,
+    "runtimeKeybindingActionCandidates": 36,
     "publishedArtifacts": 15,
     "digestedArtifacts": 13,
     "publishedSchemas": 7,
@@ -378,7 +378,7 @@
       ]
     },
     "rowsExcludedByVersion": {
-      "settings": 3,
+      "settings": 4,
       "environment": 0,
       "flags": 0,
       "keybindingDefaults": 0
@@ -413,9 +413,7 @@
       "-h"
     ],
     "binaryOnlyEnvironmentCandidates": [
-      "ANTHROPIC_CONFIG_DIR",
       "ANTHROPIC_DEFAULT_",
-      "ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIESVERTEX_REGION_CLAUDE_4_7_OPUSVERTEX_REGION_CLAUDE_5_OPUS",
       "ANTHROPIC_ENVIRONMENT_KEY",
       "ANTHROPIC_FOUNDRY_",
       "ANTHROPIC_IDENTITY_TOKEN",
@@ -450,7 +448,6 @@
       "CLAUDE_CODE_DIAGNOSTICS_FILE",
       "CLAUDE_CODE_DIFF_COPY_ROOT",
       "CLAUDE_CODE_DISABLE_HTTPS_AGENT_KEEPING",
-      "CLAUDE_CODE_DISABLE_NESTED_SESSION_ID",
       "CLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROP",
       "CLAUDE_CODE_EMIT_STARTUP_TIMING",
       "CLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPT",
@@ -461,10 +458,10 @@
       "CLAUDE_CODE_ENHANCED_TELEMETRY_BETA",
       "CLAUDE_CODE_ENTRYPOINT",
       "CLAUDE_CODE_ENVIRONMENT_KIND",
+      "CLAUDE_CODE_EVAL_CONFINED",
       "CLAUDE_CODE_EXPERIMENTAL_OBSERVER_AGENTS",
       "CLAUDE_CODE_EXTRA_",
       "CLAUDE_CODE_FEDERATION_CACHE_DIR",
-      "CLAUDE_CODE_GOOGLE_CREDENTIAL_HOSTS",
       "CLAUDE_CODE_HOST_ALLOW_RESETS_DENIAL_STREAK",
       "CLAUDE_CODE_HOST_AUTH_ASK_AT_START",
       "CLAUDE_CODE_HOST_AUTH_ENV_VAR",
@@ -484,7 +481,6 @@
       "CLAUDE_CODE_LAUNCH_FOLDER_PLUGINS_TRUSTED",
       "CLAUDE_CODE_LEGACY_BUNDLE",
       "CLAUDE_CODE_MANAGED_SETTINGS_PATH",
-      "CLAUDE_CODE_MARL_SORREL_UNTIL",
       "CLAUDE_CODE_MCP_PREWAIT_SERVERS",
       "CLAUDE_CODE_MCP_SERVE_GARBAGE_COLLECTIONS",
       "CLAUDE_CODE_MCP_SERVE_SETTINGS",
@@ -506,8 +502,6 @@
       "CLAUDE_CODE_POLICY_HELPER_PS1_PATH",
       "CLAUDE_CODE_POLICY_HELPER_PSMODULEPATH",
       "CLAUDE_CODE_POLL_EVENTS",
-      "CLAUDE_CODE_POST_TURN_MEMORY",
-      "CLAUDE_CODE_POST_TURN_MEMORY_CONFIG",
       "CLAUDE_CODE_PROFILE_QUERY",
       "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
       "CLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALL",
@@ -536,6 +530,7 @@
       "CLAUDE_CODE_SKIP_PLUGIN_MCP_BUNDLES",
       "CLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS",
       "CLAUDE_CODE_SKIP_PROFILE",
+      "CLAUDE_CODE_SLACK_TAG_TOKENVAULT_ROLE_IDFLIT_USERNAMESONAR_TOKENTWINE_USERNAMEYARN_NPM_REGISTRY_SERVER",
       "CLAUDE_CODE_SPEND_PROJECT",
       "CLAUDE_CODE_SPEND_TAGS",
       "CLAUDE_CODE_SPEND_TAGS_ORGANIZATION",
@@ -545,6 +540,7 @@
       "CLAUDE_CODE_STREAM_TIMER_SLACK_MS",
       "CLAUDE_CODE_SYSTEM_PROMPT_FEATURE_FLAG",
       "CLAUDE_CODE_TEE_SDK_STDOUT",
+      "CLAUDE_CODE_TERMINAL_MCP_TOOLS",
       "CLAUDE_CODE_TETHER_LIVE",
       "CLAUDE_CODE_THREAD_CPU_ONE_IN",
       "CLAUDE_CODE_TOTAL_TOKENS_REMINDER",
@@ -568,340 +564,13 @@
       "CLAUDE_CODE_WEBSOCKET_AUTH_FILE_DESCRIPTOR",
       "CLAUDE_CODE_WOBBLY_TOUCAN",
       "CLAUDE_CODE_WORKER_EPOCH",
+      "CLAUDE_CODE_WORKFLOW_LAUNCH_SHA256",
       "CLAUDE_CODE_WORKFLOW_SUBAGENT_MODEL"
     ],
     "changelogReviewQueue": [
       {
-        "bulletSha256": "1d8f4cf89a287aad17c80a99ea417e31c589c3711324f66d15570d47ee05fce8",
+        "bulletSha256": "2433a5290518aeee89fc67e15b7c5583f414705b38300bfe19206f34a9ee30e1",
         "sourceLine": 5
-      },
-      {
-        "bulletSha256": "24af4b8379e6fe5e16c779135686cbd0afccd4a9d50760084ce513f0c802a67d",
-        "sourceLine": 6
-      },
-      {
-        "bulletSha256": "084849155ba077ef7289952b350e522448be5450810412c0b0a54c6cd012ab25",
-        "sourceLine": 7
-      },
-      {
-        "bulletSha256": "cc319acbc1b0dc00d7c76bd65236b7cc8b478ee5f7c722342790e083d32bacc0",
-        "sourceLine": 8
-      },
-      {
-        "bulletSha256": "d841c22eba2a0e2970ade75150d905da0dc5995d83bd8fe570c0f6dd7add79b1",
-        "sourceLine": 9
-      },
-      {
-        "bulletSha256": "1704492bc0498e3d5a38c6ed346e4a55deab761277696a731db50d1f0dc5ac84",
-        "sourceLine": 10
-      },
-      {
-        "bulletSha256": "491699ad8d303566dd5667af243b14cacbe3110a7ce3ff111311c3b66a7e0759",
-        "sourceLine": 11
-      },
-      {
-        "bulletSha256": "8c944f8306d0cf3e5cb378b3ad5eecc754a2d5e94f18cdd823ab3e66063a97d1",
-        "sourceLine": 12
-      },
-      {
-        "bulletSha256": "5763562edd85684035f9eedbda5448bfb7622c5b4d224d98e8f270d6c73a750a",
-        "sourceLine": 13
-      },
-      {
-        "bulletSha256": "1817d4c9e7a8051d36a58dea479499fc85f2a3ffe58d020b456feefd86e593a5",
-        "sourceLine": 14
-      },
-      {
-        "bulletSha256": "4e33cc087308d97a3975e75559b0f04fff45f34b6f2d7848c953801dec1f0ea8",
-        "sourceLine": 15
-      },
-      {
-        "bulletSha256": "307fbdd44867f08126247b668059680cda1f6056afd200e0aa5d691e6352eb82",
-        "sourceLine": 16
-      },
-      {
-        "bulletSha256": "85acfa4bc37ab4d62831aa80c768e71abd74e2595ae3052818df092e67260fbc",
-        "sourceLine": 17
-      },
-      {
-        "bulletSha256": "4a67afef6fcdd7a38cb16e9a5419a41eed4abe5f2f3f1ac4c492d841c6fa00da",
-        "sourceLine": 18
-      },
-      {
-        "bulletSha256": "2726368605d6c47993462fe6779e8662ca332123d68603069fc5d221fa0749df",
-        "sourceLine": 19
-      },
-      {
-        "bulletSha256": "e68d6d45d20a1f7169fe7410462d1dfdc7e82d2f0bb1c39d56377a6870740980",
-        "sourceLine": 20
-      },
-      {
-        "bulletSha256": "10c22295349876eb897180ec46346ac0e0d75d309f69fef9faa339d481fbdf0e",
-        "sourceLine": 21
-      },
-      {
-        "bulletSha256": "2893ce084a6ec98a04f02ee8a4972a99f1e8da431182839de2646a4ed0d1aca4",
-        "sourceLine": 22
-      },
-      {
-        "bulletSha256": "652a218194755d480759b7833e02d7bf6a4595664b923a3293f0c1ae2c6a9edd",
-        "sourceLine": 23
-      },
-      {
-        "bulletSha256": "7ef9d48811cca009f0fb440641bd243224676069f906a1971e5239e175e4fe4c",
-        "sourceLine": 24
-      },
-      {
-        "bulletSha256": "ec6136f90e6e953178a6240c061646f08218db8eecb0b78b3d4f47c068b98edd",
-        "sourceLine": 25
-      },
-      {
-        "bulletSha256": "1f2df13651adf001fb9841974448a0792f48e25e8564ceffca4d01d811a39585",
-        "sourceLine": 26
-      },
-      {
-        "bulletSha256": "2550ad8d9e24b798f34fbff409de07e38bea4d6c8b8578754647936c53dd78ca",
-        "sourceLine": 27
-      },
-      {
-        "bulletSha256": "2f200aa1b9b99c965ef7fa4aedfe1feec474ad41ff14bede729a419047cb4f08",
-        "sourceLine": 28
-      },
-      {
-        "bulletSha256": "5e3004e2310e8992a0815c747bcb20c9a3ab066f86acdb5d19cd321187e56dcd",
-        "sourceLine": 29
-      },
-      {
-        "bulletSha256": "e2953e60a695e206b2a4381526165d870f52cb058a66f16ef6973e32f9d5afdf",
-        "sourceLine": 30
-      },
-      {
-        "bulletSha256": "d6b9f0159fbfaceb3161b8dc44556899a6b5dde4c3e40e0e16e9069b9669bc74",
-        "sourceLine": 31
-      },
-      {
-        "bulletSha256": "c9b3adb516cd2f2a505cce09b704e078aecfde36d461941276fe24eea6908797",
-        "sourceLine": 32
-      },
-      {
-        "bulletSha256": "9248fd43bd1fbb95325f5381a48433d8c8d3a7034669f26d629be577f848f6f7",
-        "sourceLine": 33
-      },
-      {
-        "bulletSha256": "8314a52732d9b37e50edaed0dac725413020fae59e53a6390eba56e0a03032bb",
-        "sourceLine": 34
-      },
-      {
-        "bulletSha256": "48e84ed149288c6df87cd9e11a67cca55d093b9b5f5ca5bd3a7facf61b25a512",
-        "sourceLine": 35
-      },
-      {
-        "bulletSha256": "e418f217053e23c3e759c070c5fc189fdb72c792c5a19d1d37bf3b3bec76e1ec",
-        "sourceLine": 36
-      },
-      {
-        "bulletSha256": "86ae0c4d9f8322feb7e7e0130291c6796ccffaeabf3cb085428d108a57cc407d",
-        "sourceLine": 37
-      },
-      {
-        "bulletSha256": "8f555757e9923eb21255da071f33d52e59031ab61dca70df913240121248b097",
-        "sourceLine": 38
-      },
-      {
-        "bulletSha256": "4998f9cf318f8ce96c9e02a2fe6f195a3939f317d4041ac356f2817c5e5a25bd",
-        "sourceLine": 39
-      },
-      {
-        "bulletSha256": "60240e85742285d9b9a84e958a868b9e48b5c5c4e69959176a1d7ed4b2b48c0c",
-        "sourceLine": 40
-      },
-      {
-        "bulletSha256": "66025164ad29ab308dc7fdbfe168aeb3e0c78b4b599f5f4a174f61bdba796f50",
-        "sourceLine": 41
-      },
-      {
-        "bulletSha256": "baadd55b92d0c8514423d7e6cff101fa846d702249a944bb8365ca4757c8e740",
-        "sourceLine": 42
-      },
-      {
-        "bulletSha256": "e700d0e203dd3085d8b0a461bab4dca025963381d27c201c04b17571845a4cc9",
-        "sourceLine": 43
-      },
-      {
-        "bulletSha256": "319409276e7dd2b1ebf62a57c826a9d677d8e6456e82cc7b598517c62d119d19",
-        "sourceLine": 44
-      },
-      {
-        "bulletSha256": "d9e479452a2718d8385fdb6e2d062c260438255df2cf3b9fa235538aec75bb5a",
-        "sourceLine": 45
-      },
-      {
-        "bulletSha256": "da72882c4c5f39dc811df8521ea96fd2f5995cecf35f2ec9423ef7967f2e65fe",
-        "sourceLine": 46
-      },
-      {
-        "bulletSha256": "23422ca1b7d9ab038fc6b478188029d48b82a30c50ee6f313f0bc7c7b29f8da8",
-        "sourceLine": 47
-      },
-      {
-        "bulletSha256": "bbafded964953fa138e6a07d41138dd79b105b5966daf9b0ab060d1cf4a9948b",
-        "sourceLine": 48
-      },
-      {
-        "bulletSha256": "d736106708176feb098bdb99a5e02cac4856a359db78e21643e2eabf434e7254",
-        "sourceLine": 49
-      },
-      {
-        "bulletSha256": "9f3180a108fdaa25382002ab7d781563ff30ee41f391e104e85bc00b91ee696d",
-        "sourceLine": 50
-      },
-      {
-        "bulletSha256": "0f7de496ccfe096e2834c54398afeb20fd8fcd9d65202b6a46d08850a1ba9742",
-        "sourceLine": 51
-      },
-      {
-        "bulletSha256": "795e3466a979ef87ae336998e8c1aa6e3e395127319c24c723c4533c00a5567e",
-        "sourceLine": 52
-      },
-      {
-        "bulletSha256": "608dda8ddf603792658c03b7c635434e76a558c188d8652c3ebeea626b73035d",
-        "sourceLine": 53
-      },
-      {
-        "bulletSha256": "60153408d9f4713a90352927a7924edf7a106c6719b59268198920f5ba36db0e",
-        "sourceLine": 54
-      },
-      {
-        "bulletSha256": "86962b760fe585832588431fab4b345c522f2e7bfb1561a9830571303716e9d9",
-        "sourceLine": 55
-      },
-      {
-        "bulletSha256": "dd0a54dff5a61cf095aa62d8fd1a4831cdaadd151b4cd8cbffd4b000ce733e73",
-        "sourceLine": 56
-      },
-      {
-        "bulletSha256": "7cb918e2d59a7e7b6dc125b32a83e4b1bb0c8b5811c2388bf9e1911a5bb07da3",
-        "sourceLine": 57
-      },
-      {
-        "bulletSha256": "0cf22bf19a38fc685c137e0b0b673d025959ec6b348ce0d9987ae385d5f287c9",
-        "sourceLine": 58
-      },
-      {
-        "bulletSha256": "9cd3e247232279b9382798c80a773a68ba754c0e979ab6ecf0ca483164aa186b",
-        "sourceLine": 59
-      },
-      {
-        "bulletSha256": "5bb774dc40ea1c6f5dcc035a58d48fbf2d76c2d549f005fa77458e070ad83037",
-        "sourceLine": 60
-      },
-      {
-        "bulletSha256": "c315ba56e4f7c3ddce2de69631ef652020494e7e5a9676e8b03d59c76888b4b9",
-        "sourceLine": 61
-      },
-      {
-        "bulletSha256": "94c8a533fc60f5143dd3a44f24a6f100e86e1e5da3b87e6d5e075bac85e586fe",
-        "sourceLine": 62
-      },
-      {
-        "bulletSha256": "27de9c02c5fc09debe817bf794decb202563ee7de862a4d7d18daec5dd1eb8d4",
-        "sourceLine": 63
-      },
-      {
-        "bulletSha256": "628de8bee2754d34f9fc5fc924090c9491ff232aa4442a6032fd8bdfa2148d43",
-        "sourceLine": 64
-      },
-      {
-        "bulletSha256": "0d3e46a7795f8189540ccfdfbe150520aa02c5dc66e3956e95e246c1c1e08a47",
-        "sourceLine": 65
-      },
-      {
-        "bulletSha256": "7f0915283bea7e51989c3ae0491293159df0ecf040bcad2e0324734df755a202",
-        "sourceLine": 66
-      },
-      {
-        "bulletSha256": "8fa4d1975eeedf079c313ad5e460966f66b08927bb9f8a15e8905035fad8b976",
-        "sourceLine": 67
-      },
-      {
-        "bulletSha256": "569d9f3abcb65150523460e0055329857455f2d2d4ff0450a5339ab0dd47868e",
-        "sourceLine": 68
-      },
-      {
-        "bulletSha256": "27538932a0a3386c8ae4dd3bd4ae51694f9f759de14d9cfa7cef3738b8645105",
-        "sourceLine": 69
-      },
-      {
-        "bulletSha256": "1c6f1041f7bd20fe57ad9ee3d266ed06ca6c7b3532d1c719ec777febddfd17ea",
-        "sourceLine": 70
-      },
-      {
-        "bulletSha256": "39f96fa7b0687b69f49897d78dcc1816fb4472fa4a5637561a04823132d15615",
-        "sourceLine": 71
-      },
-      {
-        "bulletSha256": "aef9b123f1096e3963766db87a8bac1f6fcee57c4d9b7b31a2a06df3df67e2f1",
-        "sourceLine": 72
-      },
-      {
-        "bulletSha256": "b65c9030194637319c8bea1608958f4e7ee27d0048785570c31ab3c8a21df957",
-        "sourceLine": 73
-      },
-      {
-        "bulletSha256": "072ec914f666e356e4d7beff19415ed24ed023b96723a5a2dcd64b66fcad54f8",
-        "sourceLine": 74
-      },
-      {
-        "bulletSha256": "4aad50e131533c13e0423ef970b6ddf941555b40fcb0ad1ffd8b6805c8983ae6",
-        "sourceLine": 75
-      },
-      {
-        "bulletSha256": "e31864d5e2ce47291d16f0fb497c8762ceba8d39a9bc6ed0227223f03b0d3f36",
-        "sourceLine": 76
-      },
-      {
-        "bulletSha256": "710191aa20eeed556a0f9b237b8041678f485522339bc95d861ff618b8417bf4",
-        "sourceLine": 77
-      },
-      {
-        "bulletSha256": "689288a2529f199cbe1a4bd5d84e43946c6eca6342e9bc0081d08dc66ad10da9",
-        "sourceLine": 78
-      },
-      {
-        "bulletSha256": "083ace1d20bb81e4d093e71ad8c2302ac2bbae490ad7d0d7475cfc984157db4d",
-        "sourceLine": 79
-      },
-      {
-        "bulletSha256": "5b25fe7f2d6e92839a50c579d8fb43e43b803376853a511455f893a9dae1fbcf",
-        "sourceLine": 80
-      },
-      {
-        "bulletSha256": "59e015231e6e7675a12c9ff4823ff3fc8bc1ad0f03f98b0be7a51d37c1f9a197",
-        "sourceLine": 81
-      },
-      {
-        "bulletSha256": "163213f7a824518ea09ac6a60403a4e6c69c0084dece7bfa33e36600b405a560",
-        "sourceLine": 82
-      },
-      {
-        "bulletSha256": "97c60d8733f659b1d4671fb0398a9bf6093ad28921c0182b9f20f179413d3cd8",
-        "sourceLine": 83
-      },
-      {
-        "bulletSha256": "70e4a7c4cdb5b7bbfe24a6cb7106f8e4e4396190003a5ddc91796d82547b44c7",
-        "sourceLine": 84
-      },
-      {
-        "bulletSha256": "7668ac250362d5a4d55ddb73ab1b7d3277b48c6963c57a9bdfcb036e22d80c33",
-        "sourceLine": 85
-      },
-      {
-        "bulletSha256": "297636005c8cc72c96ff780baadb2d9bf5161060d2f30b68e6c2b70d6ac3f4da",
-        "sourceLine": 86
-      },
-      {
-        "bulletSha256": "e6329e5c0969418348fea8e88f7c5aac2bd8ec6d363515e040f014a32fde722d",
-        "sourceLine": 87
       }
     ],
     "runtimeAcceptedNullOrUnreported": [
@@ -969,10 +638,10 @@
       "forceLoginMethod",
       "forceLoginGatewayUrl",
       "gatewayInternalNetworks",
+      "inferenceIdpOidc",
       "browserExternalPageTools",
       "disableBrowserExternalNavigation",
       "disableMobileSimulatorTools",
-      "feedbackDrafts",
       "skipWebFetchPreflight",
       "disableSideloadFlags",
       "disableWindowsBashCommandSplit",
@@ -987,6 +656,7 @@
       "externalEditorContext",
       "leftArrowOpensAgents",
       "prStatusFooterEnabled",
+      "showNotificationPreviews",
       "subagentStatusLine"
     ],
     "legacyOrDifferentSurfaceCandidates": [
@@ -1049,8 +719,8 @@
       "networkSuppressionRequested": true,
       "credentialsInherited": false,
       "rawOutputRedistributed": false,
-      "configSha256": "44593422e1523338265926b96c630a3ae339f1e97b8bc7ee6616f7c7226f5a44",
-      "diagnosticsSha256": "60a52e49c173a83f5beb44f32d89bff6966639b381b2b9b8b61bfdb4cb748874",
+      "configSha256": "7487f3988026efe6b186696a41ff8d39b723de66be1aa9ae8f086e5b0eaf53e8",
+      "diagnosticsSha256": "afa6cd6526b7504f5787339f36e163b91f092580c680af68d914ea8e9546fe5e",
       "rawOutputExcludedFromDeterministicArtifacts": true,
       "exitCode": 0
     },
