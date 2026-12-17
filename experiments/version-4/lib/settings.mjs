@@ -16,7 +16,7 @@ export function schemaFromDocumentedType(display = "") {
 }
 
 export function settingRecord(section, source, version) {
-  if (!activeForVersion(section.bounds, version)) return null;
+  if (section.removedOn || !activeForVersion(section.bounds, version)) return null;
   // The reference page states each key's scope directly, so trust that label
   // instead of inferring scope from description prose.
   if (!section.scopes) throw new Error(`${source.id}: unknown scope "${section.scopeLabel}" for ${section.key}`);

@@ -157,12 +157,17 @@ export function referenceSections(markdown, startHeading) {
       const scopeLink = /\[`?([^\]`]+)`?\]\(#scopes\)/.exec(scopeText)?.[1];
       const scopeLabel = (scopeLink ?? scopeText.split(/\.(?:\s|$)/)[0]).trim();
       const removedIn = /Removed in v([0-9]+(?:\.[0-9]+)*)/.exec(section)?.[1] ?? null;
+      // Upstream also retires server-side features by date ("Removed on
+      // December 7, 2026"). Live docs describe only the latest release, so a
+      // dated removal means the key is gone from it.
+      const removedOn = /Removed on ([A-Z][a-z]+ [0-9]{1,2}, [0-9]{4})/.exec(section)?.[1] ?? null;
       return {
         key,
         section,
         heading: key,
         scopeLabel,
         scopes: scopesFromLabel(scopeLabel),
+        removedOn,
         type: bullet("Type"),
         default: bullet("Default"),
         example: /```json[^\n]*\n([\s\S]*?)```/.exec(section)?.[1] ?? null,
