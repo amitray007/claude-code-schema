@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.346/keybindings.schema.json",
+  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.351/keybindings.schema.json",
   "title": "Claude Code keybindings",
   "description": "Conservative validator generated only from the official keybindings documentation.",
   "type": "object",
@@ -79,6 +79,7 @@
                     "app:diffFileListUp",
                     "app:exit",
                     "app:interrupt",
+                    "app:openArtifact",
                     "app:redraw",
                     "app:toggleDiffNoiseFilter",
                     "app:toggleDiffPreSession",
@@ -109,6 +110,7 @@
                     "chat:submit",
                     "chat:thinkingToggle",
                     "chat:undo",
+                    "chat:workflowKeywordToggle",
                     "command:<name>",
                     "confirm:cycleMode",
                     "confirm:next",
@@ -192,12 +194,17 @@
                     "selection:extendLineStart",
                     "selection:extendRight",
                     "selection:extendUp",
+                    "selection:openLink",
                     "settings:fixUsage",
+                    "settings:periodDay",
+                    "settings:periodWeek",
                     "settings:retry",
                     "settings:search",
+                    "settings:sortByTokens",
                     "tabs:next",
                     "tabs:previous",
                     "task:background",
+                    "theme:editCustom",
                     "theme:toggleSyntaxHighlighting",
                     "transcript:exit",
                     "transcript:toggleShowAll",
@@ -210,7 +217,7 @@
                   "x-status": "exact-release-binary-validator-corroborated",
                   "x-binary": {
                     "source": "platformBinary",
-                    "sha256": "b76dfbed1b73751a5485bb8d44ea15325854909ac82010a77143b6210c220d06",
+                    "sha256": "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850",
                     "pathInPackage": "package/claude",
                     "commandBindingPatternCorroborated": true,
                     "commandBindingValidatorMessageCorroborated": true
@@ -235,7 +242,7 @@
     "bindings"
   ],
   "additionalProperties": false,
-  "x-claude-code-version": "2.1.346",
+  "x-claude-code-version": "2.1.351",
   "x-artifact-kind": "keybindings-json-schema",
   "x-validation-limitations": [
     "The current official docs do not document command: bindings; the narrowly patterned compatibility form is accepted but annotated as unverified for this release.",
@@ -245,7 +252,7 @@
     "evidence": [
       {
         "source": "keybindingsDocs",
-        "sourceSha256": "933220e09c6bab2827e27dcf856e1c1a96eb897fa4a2034ea5f386f066f07ff1"
+        "sourceSha256": "90ebb97b049fff161a322a4e6f83d206330786427137df538da0cd733cf0bcf8"
       }
     ]
   },

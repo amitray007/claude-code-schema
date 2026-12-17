@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.346/global-config.schema.json",
+  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.351/global-config.schema.json",
   "title": "Claude Code global config (~/.claude.json)",
   "type": "object",
   "properties": {
@@ -17,7 +17,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "autoConnectIde",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -39,7 +39,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "autoInstallIdeExtension",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -61,7 +61,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "claudeInChromeDefaultEnabled",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -82,7 +82,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "copyFullResponse",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -104,7 +104,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "copyOnSelect",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -126,7 +126,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "defaultToAgentsView",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -148,7 +148,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "diffTool",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -170,7 +170,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "externalEditorContext",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -192,7 +192,7 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "leftArrowOpensAgents",
             "fact": "existence-and-example",
             "method": "official-key-entry"
@@ -214,8 +214,30 @@
         "evidence": [
           {
             "source": "settingsDocsExpanded",
-            "sourceSha256": "1a5992a8827570ef9b4309ea7b851329a1984aff983bfee0e04caa6170fcbba3",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
             "heading": "prStatusFooterEnabled",
+            "fact": "existence-and-example",
+            "method": "official-key-entry"
+          }
+        ]
+      },
+      "default": true
+    },
+    "showNotificationPreviews": {
+      "type": "boolean",
+      "examples": [
+        false
+      ],
+      "x-scopes": [
+        "global-config"
+      ],
+      "x-type-status": "independently-derived",
+      "x-provenance": {
+        "evidence": [
+          {
+            "source": "settingsDocsExpanded",
+            "sourceSha256": "463af94a4b560b1057e9aa0efbf5b0c9dd7b93824d7c313aaa73aad1cdad8393",
+            "heading": "showNotificationPreviews",
             "fact": "existence-and-example",
             "method": "official-key-entry"
           }
@@ -225,7 +247,7 @@
     }
   },
   "additionalProperties": true,
-  "x-claude-code-version": "2.1.346",
+  "x-claude-code-version": "2.1.351",
   "x-artifact-kind": "global-config-json-schema",
   "x-surface-path": "~/.claude.json",
   "x-generator-version": "0.1.0"
