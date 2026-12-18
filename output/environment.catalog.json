@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.351",
+  "claudeCodeVersion": "2.1.352",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -558,7 +558,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "cfd667c3c11e5d8678bc2230a69553bd3941332fb163b201dca7187584440850",
+    "binarySha256": "8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -711,10 +711,6 @@
       "documented": true
     },
     {
-      "name": "ANTHROPIC_WORK_IDANTHROPIC_WORK_SECRET",
-      "documented": false
-    },
-    {
       "name": "CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD",
       "documented": true
     },
@@ -748,6 +744,10 @@
     },
     {
       "name": "CLAUDE_CODE_ARTIFACT_TYPE_CATALOG",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_ASK_BEFORE_CLOUD_UPLOAD",
       "documented": false
     },
     {
@@ -983,11 +983,7 @@
       "documented": true
     },
     {
-      "name": "CLAUDE_CODE_ENABLE_XAA",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_END_",
+      "name": "CLAUDE_CODE_END_CMD64_",
       "documented": false
     },
     {
@@ -1060,6 +1056,10 @@
     },
     {
       "name": "CLAUDE_CODE_HOST_AUTH_ENV_VARCLAUDE_CODE_USE_GATEWAY",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_HOST_AUTH_WAIT",
       "documented": false
     },
     {
@@ -1289,10 +1289,6 @@
     {
       "name": "CLAUDE_CODE_PROCESS_WRAPPER",
       "documented": true
-    },
-    {
-      "name": "CLAUDE_CODE_PROFILE_QUERY",
-      "documented": false
     },
     {
       "name": "CLAUDE_CODE_PROJECTS_FEATURE_FLAGS",
@@ -1648,10 +1644,6 @@
     },
     {
       "name": "CLAUDE_CODE_WORKER_EPOCH",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_WORKFLOW_LAUNCH_SHA256",
       "documented": false
     },
     {
