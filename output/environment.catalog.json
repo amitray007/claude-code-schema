@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.352",
+  "claudeCodeVersion": "2.1.353",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -558,7 +558,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa",
+    "binarySha256": "6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -629,6 +629,10 @@
     {
       "name": "ANTHROPIC_DEFAULT_SONNET_MODEL",
       "documented": true
+    },
+    {
+      "name": "ANTHROPIC_DEFAULT_SONNET_MODEL_SUPPORTED_CAPABILITIESVERTEX_REGION_CLAUDE_4_7_OPUSVERTEX_REGION_CLAUDE_5_OPUS",
+      "documented": false
     },
     {
       "name": "ANTHROPIC_ENVIRONMENT_KEY",
@@ -967,6 +971,10 @@
       "documented": true
     },
     {
+      "name": "CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR",
+      "documented": false
+    },
+    {
       "name": "CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL",
       "documented": false
     },
@@ -1148,6 +1156,10 @@
     },
     {
       "name": "CLAUDE_CODE_MCP_PREWAIT_SERVERS",
+      "documented": false
+    },
+    {
+      "name": "CLAUDE_CODE_MCP_SERVE_CHILDBASH_ENVCCR_EGRESS_GATEWAY_ENABLEDCLAUDE_CODE_MCP_SERVE_TOOL_OUTPUTCLAUDE_CODE_REMOTE_SLACK_CHANNEL_IDCLAUDE_CODE_MCP_SERVE_TUNNEL_BINARY_FRAMESENOEXECENVCLAUDE_CODE_MCP_SERVE_START_REPOSPS4",
       "documented": false
     },
     {
