@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.353",
+  "claudeCodeVersion": "2.1.355",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -78,6 +78,7 @@
     "CLAUDE_ASYNC_AGENT_STALL_TIMEOUT_MS",
     "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE",
     "CLAUDE_AUTO_BACKGROUND_TASKS",
+    "CLAUDE_AX_ANNOUNCEMENT_HOLD_MS",
     "CLAUDE_AX_PREPARK_MS",
     "CLAUDE_AX_SCREEN_READER",
     "CLAUDE_AX_STARTUP_QUIET_MS",
@@ -150,6 +151,7 @@
     "CLAUDE_CODE_DISABLE_FILE_MENTIONS",
     "CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS",
     "CLAUDE_CODE_DISABLE_INLINE_SHELL_RM_PROMPT",
+    "CLAUDE_CODE_DISABLE_IN_PROCESS_SHELL_READS",
     "CLAUDE_CODE_DISABLE_LEGACY_MODEL_REMAP",
     "CLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROP",
     "CLAUDE_CODE_DISABLE_MCP_TASK_BACKGROUND",
@@ -188,10 +190,12 @@
     "CLAUDE_CODE_DROP_UNAVAILABLE_DEFERRED_TOOL",
     "CLAUDE_CODE_EFFORT_LEVEL",
     "CLAUDE_CODE_EMIT_SESSION_STATE_EVENTS",
+    "CLAUDE_CODE_EMIT_STARTUP_TIMING",
     "CLAUDE_CODE_ENABLE_AUTO_MODE",
     "CLAUDE_CODE_ENABLE_AWAY_SUMMARY",
     "CLAUDE_CODE_ENABLE_BACKGROUND_PLUGIN_REFRESH",
     "CLAUDE_CODE_ENABLE_CFC",
+    "CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR",
     "CLAUDE_CODE_ENABLE_FEEDBACK_SURVEY_FOR_OTEL",
     "CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING",
     "CLAUDE_CODE_ENABLE_GATEWAY_MODEL_DISCOVERY",
@@ -481,6 +485,8 @@
     "VERTEX_REGION_CLAUDE_4_8_OPUS",
     "VERTEX_REGION_CLAUDE_5_5_OPUS",
     "VERTEX_REGION_CLAUDE_5_5_SONNET",
+    "VERTEX_REGION_CLAUDE_5_6_OPUS",
+    "VERTEX_REGION_CLAUDE_5_6_SONNET",
     "VERTEX_REGION_CLAUDE_5_OPUS",
     "VERTEX_REGION_CLAUDE_5_SONNET",
     "VERTEX_REGION_CLAUDE_FABLE_5",
@@ -558,7 +564,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399",
+    "binarySha256": "74c5538dddbdbacc701f55ada9b49f5b28790929678fcefe7e2e0c0331e48eb2",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -704,6 +710,10 @@
     },
     {
       "name": "ANTHROPIC_UNIX_SOCKETANTHROPIC_AUTH_TOKEN",
+      "documented": false
+    },
+    {
+      "name": "ANTHROPIC_UNIX_SOCKETR",
       "documented": false
     },
     {
@@ -960,7 +970,7 @@
     },
     {
       "name": "CLAUDE_CODE_EMIT_STARTUP_TIMING",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_ENABLE_APPEND_SUBAGENT_PROMPT",
@@ -972,7 +982,7 @@
     },
     {
       "name": "CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR",
-      "documented": false
+      "documented": true
     },
     {
       "name": "CLAUDE_CODE_ENABLE_EXPERIMENTAL_ADVISOR_TOOL",
@@ -1193,6 +1203,10 @@
     {
       "name": "CLAUDE_CODE_MESSAGING_TOKEN",
       "documented": true
+    },
+    {
+      "name": "CLAUDE_CODE_MODEL_CAPABILITIES",
+      "documented": false
     },
     {
       "name": "CLAUDE_CODE_MODEL_CATALOG",
@@ -1452,10 +1466,6 @@
     },
     {
       "name": "CLAUDE_CODE_SKIP_PROFILE",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_SLACK_TAG_TOKENVAULT_ROLE_IDFLIT_USERNAMESONAR_TOKENTWINE_USERNAMEYARN_NPM_REGISTRY_SERVER",
       "documented": false
     },
     {
