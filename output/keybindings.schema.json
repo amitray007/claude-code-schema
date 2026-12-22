@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.353/keybindings.schema.json",
+  "$id": "https://github.com/amitray007/claude-code-schema/releases/download/v2.1.355/keybindings.schema.json",
   "title": "Claude Code keybindings",
   "description": "Conservative validator generated only from the official keybindings documentation.",
   "type": "object",
@@ -98,9 +98,11 @@
                     "chat:clearInput",
                     "chat:clearScreen",
                     "chat:cycleMode",
+                    "chat:decreaseEffort",
                     "chat:externalEditor",
                     "chat:fastMode",
                     "chat:imagePaste",
+                    "chat:increaseEffort",
                     "chat:killAgents",
                     "chat:modelPicker",
                     "chat:newline",
@@ -217,7 +219,7 @@
                   "x-status": "exact-release-binary-validator-corroborated",
                   "x-binary": {
                     "source": "platformBinary",
-                    "sha256": "6c8bbf41f69362e84ab62bfc261cd6d191de8c8c004fe4c4a93774e4c08df399",
+                    "sha256": "74c5538dddbdbacc701f55ada9b49f5b28790929678fcefe7e2e0c0331e48eb2",
                     "pathInPackage": "package/claude",
                     "commandBindingPatternCorroborated": true,
                     "commandBindingValidatorMessageCorroborated": true
@@ -242,7 +244,7 @@
     "bindings"
   ],
   "additionalProperties": false,
-  "x-claude-code-version": "2.1.353",
+  "x-claude-code-version": "2.1.355",
   "x-artifact-kind": "keybindings-json-schema",
   "x-validation-limitations": [
     "The current official docs do not document command: bindings; the narrowly patterned compatibility form is accepted but annotated as unverified for this release.",
@@ -252,7 +254,7 @@
     "evidence": [
       {
         "source": "keybindingsDocs",
-        "sourceSha256": "90ebb97b049fff161a322a4e6f83d206330786427137df538da0cd733cf0bcf8"
+        "sourceSha256": "32b8571e20fcdc9fc4fbcdfa1abe06261a37ab8ab9f0c575002fcfff9d75b6ce"
       }
     ]
   },
@@ -260,7 +262,9 @@
     "app:cycleDiffBase",
     "app:diffFileListDown",
     "app:exit",
+    "chat:decreaseEffort",
     "chat:imagePaste",
+    "chat:increaseEffort",
     "history:search",
     "select:accept",
     "voice:pushToTalk"
