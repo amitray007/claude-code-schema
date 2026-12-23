@@ -2,34 +2,34 @@
   "schemaVersion": 1,
   "sourcePolicy": "current official documentation, release-tagged first-party examples, integrity-verified platform package, bounded CLI probes, and isolated runtime validation; SchemaStore is not a generation source",
   "artifactKind": "claude-code-surface-manifest",
-  "claudeCodeVersion": "2.1.355",
+  "claudeCodeVersion": "2.1.357",
   "release": {
     "npmPackage": "@anthropic-ai/claude-code",
-    "npmIntegrity": "sha512-pVYyxY3/t1TRy3PUW27VN7BQQTxDF6xJpaApE7m8TeQk7RIkiV5nhphw34wNvCNYVG++xEDzLnfuy0E6x47pIA==",
-    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.355.tgz",
+    "npmIntegrity": "sha512-FURqRAJvE7gh6YCTYqwDacKOzvd16MTTddCtRtzD0tkE6zg4Bnpm/NIFAE5XWtiNKXE34LTcsfNLmVXkqTSlhw==",
+    "npmTarball": "https://registry.npmjs.org/@anthropic-ai/claude-code/-/claude-code-2.1.357.tgz",
     "platformPackages": {
-      "@anthropic-ai/claude-code-linux-x64": "2.1.355",
-      "@anthropic-ai/claude-code-win32-x64": "2.1.355",
-      "@anthropic-ai/claude-code-darwin-x64": "2.1.355",
-      "@anthropic-ai/claude-code-linux-arm64": "2.1.355",
-      "@anthropic-ai/claude-code-win32-arm64": "2.1.355",
-      "@anthropic-ai/claude-code-darwin-arm64": "2.1.355",
-      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.355",
-      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.355"
+      "@anthropic-ai/claude-code-linux-x64": "2.1.357",
+      "@anthropic-ai/claude-code-win32-x64": "2.1.357",
+      "@anthropic-ai/claude-code-darwin-x64": "2.1.357",
+      "@anthropic-ai/claude-code-linux-arm64": "2.1.357",
+      "@anthropic-ai/claude-code-win32-arm64": "2.1.357",
+      "@anthropic-ai/claude-code-darwin-arm64": "2.1.357",
+      "@anthropic-ai/claude-code-linux-x64-musl": "2.1.357",
+      "@anthropic-ai/claude-code-linux-arm64-musl": "2.1.357"
     },
-    "expectedGitTag": "v2.1.355",
+    "expectedGitTag": "v2.1.357",
     "selectedPlatformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "platformNpmIntegrity": "sha512-CSrXimA9mQr3AwlocgHq2Z0lIgEx23ISql434RXyrbVCVShcg5UWKJc0whjK9r5rrqsnTHjNV8lUPGOm6u+tjQ==",
+    "platformNpmIntegrity": "sha512-J15D4dJr5UXTR8/wfz6nZYPaxizPnRlVGAeWnGrAhjxUjOzpt8tLeK41AXpTbH5XkxzvdhqcpxskewfLPh9kwg==",
     "platformIntegrityVerified": true,
-    "binarySha256": "74c5538dddbdbacc701f55ada9b49f5b28790929678fcefe7e2e0c0331e48eb2"
+    "binarySha256": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62"
   },
   "sources": [
     {
       "id": "npmRelease",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.355",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.355",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.357",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/2.1.357",
       "role": "release identity and platform matrix",
-      "sha256": "5ea7301dd18621b7100f8a142538e8f34bf2bb10195408f6d89ec428544ccfc5",
+      "sha256": "a61608a0cd55ad2203a453cec2c077000340e9c37410e4df83c217925fd06382",
       "bytes": 3528
     },
     {
@@ -37,7 +37,7 @@
       "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code/latest",
       "role": "guard that mutable docs are paired with the current release",
-      "sha256": "5ea7301dd18621b7100f8a142538e8f34bf2bb10195408f6d89ec428544ccfc5",
+      "sha256": "a61608a0cd55ad2203a453cec2c077000340e9c37410e4df83c217925fd06382",
       "bytes": 3528
     },
     {
@@ -45,16 +45,16 @@
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "public per-key settings entries: scope, type, default, example",
-      "sha256": "4f566b6ea6aadef65e8801afcfb2e6127142118e22a155267bac472fe6607f17",
-      "bytes": 502668
+      "sha256": "d514f0e6c59acbd585257dea7c2b809d0426f0922948b0db282b0356137bd0dd",
+      "bytes": 503074
     },
     {
       "id": "envDocs",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "public environment-variable existence and prose",
-      "sha256": "5adb2a91722b594196fad9d8f4d6fe7b0feb9020b0cc697a7a4a43b94ad3f2b5",
-      "bytes": 201713
+      "sha256": "3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753",
+      "bytes": 201822
     },
     {
       "id": "cliDocs",
@@ -82,20 +82,20 @@
     },
     {
       "id": "platformPackageMetadata",
-      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.355",
-      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.355",
+      "requestedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.357",
+      "resolvedUrl": "https://registry.npmjs.org/%40anthropic-ai%2Fclaude-code-linux-x64/2.1.357",
       "role": "exact platform tarball identity and integrity",
-      "sha256": "a8794f5818d8f2753d4ff0e64641c61c40753a6cfbaeed3610f74dfc7c6dc947",
+      "sha256": "392380f04082707cc139c3c155cd2e5007367c34720418ffa86461ecbb8709ca",
       "bytes": 2537
     },
     {
       "id": "platformTarball",
-      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.355.tgz",
-      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.355.tgz",
+      "requestedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.357.tgz",
+      "resolvedUrl": "https://registry.npmjs.org/@anthropic-ai/claude-code-linux-x64/-/claude-code-linux-x64-2.1.357.tgz",
       "role": "integrity-verified package used for static inspection and safe probing",
-      "sha256": "b117921a1b74f2c6a3f97325ec3ca185cdc0180ab8d83eeba8441947632f831f",
-      "bytes": 165695751,
-      "npmIntegrity": "sha512-CSrXimA9mQr3AwlocgHq2Z0lIgEx23ISql434RXyrbVCVShcg5UWKJc0whjK9r5rrqsnTHjNV8lUPGOm6u+tjQ==",
+      "sha256": "d6171f94a00222373b9d7ee93b5c052f1d89776c0b549e55e286626a1c430c56",
+      "bytes": 165741239,
+      "npmIntegrity": "sha512-J15D4dJr5UXTR8/wfz6nZYPaxizPnRlVGAeWnGrAhjxUjOzpt8tLeK41AXpTbH5XkxzvdhqcpxskewfLPh9kwg==",
       "integrityVerified": true
     },
     {
@@ -103,8 +103,8 @@
       "role": "extracted executable used only for static strings and bounded help/version probes",
       "extractedFrom": "platformTarball",
       "pathInPackage": "package/claude",
-      "sha256": "74c5538dddbdbacc701f55ada9b49f5b28790929678fcefe7e2e0c0331e48eb2",
-      "bytes": 326361776,
+      "sha256": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62",
+      "bytes": 326443696,
       "executedOperations": [
         "--version",
         "--help",
@@ -113,35 +113,35 @@
     },
     {
       "id": "matchingTagChangelog",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/CHANGELOG.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/CHANGELOG.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/CHANGELOG.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/CHANGELOG.md",
       "role": "release-scoped change hints",
-      "sha256": "b3ba863e1b054b45cf0ac044c1df0164216bea6278453420f5cc370901a99191",
-      "bytes": 1732330
+      "sha256": "42c122125635d124107e4c6e8997e8edaafacf3b71f8e2ba66f050775dfd4d75",
+      "bytes": 1732438
     },
     {
       "id": "githubReleaseNotes",
-      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.355",
-      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.355",
+      "requestedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.357",
+      "resolvedUrl": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.357",
       "role": "matching GitHub release metadata and notes",
-      "sha256": "22e085d6c379aced39355cafd0281fc2a9c038a98e3131887ead6b37875aba67",
-      "bytes": 19667
+      "sha256": "5a5d16dafad2749eec52e899a150cf5d03793fe5935716dd83f9031014614234",
+      "bytes": 19669
     },
     {
       "id": "settingsDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "resolvedUrl": "https://code.claude.com/docs/en/settings-reference.md",
       "role": "per-key settings entries: scope, type, default, and official example",
-      "sha256": "4f566b6ea6aadef65e8801afcfb2e6127142118e22a155267bac472fe6607f17",
-      "bytes": 502668
+      "sha256": "d514f0e6c59acbd585257dea7c2b809d0426f0922948b0db282b0356137bd0dd",
+      "bytes": 503074
     },
     {
       "id": "envDocsExpanded",
       "requestedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
       "role": "primary configurable environment-variable reference and cross-references",
-      "sha256": "5adb2a91722b594196fad9d8f4d6fe7b0feb9020b0cc697a7a4a43b94ad3f2b5",
-      "bytes": 201713
+      "sha256": "3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753",
+      "bytes": 201822
     },
     {
       "id": "keybindingsDocsExpanded",
@@ -180,8 +180,8 @@
       "requestedUrl": "https://code.claude.com/docs/en/hooks.md",
       "resolvedUrl": "https://code.claude.com/docs/en/hooks.md",
       "role": "hook configuration structure",
-      "sha256": "f6820567253f00461f5220ce718e20b1e4453e4df9e3682614441ad657dc6ab8",
-      "bytes": 308578
+      "sha256": "f5dee278129a78283263fdd8115914ac9d0b2a3a5f70093a2f34e1d347f69055",
+      "bytes": 308575
     },
     {
       "id": "monitoringDocs",
@@ -233,32 +233,32 @@
     },
     {
       "id": "officialSettingsExamplesReadme",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/README.md",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/README.md",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/README.md",
       "role": "tag-pinned official settings examples",
       "sha256": "07ce243f3fb58b45b4505bd813624ac041a3d101c4de2777379aadce27b106d2",
       "bytes": 2468
     },
     {
       "id": "officialStrictSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/settings-strict.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/settings-strict.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/settings-strict.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/settings-strict.json",
       "role": "tag-pinned strict settings example",
       "sha256": "24434853701e419d030668ca1f045f115cb66cca6edc3748dc90c0d3fa558843",
       "bytes": 608
     },
     {
       "id": "officialSandboxSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/settings-bash-sandbox.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/settings/settings-bash-sandbox.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/settings-bash-sandbox.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/settings/settings-bash-sandbox.json",
       "role": "tag-pinned sandbox settings example",
       "sha256": "d3b8f709f9b783b38fac3c10f4c15fa28a8eedb44cd644f1140a788115de5d15",
       "bytes": 442
     },
     {
       "id": "officialManagedSettingsExample",
-      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/mdm/managed-settings.json",
-      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.355/examples/mdm/managed-settings.json",
+      "requestedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/mdm/managed-settings.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/anthropics/claude-code/v2.1.357/examples/mdm/managed-settings.json",
       "role": "tag-pinned managed settings example",
       "sha256": "61592cdc3d8983265ea33becbb59162c75b5cd9e26af7204b09b02c1488b6ad6",
       "bytes": 73
@@ -275,55 +275,55 @@
   "artifacts": {
     "settings.schema.json": {
       "artifactKind": "settings-json-schema",
-      "sha256": "a19981048d009f7ec1ef766b0a8ad5cac373d4d902ba976ab2f1752c92cd02b5"
+      "sha256": "4515f932a7c60d8a6e576fa418990ff84037fe4a5ebf7f5a6dcb49eca1b1f928"
     },
     "global-config.schema.json": {
       "artifactKind": "global-config-json-schema",
-      "sha256": "d96db00cfac5525fbae4b302550baf91c0e23415a5b8ba60a77a4de8ba33758c"
+      "sha256": "9f2186def68df6e59f0d6e33f6caeec02d7281b77f9f1e265a2e23882ec4e70b"
     },
     "desktop-managed-settings.schema.json": {
       "artifactKind": "desktop-managed-settings-json-schema",
-      "sha256": "84f08d900a51a90179588cbfcc38cd82194e04b88d6917ae1d3e34b89cf3ef55"
+      "sha256": "8101cc110ab925a9e882e100007e4e058570bf3247afdd8e325c950fddbcc5d5"
     },
     "environment.schema.json": {
       "artifactKind": "environment-object-json-schema",
-      "sha256": "9844159762999bd9cf1511cd41a9c836574c8837d463700f7e5d287e729ae45f"
+      "sha256": "8d6efca24f6b3e0b65ceaea42512635c26d8a1e299212419f2d1521883472bbb"
     },
     "keybindings.schema.json": {
       "artifactKind": "keybindings-json-schema",
-      "sha256": "d62a6f4a3e71632d74ec6a8038e1b38e214bcf22420e41e4f7d9f8f1944bd43d"
+      "sha256": "c2f1dd5939642c22270fd8e1a68b0331688593a994a9a0e198efdd87548c4053"
     },
     "keybindings.compat.schema.json": {
       "artifactKind": "keybindings-runtime-compat-json-schema",
-      "sha256": "9bddf0dd2f99cc964f865d663db40633e77a7a92d8f2f9458025461c403dc202"
+      "sha256": "0eca1d48a48613da9318bc5ea0983eb86216f72ea56c91868cfb4162c8422e16"
     },
     "settings.catalog.json": {
       "artifactKind": "settings-surface-catalog",
-      "sha256": "46dcd75e3909822c7cde734b0b61d5f038691641804e71296be7713487d0905d"
+      "sha256": "012c95b8a5d963a5a44b55652dc1b846f80ce2de0a875c71ed3f20aace7089fa"
     },
     "environment.catalog.json": {
       "artifactKind": "environment-surface-catalog",
-      "sha256": "4391a16696165b5075ac5684cf14e70d07775a980557a8ce8f52c6cd1cead5e2"
+      "sha256": "7238421efba01c297aab7754bda818225c1050f699b3ea611b8c5b58f75bb51a"
     },
     "cli.catalog.json": {
       "artifactKind": "cli-surface-catalog",
-      "sha256": "102f6cd44ee6f9027563597d515ce9b129a9a0fe9464536fb09df4f9238ba209"
+      "sha256": "a9531f2808dd0cf9b5abdece8290bf4f75740abc6f21d8d4fe1be1aab7c0bb0b"
     },
     "keybindings.catalog.json": {
       "artifactKind": "keybindings-surface-catalog",
-      "sha256": "cd6a15fa23fd6d2f36e765f5356954c4d3bb652fd35fee0e7eb8e03b2e295f3e"
+      "sha256": "e1f7217d68cac79efab01f1d5be53a8482de4bf892b749aa50cf46fa37a7c121"
     },
     "review.catalog.json": {
       "artifactKind": "release-review-catalog",
-      "sha256": "7260c60ea7ed088305cab25da31cac07c7f505f42a9b2df3450a0a0f65c66fdc"
+      "sha256": "51d08d0ecbae4354830a13427be2aae207293a786bcc13abdf6ba37cb53fb054"
     },
     "claude-code.schema.json": {
       "artifactKind": "combined-configuration-envelope-json-schema",
-      "sha256": "16dd80d1ab62a390f1304b5f9877ebfdcd8e2b45567649c32d85e948fbf685eb"
+      "sha256": "eb0fd6222f803fdf7406245869182f4c6a71916337d9345936f77ccd026c3c7c"
     },
     "catalog.json": {
       "artifactKind": "claude-code-release-catalog",
-      "sha256": "39bf163f8c35f297203ade4279b2ec966e75e1e94627d78f6cd060bcaeb216c6"
+      "sha256": "6f72f60559f66915535260877ab6de7bb173759c4a734ca5776fb4e6f4ec7b8c"
     }
   },
   "counts": {
@@ -339,8 +339,8 @@
     "probedOptionsAcrossCommands": 250,
     "probedArgumentsAcrossCommands": 39,
     "uniqueProbedOptionNames": 155,
-    "staticEnvironmentCandidates": 277,
-    "staticCliOptionStringCandidates": 3686,
+    "staticEnvironmentCandidates": 279,
+    "staticCliOptionStringCandidates": 3672,
     "retainedStaticCliOptionCandidates": 163,
     "binaryCorroboratedDocumentedSettings": 127,
     "binaryCorroboratedDocumentedKeybindingActions": 9,
@@ -470,6 +470,7 @@
       "CLAUDE_CODE_HOST_CREDS_FILE",
       "CLAUDE_CODE_HOST_GATEWAY_LINEAGE",
       "CLAUDE_CODE_HOST_KEPT_ENV",
+      "CLAUDE_CODE_HOST_KEPT_ENVCLAUDE_CODE_HOST_READS_NO_BASH_EDIT_DIFFCLAUDE_CODE_HOST_SCHEDULED_RUNCLAUDE_CODE_HOST_SHELL_HANDOFFCLAUDE_CODE_HUMBLE_HAMMOCKCLAUDE_CODE_IDE_SKIP_AUTO_INSTALLCLAUDE_CODE_IDE_SKIP_VALID_CHECKCLAUDE_CODE_IMAGE_THUMBNAILSCLAUDE_CODE_INCLUDE_PARTIAL_MESSAGESCLAUDE_CODE_INDEXED_SALAMANDERCLAUDE_CODE_INLINE_TOOLSCLAUDE_CODE_INTERACTIVE_INITCLAUDE_CODE_JOYFUL_DOVECLAUDE_CODE_JUNIPER_SUNDIALCLAUDE_CODE_KB_COHESION_FIXESCLAUDE_CODE_LANTERN_PRISMCLAUDE_CODE_LARCH_CISTERNCLAUDE_CODE_LINEN_TAMARACKCLAUDE_CODE_LINKED_COMPUTER_NEEDS_VERDICTCLAUDE_CODE_LINKED_SPINDLECLAUDE_CODE_LOOKING_GLASSCLAUDE_CODE_MANAGED_CONFIG_PREFETCHCLAUDE_CODE_MCP_REGISTRY_FETCH_AT_STARTUPCLAUDE_CODE_MEMORY_PUSH_DELETE_MODECLAUDE_CODE_MESSAGES_PROMPT_CACHE_TTLCLAUDE_CODE_MODEL_CAPABILITIESCLAUDE_CODE_NANKEEN_KESTRELCLAUDE_CODE_NATIVE_APP_BUNDLECLAUDE_CODE_NATIVE_CURSORCLAUDE_CODE_NEW_INITCLAUDE_CODE_NEW_PAINTERCLAUDE_CODE_NEW_RENDERERCLAUDE_CODE_NEW_VIRTUAL_LISTCLAUDE_CODE_NONBLOCKING_STDOUTCLAUDE_CODE_NORMALIZE_PREFIX_CACHE_VERIFYCLAUDE_CODE_NO_FLICKERCLAUDE_CODE_OWNER_TYPING_WAKE_ATCLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATECLAUDE_CODE_PAINTER_V2CLAUDE_CODE_PARSED_WILLOWCLAUDE_CODE_PEPPY_STARLIGHTCLAUDE_CODE_PEWTER_OWL_TOOLCLAUDE_CODE_PLAN_MODE_REQUIREDCLAUDE_CODE_PLUGIN_BINARY_ASSETSCLAUDE_CODE_PLUGIN_DIR_WATCHCLAUDE_CODE_PLUGIN_KEEP_MARKETPLACE_ON_FAILURECLAUDE_CODE_PLUGIN_PREFER_HTTPSCLAUDE_CODE_PLUGIN_REMOTE_MCP_REACHABLE_HOSTS_HINTCLAUDE_CODE_PLUGIN_USE_ZIP_CACHECLAUDE_CODE_POLISHED_DEWDROPCLAUDE_CODE_POLL_EVENTSCLAUDE_CODE_POLL_EVENT_DECLARATIONSCLAUDE_CODE_POWERSHELL_RESPECT_EXECUTION_POLICYCLAUDE_CODE_PROACTIVECLAUDE_CODE_PROJECTS_FEATURE_FLAGSCLAUDE_CODE_PROJECTS_SESSIONCLAUDE_CODE_PROJECT_CLIENT_DATACLAUDE_CODE_PROMPT_CACHE_TTLCLAUDE_CODE_PROPAGATE_TRACEPARENTCLAUDE_CODE_QUEUED_NOTIFICATIONS_BY_POLLCLAUDE_CODE_QUIET_GIRAFFECLAUDE_CODE_REFUSAL_FALLBACK_CATCH_ALLCLAUDE_CODE_RELOAD_LOCAL_NETWORK_RULESCLAUDE_CODE_REMOTE_TOOLS_CHAT_TOOLSCLAUDE_CODE_REMOTE_TOOLS_DESKTOP_APP_HOSTCLAUDE_CODE_REMOTE_TOOLS_FORWARDCLAUDE_CODE_REMOTE_TOOLS_HOST_ALLOWS_UNATTENDEDCLAUDE_CODE_REMOTE_TOOLS_LINKED_MACHINECLAUDE_CODE_REMOTE_TOOLS_MCP_ONLYCLAUDE_CODE_REMOTE_TOOLS_PIN_STORED_LOGINCLAUDE_CODE_REMOVE_PROMPT_STRINGSCLAUDE_CODE_RENDERER_V2CLAUDE_CODE_REPLY_GATE_POLICYCLAUDE_CODE_REPORT_FINDINGSCLAUDE_CODE_RETRY_GROUP_HEADERCLAUDE_CODE_RIPPLING_TULIPCLAUDE_CODE_RUSTLING_PIXELCLAUDE_CODE_SANDBOX_LEAVE_DENIES_TO_SRT_WINCLAUDE_CODE_SANDBOX_LEAVE_PARENT_FOLDERS_ALONECLAUDE_CODE_SENDS_VIA_SESSION_SERVICECLAUDE_CODE_SEND_FEEDBACKCLAUDE_CODE_SESSION_ATTENDEDCLAUDE_CODE_SHELL_NEEDS_VERDICTCLAUDE_CODE_SHINY_FOUNTAINCLAUDE_CODE_SHOW_HIDDEN_CHARACTERSCLAUDE_CODE_SILENT_TURN_REMINDER_SECONDSCLAUDE_CODE_SILENT_TURN_REMINDER_TEXTCLAUDE_CODE_SILENT_TURN_REMINDER_TURNSCLAUDE_CODE_SKILL_PROPOSALSCLAUDE_CODE_SKIP_PLUGIN_LOCAL_MCP_SERVERSCLAUDE_CODE_SKIP_PLUGIN_MCP_BUNDLESCLAUDE_CODE_SKIP_PLUGIN_MCP_SERVERS_EXCEPTCLAUDE_CODE_SKIP_PROJECT_BACKFILLCLAUDE_CODE_SKIP_PROMPT_HISTORYCLAUDE_CODE_SKIP_REPO_UPLOADCLAUDE_CODE_SNAPPY_PELICANCLAUDE_CODE_SORTED_OTTERCLAUDE_CODE_STARTER_HOLDS_CHAT_TEXTCLAUDE_CODE_STARTER_MAY_HOLD_CONNECTOR_FILECLAUDE_CODE_STARTER_READS_FOLDER_SETTINGSCLAUDE_CODE_STARTER_SAVES_NOTHINGCLAUDE_CODE_STELLAR_DRIFTCLAUDE_CODE_STOP_ON_UNUSABLE_PROFILECLAUDE_CODE_STREAMED_BUMBLEBEE_TEXTCLAUDE_CODE_STREAM_SUBAGENT_TOOL_INPUTCLAUDE_CODE_STRICT_INLINE_SHELL_RM_PROMPTCLAUDE_CODE_SUBAGENT_CONFIG_WARNINGCLAUDE_CODE_SUBAGENT_HISTORYCLAUDE_CODE_SUBAGENT_PROMPT_CACHE_TTLCLAUDE_CODE_SUBAGENT_PROMPT_SNAPSHOTCLAUDE_CODE_SUPPRESS_SESSION_ATTRIBUTIONCLAUDE_CODE_SWITCH_MODELSCLAUDE_CODE_SYNC_PLUGINS_DOWNLOAD_CONCURRENCYCLAUDE_CODE_SYNC_PLUGIN_INSTALL_TIMEOUT_MSCLAUDE_CODE_SYNC_SKILLS_INSTALL_TIMEOUT_MSCLAUDE_CODE_TAG_ISMETA_MESSAGESCLAUDE_CODE_THINKING_DISPLAY_UPDATESCLAUDE_CODE_THINKING_RESUMPTIONCLAUDE_CODE_THISTLE_GREBECLAUDE_CODE_THRIFTY_SONICCLAUDE_CODE_TOASTY_THIMBLECLAUDE_CODE_TODO_REMINDER_MODECLAUDE_CODE_TOTAL_TOKENS_REMINDER_AFTER_USER_TURNCLAUDE_CODE_TOTAL_TOKENS_REMINDER_BUDGETCLAUDE_CODE_TRANSCRIPT_LOCAL_GCCLAUDE_CODE_TURN_UPDATESCLAUDE_CODE_TWO_STAGE_CLASSIFIERCLAUDE_CODE_UPLOADS_KEPT_INCLAUDE_CODE_USE_COWORK_PLUGINSCLAUDE_CODE_USE_NATIVE_FILE_SEARCHCLAUDE_CODE_USE_POWERSHELL_TOOLCLAUDE_CODE_VIRTUAL_LIST_V2CLAUDE_CODE_WAIT_FOR_MANAGED_PLUGINSCLAUDE_CODE_WEBFETCH_CACHE_TTL_MSCLAUDE_CODE_WEBFETCH_DEADLINE_MSCLAUDE_CODE_WEBFETCH_MCP_TOOLCLAUDE_CODE_WEBFETCH_SILENCE_MSCLAUDE_CODE_WEBFETCH_USE_CCR_PROXYCLAUDE_CODE_WEBSEARCH_CITATIONSCLAUDE_CODE_WEBSEARCH_USE_CCR_PROXYCLAUDE_CODE_WEB_FETCH_AGENTCLAUDE_CODE_WEB_SEARCH_FAST_ARGCLAUDE_CODE_WHIMSICAL_ELEPHANTCLAUDE_CODE_WILLOW_TERNCLAUDE_CODE_WISE_COMETCLAUDE_CODE_WITTY_DEWDROPCLAUDE_CODE_WOBBLY_TOUCANCLAUDE_CODE_WORKFLOWSCLAUDE_CODE_WORKFLOW_MAX_CONCURRENT_AGENTSCLAUDE_CODE_WORKFLOW_PREFIX_STAGGER_MSCLAUDE_CODE_WORKFLOW_RESEND_STALLEDCLAUDE_CODE_WORKFLOW_SIZE_WARNING_AGENTSCLAUDE_CODE_WORKFLOW_SIZE_WARNING_TOKENSCLAUDE_DISABLE_ADOPTCLAUDE_IMPORT_CONVERSATIONSCLAUDE_RUNNER_DISABLE_AWAITING_ACTION_OVERRIDECLAUDE_RUNNER_DISABLE_RENEWAL_WARNINGCLAUDE_RUNNER_DISABLE_START_HEARTBEATSCLAUDE_RUNNER_DISABLE_TURN_BEGAN_BEFORE_INITCLAUDE_WORKFLOW_NAME_ONLYDISABLE_AUTOUPDATERDISABLE_AUTO_COMPACTDISABLE_BRIEF_MODE_STOP_HOOKDISABLE_BUG_COMMANDDISABLE_COST_WARNINGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISABLE_LOGOUT_COMMANDDISABLE_PROMPT_CACHING_SONNETDISABLE_PROMPT_CACHING_FABLEDISABLE_PROMPT_CACHING_HAIKUDISABLE_PROMPT_CACHING_MYTHOSDISABLE_PROMPT_CACHING_OPUSDISABLE_UPDATESDISABLE_UPGRADE_COMMANDEMBEDDED_SEARCH_TOOLSENABLE_BETA_TRACING_DETAILEDENABLE_CLAUDEAI_MCP_SERVERSENABLE_ENHANCED_TELEMETRY_BETAENABLE_LOCKLESS_UPDATESENABLE_LSP_TOOLENABLE_MCP_LARGE_OUTPUT_FILESENABLE_PID_BASED_VERSION_LOCKINGENABLE_PROMPT_CACHING_1H_BEDROCKENABLE_SESSION_BACKGROUNDINGENABLE_SESSION_PERSISTENCEENABLE_TOOL_SEARCHFORCE_AUTOUPDATE_PLUGINSFORCE_CODE_TERMINALFORCE_PROMPT_CACHING_5MINK_SCREEN_READERALL_PROXYANTHROPIC_BETASANTHROPIC_CUSTOM_HEADERSAPI_FORCE_IDLE_TIMEOUTAPI_TIMEOUT_MSCLAUDE_BYTE_STREAM_IDLE_TIMEOUT_MSCLAUDE_CODE_ATTRIBUTION_HEADERCLAUDE_CODE_CERT_STORECLAUDE_CODE_CLIENT_CERTCLAUDE_CODE_CLIENT_KEY_PASSPHRASECLAUDE_CODE_DISABLE_LOOPED_CROSS_CERT_DROPCLAUDE_CODE_DISABLE_MTLS_RELOAD_ON_STALE_CONNECTIONCLAUDE_CODE_DISABLE_PROXY_SCHEME_REPAIRCLAUDE_CODE_DISABLE_RESPONSE_COMPRESSIONCLAUDE_CODE_DISABLE_SELF_NAMED_CERT_DROPCLAUDE_CODE_EAGER_FLUSHCLAUDE_CODE_EXTRA_BODYCLAUDE_CODE_EXTRA_METADATACLAUDE_CODE_FILE_READ_MAX_OUTPUT_TOKENSCLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_MESSAGECLAUDE_CODE_FILE_READ_MAX_PDF_PAGES_PER_TURNCLAUDE_CODE_FORCE_SYNC_OUTPUTCLAUDE_CODE_GZIP_CCR_REQUEST_BODIESCLAUDE_CODE_GZIP_DATADOG_LOGSCLAUDE_CODE_GZIP_REQUEST_BODIESCLAUDE_CODE_GZIP_REQUEST_BODY_BLOCKSCLAUDE_CODE_GZIP_REQUEST_BODY_LEVELCLAUDE_CODE_HTTPS_PROXYCLAUDE_CODE_HTTP_PROXYCLAUDE_CODE_INCREMENTAL_REQUEST_BODYCLAUDE_CODE_MAIN_REPLY_HOLD_MSCLAUDE_CODE_MAX_CONTEXT_TOKENSCLAUDE_CODE_MAX_OUTPUT_TOKENSCLAUDE_CODE_MAX_RETRIESCLAUDE_CODE_MAX_TOOL_USE_CONCURRENCYCLAUDE_CODE_MAX_TURNSCLAUDE_CODE_NONSTREAMING_TIMEOUT_RETRIESCLAUDE_CODE_OVERLOADED_RETRY_BASE_DELAY_MSCLAUDE_CODE_OVERLOADED_RETRY_MAX_DELAY_MSCLAUDE_CODE_OVERLOADED_RETRY_MAX_WAIT_MSCLAUDE_CODE_PRINT_BG_WAIT_CEILING_MSCLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MSCLAUDE_CODE_RETRY_WATCHDOG_END_AT_ADMIN_LIMITCLAUDE_CODE_RETRY_WATCHDOG_MAX_USAGE_LIMIT_WAIT_MSCLAUDE_CODE_RETRY_WATCHDOG_MAX_WAIT_MSCLAUDE_CODE_RETRY_WATCHDOG_SCOPECLAUDE_CODE_RETRY_WATCHDOG_USAGE_LIMIT_RECHECK_MSCLAUDE_CODE_STREAM_EVENT_HOLD_MSCLAUDE_CODE_STREAM_EVENT_MAX_LINE_BYTES",
       "CLAUDE_CODE_HOST_OWNED_CONFIG_DIR",
       "CLAUDE_CODE_HOST_SCHEDULED_RUN",
       "CLAUDE_CODE_HOST_SKILL_CATALOG",
@@ -479,6 +480,7 @@
       "CLAUDE_CODE_HOVER_REST",
       "CLAUDE_CODE_IGNORE_PERSISTED_TRUST",
       "CLAUDE_CODE_INCREMENTAL_REQUEST_BODY",
+      "CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN",
       "CLAUDE_CODE_LAUNCH_FOLDER_PLUGINS_TRUSTED",
       "CLAUDE_CODE_LEGACY_BUNDLE",
       "CLAUDE_CODE_MANAGED_SETTINGS_PATH",
