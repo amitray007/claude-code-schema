@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "artifactKind": "environment-surface-catalog",
-  "claudeCodeVersion": "2.1.357",
+  "claudeCodeVersion": "2.1.358",
   "surface": {
     "product": "Claude Code CLI",
     "interface": "process-environment",
@@ -564,7 +564,7 @@
   ],
   "binaryEvidence": {
     "platformPackage": "@anthropic-ai/claude-code-linux-x64",
-    "binarySha256": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62",
+    "binarySha256": "b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5",
     "policy": "Static strings prove token presence only. Binary-only values are candidates, not public API."
   },
   "staticBinaryCandidates": [
@@ -1134,10 +1134,6 @@
     },
     {
       "name": "CLAUDE_CODE_INCREMENTAL_REQUEST_BODY",
-      "documented": false
-    },
-    {
-      "name": "CLAUDE_CODE_KEEP_LAUNCH_SIGN_IN",
       "documented": false
     },
     {
